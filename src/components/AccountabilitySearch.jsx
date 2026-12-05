@@ -1,12 +1,13 @@
 
-import React, { useState, useEffect, useRef } from 'react';
+import { lazy, Suspense, useState, useEffect, useEffectEvent } from 'react';
 import Modal from './Modal';
-import RtiModal from './RtiModal';
-import ShareCard from './ShareCard';
-import ComplaintSubmissionForm from './ComplaintSubmissionForm';
 import './AccountabilitySearch.css';
 import { getTranslation } from '../i18n';
-const API_BASE = 'https://civicos-r2sf.onrender.com';
+import { apiFetch } from '../api';
+
+// Opened rarely; the share card also pulls in the screenshot library
+const RtiModal = lazy(() => import('./RtiModal'));
+const ShareCard = lazy(() => import('./ShareCard'));
 
 export default function AccountabilitySearch({ activeState, lang, searchEvent }) {
   const [modalData, setModalData] = useState(null);
@@ -18,10 +19,6 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
   const [searchData, setSearchData] = useState(null);
   const [noResults, setNoResults] = useState(false);
   const [error, setError] = useState(null);
-  const [rtiModal, setRtiModal] = useState({ open: false, departmentCode: '', categoryName: '' });
-  const [complaintModal, setComplaintModal] = useState({
-    open: false, categoryCode: '', categoryName: '', departmentCode: '', departmentName: ''
-  });
 
   const stateCodeMap = {
     'Maharashtra': 'MH', 'Delhi': 'DL', 'Karnataka': 'KA',
@@ -35,8 +32,8 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
     'Meghalaya': 'ML', 'Nagaland': 'NL', 'Tripura': 'TR',
     'Arunachal Pradesh': 'AR', 'Mizoram': 'MZ', 'Sikkim': 'SK',
   };
-  const handleSearchWithQuery = async (query) => {
-    if (!query.trim()) return;
+  const runSearch = useEffectEvent(async (query) => {
+    setSearchQuery(query);
     setIsSearching(true);
     setError(null);
     setNoResults(false);
@@ -44,14 +41,12 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
     setIsTypesetting(true);
     try {
       const stateCode = activeState ? (stateCodeMap[activeState] || '') : '';
-      const url = `${API_BASE}/api/v1/incidents/search?query=${encodeURIComponent(query)}${stateCode ? `&stateCode=${stateCode}` : ''}`;
-      const response = await fetch(url);
-      if (!response.ok) throw new Error('Failed to fetch');
-      const data = await response.json();
-      if (!data.data?.matches || data.data.matches.length === 0) {
+      const params = `query=${encodeURIComponent(query)}${stateCode ? `&stateCode=${stateCode}` : ''}`;
+      const result = await apiFetch(`/api/v1/incidents/search?${params}`);
+      if (!result?.matches?.length) {
         setNoResults(true);
       } else {
-        const match = data.data.matches[0];
+        const match = result.matches[0];
         setSearchData({
           categoryCode: match.categoryCode || '',
           categoryName: match.categoryName,
@@ -60,13 +55,11 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
           headline: `${match.categoryName.toUpperCase()} — ${match.responsibleDepartment.name.toUpperCase()}`,
           department: match.responsibleDepartment.name,
           jurisdiction: match.responsibleDepartment.jurisdictionLevel,
-          score: 'B+',
           date: new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }),
           chain: match.accountabilityChain.map(node => ({ role: node.jurisdictionLevel, name: node.name, bio: node.ministry || '' })),
           official: match.responsibleDepartment.currentOfficials?.[0] ? {
             name: match.responsibleDepartment.currentOfficials[0].fullName,
             title: match.responsibleDepartment.currentOfficials[0].postingTitle,
-            contact: match.responsibleDepartment.currentOfficials[0].contactEmail,
             since: match.responsibleDepartment.currentOfficials[0].startDate,
           } : null,
           actions: match.citizenActions,
@@ -76,71 +69,20 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
           websiteUrl: match.responsibleDepartment.websiteUrl || null,
         });
       }
-    } catch (err) {
+    } catch {
       setError('Could not reach the server. Please try again.');
     } finally {
       setIsSearching(false);
       setTimeout(() => setIsTypesetting(false), 1200);
     }
-  };
+  });
 
   useEffect(() => {
-    if (searchEvent && searchEvent.query && searchEvent.query.trim()) {
-      handleSearchWithQuery(searchEvent.query);
-    }
+    if (!searchEvent?.query?.trim()) return undefined;
+    // Started from a callback so the effect itself does not set state
+    const timer = setTimeout(() => runSearch(searchEvent.query), 0);
+    return () => clearTimeout(timer);
   }, [searchEvent]);
-  const handleSearch = async () => {
-    if (!searchQuery.trim()) return;
-    setIsSearching(true);
-    setError(null);
-    setNoResults(false);
-    setSearchData(null);
-    setIsTypesetting(true);
-
-    try {
-      const stateCode = activeState ? (stateCodeMap[activeState] || '') : '';
-      const url = `${API_BASE}/api/v1/incidents/search?query=${encodeURIComponent(searchQuery)}${stateCode ? `&stateCode=${stateCode}` : ''}`;
-
-      const response = await fetch(url);
-      if (!response.ok) throw new Error('Failed to fetch');
-
-      const data = await response.json();
-
-      if (!data.data?.matches || data.data.matches.length === 0) {
-        setNoResults(true);
-      } else {
-        const match = data.data.matches[0];
-        setSearchData({
-          categoryCode: match.categoryCode,
-          categoryName: match.categoryName,
-          headline: `${match.categoryName.toUpperCase()} — ${match.responsibleDepartment.name.toUpperCase()}`,
-          department: match.responsibleDepartment.name,
-          jurisdiction: match.responsibleDepartment.jurisdictionLevel,
-          score: 'B+',
-          date: new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }),
-          chain: match.accountabilityChain.map(node => ({
-            role: node.jurisdictionLevel,
-            name: node.name,
-            bio: node.ministry || ''
-          })),
-          official: match.responsibleDepartment.currentOfficials?.[0] ? {
-            name: match.responsibleDepartment.currentOfficials[0].fullName,
-            title: match.responsibleDepartment.currentOfficials[0].postingTitle,
-            contact: match.responsibleDepartment.currentOfficials[0].contactEmail,
-            since: match.responsibleDepartment.currentOfficials[0].startDate,
-          } : null,
-          actions: match.citizenActions,
-          acts: match.relevantActs,
-          matchedKeywords: match.matchedKeywords,
-        });
-      }
-    } catch (err) {
-      setError('Could not reach the server. Please try again.');
-    } finally {
-      setIsSearching(false);
-      setTimeout(() => setIsTypesetting(false), 1200);
-    }
-  };
 
   const handleStampClick = (e, callback) => {
     const target = e.currentTarget;
@@ -180,7 +122,7 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
           <div className="vintage-stamp stamp-blue" style={{ display: 'inline-block', fontSize: '1.5rem', animation: 'pulse 1.5s infinite' }}>
             SEARCHING ARCHIVES...
           </div>
-          <p style={{ fontFamily: 'Lora', fontStyle: 'italic', marginTop: '16px', color: 'var(--text-secondary)' }}>Retrieving official records and accountability chains...</p>
+          <p style={{ fontFamily: 'Lora', fontStyle: 'italic', marginTop: '16px', color: 'var(--text-secondary)' }}>Retrieving records and accountability chains...</p>
         </div>
       )}
 
@@ -201,7 +143,7 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
           </h3>
 
           <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid var(--border-color)', paddingBottom: '12px', marginBottom: '24px', fontFamily: 'Playfair Display SC', fontWeight: 'bold' }}>
-            <span>BY CIVIC RECORD CORRESPONDENT</span>
+            <span>Compiled automatically from CivicOS records</span>
             <span>{data.date}</span>
           </div>
 
@@ -217,10 +159,6 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
               <p style={{ margin: '8px 0', display: 'flex', justifyContent: 'space-between' }}>
                 <span>Jurisdiction:</span> <strong>{data.jurisdiction}</strong>
               </p>
-              <p style={{ margin: '8px 0', display: 'flex', justifyContent: 'space-between' }}>
-                <span>Grade:</span>
-                <span className="vintage-stamp stamp-red" style={{ fontSize: '1.2rem', padding: '0 8px' }}>{data.score}</span>
-              </p>
             </div>
 
             {/* Chain of Command */}
@@ -235,15 +173,18 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
             </div>
 
             {/* Current Official */}
-            {data.official && (
-              <div style={{ marginBottom: '24px', padding: '16px', border: '2px solid var(--border-color)', background: 'rgba(0,0,0,0.02)', breakInside: 'avoid' }}>
-                <h4 style={{ fontFamily: 'Playfair Display SC', fontSize: '1rem', borderBottom: '1px solid #1a1a1a', paddingBottom: '8px', marginBottom: '12px' }}>CURRENTLY RESPONSIBLE</h4>
-                <p style={{ fontWeight: 'bold', fontSize: '1.2rem', fontFamily: 'Playfair Display' }}>{data.official.name}</p>
-                <p style={{ fontStyle: 'italic', fontFamily: 'Lora', fontSize: '0.9rem' }}>{data.official.title}</p>
-                {data.official.contact && <p style={{ fontFamily: 'Lora', fontSize: '0.85rem', marginTop: '8px' }}>{data.official.contact}</p>}
-                {data.official.since && <p style={{ fontFamily: 'Lora', fontSize: '0.8rem', color: 'var(--text-secondary)', marginTop: '4px' }}>Since: {data.official.since}</p>}
-              </div>
-            )}
+            <div style={{ marginBottom: '24px', padding: '16px', border: '2px solid var(--border-color)', background: 'rgba(0,0,0,0.02)', breakInside: 'avoid' }}>
+              <h4 style={{ fontFamily: 'Playfair Display SC', fontSize: '1rem', borderBottom: '1px solid #1a1a1a', paddingBottom: '8px', marginBottom: '12px' }}>CURRENTLY RESPONSIBLE</h4>
+              {data.official ? (
+                <>
+                  <p style={{ fontWeight: 'bold', fontSize: '1.2rem', fontFamily: 'Playfair Display' }}>{data.official.name}</p>
+                  <p style={{ fontStyle: 'italic', fontFamily: 'Lora', fontSize: '0.9rem' }}>{data.official.title}</p>
+                  {data.official.since && <p style={{ fontFamily: 'Lora', fontSize: '0.8rem', color: 'var(--text-secondary)', marginTop: '4px' }}>Since: {data.official.since}</p>}
+                </>
+              ) : (
+                <p style={{ fontStyle: 'italic', fontFamily: 'Lora' }}>Officer name not verified</p>
+              )}
+            </div>
 
             {/* Citizen Actions */}
             {data.actions?.length > 0 && (
@@ -271,28 +212,8 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
               </div>
             )}
 
-            {/* Official Portal Links */}
-            {/* Complaint Actions */}
+            {/* Official portal link */}
             <div style={{ marginBottom: '24px', breakInside: 'avoid' }}>
-              <button
-                  onClick={() => setComplaintModal({
-                    open: true,
-                    categoryCode: data.categoryCode,
-                    categoryName: data.department,
-                    departmentCode: data.departmentCode,
-                    departmentName: data.department,
-                  })}
-                  style={{ display: 'block', width: '100%', textAlign: 'center', background: '#00ff88', border: 'none', color: '#0d1117', padding: '12px', marginBottom: '8px', fontSize: '0.85rem', borderRadius: '6px', cursor: 'pointer', fontWeight: 700, fontFamily: 'inherit' }}
-              >
-                FILE COMPLAINT VIA CIVICOS
-              </button>
-              <button
-                  className="search-btn track-btn"
-                  style={{ marginLeft: '12px' }}
-                  onClick={() => setRtiModal({ open: true, departmentCode: match.departmentCode, categoryName: match.categoryCode })}
-              >
-                GENERATE RTI
-              </button>
               {data.complaintPortalUrl && (
                   <a
                       href={data.complaintPortalUrl}
@@ -340,19 +261,15 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
           </div>
         </>
       )}
-      <ComplaintSubmissionForm
-          isOpen={complaintModal.open}
-          onClose={() => setComplaintModal(prev => ({ ...prev, open: false }))}
-          categoryCode={complaintModal.categoryCode}
-          categoryName={complaintModal.categoryName}
-          departmentCode={complaintModal.departmentCode}
-          departmentName={complaintModal.departmentName}
-      />
       <Modal isOpen={!!modalData} onClose={() => setModalData(null)} title={modalData?.title} stampType={modalData?.stamp}>
         <p>{modalData?.content}</p>
       </Modal>
-      {isRtiOpen && <RtiModal onClose={() => setIsRtiOpen(false)} department={data?.department} official={data?.official} departmentCode={data?.departmentCode} categoryCode={data?.categoryCode} />}
-      {isShareCardOpen && <ShareCard onClose={() => setIsShareCardOpen(false)} data={data} />}
+      <Suspense fallback={null}>
+        {isRtiOpen && <RtiModal onClose={() => setIsRtiOpen(false)} department={data?.department} official={data?.official} departmentCode={data?.departmentCode} categoryCode={data?.categoryCode} />}
+      </Suspense>
+      <Suspense fallback={null}>
+        {isShareCardOpen && <ShareCard onClose={() => setIsShareCardOpen(false)} data={data} />}
+      </Suspense>
     </section>
 
   );

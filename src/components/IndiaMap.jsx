@@ -1,6 +1,5 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import India from '@svg-maps/india';
-import { stateFiscalHealth, getFiscalColor } from '../regionMap';
 
 export default function IndiaMap({ onStateSelect }) {
   const [hoveredState, setHoveredState] = useState(null);
@@ -45,10 +44,7 @@ export default function IndiaMap({ onStateSelect }) {
           style={{ position: 'relative', zIndex: 10 }}
         >
           {India.locations.map(location => {
-            const idUpper = location.id.replace('in-', '').toUpperCase();
-            const health = stateFiscalHealth[idUpper] || 'medium';
             const isHovered = hoveredState === location.name;
-            const baseColor = getFiscalColor(health);
 
             return (
               <path
@@ -59,13 +55,13 @@ export default function IndiaMap({ onStateSelect }) {
                 onClick={() => onStateSelect(location.id, location.name)}
                 onMouseEnter={() => setHoveredState(location.name)}
                 onMouseLeave={() => setHoveredState(null)}
-                fill={isHovered ? 'var(--text-primary)' : baseColor}
+                fill={isHovered ? 'var(--text-primary)' : 'var(--bg-primary)'}
                 stroke="var(--border-color)"
                 strokeWidth={isHovered ? '2' : '0.5'}
                 style={{ 
                   cursor: 'var(--cursor-stamp)', 
                   transition: 'fill 0.1s, stroke-width 0.1s',
-                  opacity: isHovered ? 1 : 0.85
+                  opacity: 1
                 }}
               />
             );
@@ -84,21 +80,6 @@ export default function IndiaMap({ onStateSelect }) {
             Map of the Dominion of India. Click a region to view dispatches.
           </p>
         )}
-      </div>
-
-      <div style={{
-        marginTop: '24px', display: 'flex', justifyContent: 'center', gap: '24px',
-        fontFamily: 'Playfair Display SC', fontSize: '0.85rem'
-      }}>
-        <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-          <span style={{ width: '12px', height: '12px', background: 'var(--accent-green)', border: '1px solid #1a1a1a' }}></span> Low Debt
-        </span>
-        <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-          <span style={{ width: '12px', height: '12px', background: 'var(--accent-gold)', border: '1px solid #1a1a1a' }}></span> Stable
-        </span>
-        <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-          <span style={{ width: '12px', height: '12px', background: 'var(--accent-red)', border: '1px solid #1a1a1a' }}></span> High Debt
-        </span>
       </div>
     </div>
   );

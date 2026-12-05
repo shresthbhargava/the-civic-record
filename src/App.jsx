@@ -1,13 +1,18 @@
-import React, { useState, useEffect, useRef } from 'react'
+import { lazy, Suspense, useState, useEffect, useRef } from 'react'
 import Ticker from './components/Ticker'
 import Hero from './components/Hero'
 import AccountabilitySearch from './components/AccountabilitySearch'
 import StateFinancialHealth from './components/StateFinancialHealth'
 import ProjectTracker from './components/ProjectTracker'
 import CivicFeed from './components/CivicFeed'
-import ComplaintTracker from './components/ComplaintTracker'
+import HelpDesk from './help/HelpDesk'
+import { useAuth } from './auth/useAuth'
+import { API_BASE } from './config'
 import { getTranslation, stateToLanguageMap } from './i18n'
 import { regionalImages } from './regionMap'
+
+// Loaded only when someone opens it
+const AuthModal = lazy(() => import('./components/AuthModal'))
 
 
 function App() {
@@ -15,29 +20,32 @@ function App() {
   const [lang, setLang] = useState('en');
   const [pageTurn, setPageTurn] = useState(false);
   const [searchEvent, setSearchEvent] = useState(null);
-  const [backendAwake, setBackendAwake] = useState(false);
-  const [showTracker, setShowTracker] = useState(false);
+  const [backendSlow, setBackendSlow] = useState(false);
+  const [showAuth, setShowAuth] = useState(false);
+  const { user, logout } = useAuth();
   const accountabilityRef = useRef(null);
 
-  // Wake up backend
+  // A sleeping server can take a while. The page shows at once and says so if it is slow.
   useEffect(() => {
-    fetch('https://civicos-r2sf.onrender.com/api/v1/news/edition/today')
-      .then(() => setBackendAwake(true))
-      .catch(() => {
-        // Fallback if fetch fails (e.g. CORS or network error)
-        setTimeout(() => setBackendAwake(true), 5000);
-      });
+    const timer = setTimeout(() => setBackendSlow(true), 3000);
+    const done = () => {
+      clearTimeout(timer);
+      setBackendSlow(false);
+    };
+    fetch(`${API_BASE}/api/v1/status`).then(done).catch(done);
+    return () => clearTimeout(timer);
   }, []);
 
-  // Ink trail logic
+  // Ink trail: at most one dot per frame, however fast the mouse reports
   useEffect(() => {
-    const handleMouseMove = (e) => {
-      // Create a small dot element
+    let point = null;
+    const draw = () => {
       const dot = document.createElement('div');
       dot.className = 'ink-dot';
       // Adjust offset to match pen nib tip (12, 22 roughly)
-      dot.style.left = `${e.clientX - 2}px`;
-      dot.style.top = `${e.clientY - 2}px`;
+      dot.style.left = `${point.x - 2}px`;
+      dot.style.top = `${point.y - 2}px`;
+      point = null;
       document.body.appendChild(dot);
 
       // Fade out and remove
@@ -45,13 +53,14 @@ function App() {
         dot.style.opacity = '0';
         dot.style.transform = 'scale(0.5)';
       }, 50);
-
-      setTimeout(() => {
-        if (dot.parentNode) dot.parentNode.removeChild(dot);
-      }, 350);
+      setTimeout(() => dot.remove(), 350);
+    };
+    const handleMouseMove = (e) => {
+      if (!point) requestAnimationFrame(draw);
+      point = { x: e.clientX, y: e.clientY };
     };
 
-    window.addEventListener('mousemove', handleMouseMove);
+    window.addEventListener('mousemove', handleMouseMove, { passive: true });
     return () => window.removeEventListener('mousemove', handleMouseMove);
   }, []);
 
@@ -82,21 +91,11 @@ function App() {
     }, 800); // Wait for exit animation
   };
 
-  if (!backendAwake) {
-    return (
-      <div style={{ height: '100vh', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', backgroundColor: 'var(--bg-primary)', fontFamily: 'Playfair Display SC', color: 'var(--text-primary)' }}>
-        <h1 className="typewriter-text" style={{ fontSize: '2.5rem', marginBottom: '16px', borderBottom: '2px solid var(--text-primary)', paddingBottom: '8px' }}>
-          WARMING UP THE PRESSES...
-        </h1>
-        <p className="typewriter-text" style={{ fontSize: '1rem', fontFamily: 'Lora', fontStyle: 'italic', animationDelay: '1s', opacity: 0 }}>
-          Retrieving the latest national records. This may take up to 30 seconds...
-        </p>
-        <div style={{ marginTop: '32px', width: '200px', height: '2px', background: 'var(--text-primary)', position: 'relative', overflow: 'hidden' }}>
-          <div style={{ position: 'absolute', top: 0, left: 0, height: '100%', width: '30%', background: 'var(--accent-gold)', animation: 'bg-pan 2s linear infinite' }} />
-        </div>
-      </div>
-    );
-  }
+  // Choosing from the list does what clicking the map does. The map data is already a separate download.
+  const handleRegionName = async (name) => {
+    const { default: India } = await import('@svg-maps/india');
+    handleStateSelect(India.locations.find((l) => l.name === name)?.id ?? null, name);
+  };
 
   return (
     <div className="app-container">
@@ -122,13 +121,19 @@ function App() {
               padding: '4px 12px',
               cursor: 'var(--cursor-stamp)'
             }}
-            onClick={() => setShowTracker(true)}
+            onClick={user ? logout : () => setShowAuth(true)}
           >
-            Track Complaint
+            {user ? 'Sign out' : 'Sign in'}
           </button>
           <span>Vol. 1 &bull; 1947 Edition</span>
         </div>
       </div>
+
+      {backendSlow && (
+        <p role="status" style={{ textAlign: 'center', padding: '8px', fontStyle: 'italic' }}>
+          The server is waking up. Records will appear in a moment.
+        </p>
+      )}
 
       <Ticker />
 
@@ -145,7 +150,9 @@ function App() {
                 accountabilityRef.current?.scrollIntoView({ behavior: 'smooth' });
               }, 100);
             }}
-          />
+          >
+            <HelpDesk key={activeState ?? 'none'} activeState={activeState} onRegionChange={handleRegionName} />
+          </Hero>
 
           <div ref={accountabilityRef} style={{ borderTop: '4px solid var(--border-color)', marginTop: '48px', paddingTop: '48px' }}>
             <AccountabilitySearch activeState={activeState} lang={lang} searchEvent={searchEvent} />
@@ -175,11 +182,15 @@ function App() {
           <h2 style={{ fontSize: '3rem' }}>THE CIVIC RECORD</h2>
           <p className="hindi-text" style={{ fontSize: '1.5rem', marginTop: '12px' }}>{getTranslation(lang, 'tagline')}</p>
           <p style={{ fontStyle: 'italic', fontSize: '1rem', color: 'var(--text-secondary)', marginTop: '24px', fontFamily: 'Lora' }}>
-            Printed by the Free Press Consortium &bull; New Delhi
+            A demonstration project. Not a government service.
           </p>
         </footer>
       </div>
-      {showTracker && <ComplaintTracker isOpen={true} onClose={() => setShowTracker(false)} />}
+      {showAuth && (
+        <Suspense fallback={null}>
+          <AuthModal onClose={() => setShowAuth(false)} />
+        </Suspense>
+      )}
     </div>
   )
 }

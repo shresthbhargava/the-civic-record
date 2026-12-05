@@ -1,11 +1,15 @@
-import React, { useState, useEffect } from 'react';
-import IndiaMap from './IndiaMap';
+import { lazy, Suspense, useState, useEffect } from 'react';
 import './Hero.css';
 import { getTranslation } from '../i18n';
+import { apiFetch } from '../api';
+import { isRecent } from './headlines';
 
-export default function Hero({ activeState, onStateSelect, lang, onSearch }) {
+// The map outlines are large, so the text above them is not made to wait
+const IndiaMap = lazy(() => import('./IndiaMap'));
+
+export default function Hero({ activeState, onStateSelect, lang, onSearch, children }) {
   const today = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
-  const hindiDate = "१४ कार्तिक, शक संवत १९४८";
+  const hindiDate = new Intl.DateTimeFormat('hi-IN-u-ca-indian', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
   const [query, setQuery] = useState('');
   const [todaysEdition, setTodaysEdition] = useState(null);
 
@@ -13,23 +17,15 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch }) {
 
   const tags = ["[Exam Leak]", "[Water Supply]", "[Road Projects]", "[State Debt]", "[Food Safety]"];
   useEffect(() => {
-    fetch('https://civicos-r2sf.onrender.com/api/v1/news/edition/today')
-        .then(res => res.json())
-        .then(data => {
-          if (data.success && data.data) setTodaysEdition(data.data);
+    apiFetch('/api/v1/news/edition/today')
+        .then(edition => {
+          // An old edition, or one built from old stories, is not shown
+          if (edition && isRecent(edition.editionDate) && isRecent(edition.stories?.[0]?.publishedAt)) {
+            setTodaysEdition(edition);
+          }
         })
         .catch(err => console.warn('Edition fetch failed:', err));
   }, []);
-  const refreshEdition = async () => {
-    try {
-      await fetch('https://civicos-r2sf.onrender.com/api/v1/news/edition/generate?force=true', { method: 'POST' });
-      const res = await fetch('https://civicos-r2sf.onrender.com/api/v1/news/edition/today');
-      const data = await res.json();
-      if (data.success && data.data) setTodaysEdition(data.data);
-    } catch (err) {
-      console.warn('Edition refresh failed:', err);
-    }
-  };
 
   return (
     <header className="newspaper-hero">
@@ -44,10 +40,13 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch }) {
         <h2 className="masthead-tagline hindi-text typewriter-text" style={{ animationDelay: '1s' }}>{getTranslation(lang, 'tagline')}</h2>
 
         <div className="masthead-bottom-strip border-top-thick">
-          <span className="motto" style={{ fontFamily: 'Playfair Display', fontStyle: 'italic' }}>Printed and Verified.</span>
+          <span className="motto" style={{ fontFamily: 'Playfair Display', fontStyle: 'italic' }}>A demonstration project.</span>
           <span className="price">Established 2026</span>
         </div>
       </div>
+
+      {/* The practical help sits directly under the masthead */}
+      {children}
 
       {!activeState ? (
         <div className="map-hero-section">
@@ -97,27 +96,8 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch }) {
                   letterSpacing: '0.2em',
                   color: 'var(--text-secondary)'
                 }}>
-                  TODAY'S FRONT PAGE — {new Date(todaysEdition.editionDate).toLocaleDateString('en-IN', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}
+                  FRONT PAGE —{new Date(todaysEdition.editionDate).toLocaleDateString('en-IN', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}
                 </span>
-                  <button
-                      onClick={refreshEdition}
-                      style={{
-                        background: 'none',
-                        border: '1px solid var(--border-color)',
-                        color: 'var(--text-secondary)',
-                        fontFamily: 'Playfair Display SC',
-                        fontSize: '0.7rem',
-                        letterSpacing: '0.15em',
-                        padding: '4px 12px',
-                        cursor: 'pointer',
-                        textTransform: 'uppercase',
-                        transition: 'all 0.2s ease'
-                      }}
-                      onMouseEnter={e => { e.target.style.borderColor = 'var(--text-primary)'; e.target.style.color = 'var(--text-primary)'; }}
-                      onMouseLeave={e => { e.target.style.borderColor = 'var(--border-color)'; e.target.style.color = 'var(--text-secondary)'; }}
-                  >
-                    REFRESH EDITION
-                  </button>
                 </div>
                 <h2 style={{
                   fontFamily: 'Playfair Display SC',
@@ -137,7 +117,10 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch }) {
           )}
 
           <h2 style={{ textAlign: 'center', fontSize: '2.5rem', marginBottom: '8px' }}>Explore The Nation</h2>
-          <IndiaMap onStateSelect={onStateSelect} />
+          {/* The height is held open so the page does not jump when the map arrives */}
+          <Suspense fallback={<div style={{ minHeight: '700px' }} aria-busy="true" />}>
+            <IndiaMap onStateSelect={onStateSelect} />
+          </Suspense>
         </div>
       ) : (
         <div className="state-transition-hero" style={{ textAlign: 'center', padding: '64px 0' }}>

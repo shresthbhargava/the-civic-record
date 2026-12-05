@@ -6,7 +6,7 @@ export const translations = {
     latestDispatches: "Latest Dispatches",
     businessEconomy: "Business & Economy",
     publicTenders: "Public Tenders & Projects Record",
-    deepDive: "Deep Dive Investigation",
+    deepDive: "Accountability Record",
     searchBtn: "SEARCH"
   },
   hi: {
@@ -16,7 +16,7 @@ export const translations = {
     latestDispatches: "नवीनतम समाचार",
     businessEconomy: "व्यापार और अर्थव्यवस्था",
     publicTenders: "सार्वजनिक निविदाएं और परियोजना रिकॉर्ड",
-    deepDive: "गहन जांच",
+    deepDive: "जवाबदेही रिकॉर्ड",
     searchBtn: "खोजें"
   },
   mr: {
@@ -26,7 +26,7 @@ export const translations = {
     latestDispatches: "ताज्या बातम्या",
     businessEconomy: "व्यापार आणि अर्थव्यवस्था",
     publicTenders: "सार्वजनिक निविदा आणि प्रकल्प रेकॉर्ड",
-    deepDive: "सखोल चौकशी",
+    deepDive: "उत्तरदायित्व नोंद",
     searchBtn: "शोधा"
   },
   bn: {
@@ -36,7 +36,7 @@ export const translations = {
     latestDispatches: "সর্বশেষ খবর",
     businessEconomy: "ব্যবসা ও অর্থনীতি",
     publicTenders: "পাবলিক টেন্ডার এবং প্রকল্প রেকর্ড",
-    deepDive: "গভীর তদন্ত",
+    deepDive: "জবাবদিহিতার রেকর্ড",
     searchBtn: "অনুসন্ধান"
   },
   ta: {
@@ -46,7 +46,7 @@ export const translations = {
     latestDispatches: "சமீபத்திய செய்திகள்",
     businessEconomy: "வணிகம் மற்றும் பொருளாதாரம்",
     publicTenders: "பொது ஒப்பந்தங்கள் மற்றும் திட்ட பதிவுகள்",
-    deepDive: "ஆழமான விசாரணை",
+    deepDive: "பொறுப்புக்கூறல் பதிவு",
     searchBtn: "தேடு"
   }
 };

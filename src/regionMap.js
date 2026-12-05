@@ -58,17 +58,3 @@ export const regionalImages = {
   'LD': 'https://images.unsplash.com/photo-1600100397608-f010f41cb839?auto=format&fit=crop&w=1920&q=80',
   'PY': 'https://images.unsplash.com/photo-1600100397608-f010f41cb839?auto=format&fit=crop&w=1920&q=80'
 };
-
-export const stateFiscalHealth = {
-  // Low debt = green (#2D5A27), Med = amber (#B8860B), High = red (#8B0000)
-  'MH': 'medium', 'GJ': 'low', 'KA': 'medium', 'TN': 'high', 'UP': 'high',
-  'DL': 'low', 'PB': 'high', 'BR': 'high', 'WB': 'high', 'RJ': 'high',
-  'MP': 'medium', 'AP': 'high', 'TG': 'medium', 'KL': 'high', 'HR': 'medium'
-  // Defaults to 'medium' if not mapped
-};
-
-export const getFiscalColor = (healthLevel) => {
-  if (healthLevel === 'low') return 'var(--accent-green)';
-  if (healthLevel === 'high') return 'var(--accent-red)';
-  return 'var(--accent-gold)'; // medium
-};

@@ -1,9 +1,8 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import Modal from './Modal';
 import './StateFinancialHealth.css';
 import { getTranslation } from '../i18n';
-
-const API_BASE = 'https://civicos-r2sf.onrender.com';
+import { apiFetch } from '../api';
 
 export default function StateFinancialHealth({ activeState, lang }) {
     const [fiscalData, setFiscalData] = useState([]);
@@ -12,19 +11,13 @@ export default function StateFinancialHealth({ activeState, lang }) {
     const [selectedState, setSelectedState] = useState(null);
 
     useEffect(() => {
-        setLoading(true);
-        setError(null);
-        fetch(`${API_BASE}/api/v1/fiscal-health`)
-            .then(res => {
-                if (!res.ok) throw new Error('Failed to fetch fiscal data');
-                return res.json();
-            })
-            .then(data => {
-                if (data.success && data.data) {
-                    setFiscalData(data.data);
+        apiFetch('/api/v1/fiscal-health')
+            .then(records => {
+                if (records) {
+                    setFiscalData(records);
                 }
             })
-            .catch(err => {
+            .catch(() => {
                 setError('Could not load fiscal records. The ledger office may be closed.');
             })
             .finally(() => setLoading(false));
@@ -63,7 +56,7 @@ export default function StateFinancialHealth({ activeState, lang }) {
                         CONSULTING THE LEDGER...
                     </div>
                     <p style={{ fontFamily: 'Lora', fontStyle: 'italic', marginTop: '16px', color: 'var(--text-secondary)' }}>
-                        Retrieving fiscal records from the treasury...
+                        Retrieving fiscal records...
                     </p>
                 </div>
             </section>
@@ -91,8 +84,13 @@ export default function StateFinancialHealth({ activeState, lang }) {
                 </h3>
             )}
 
-            <p style={{ fontFamily: 'Lora', fontStyle: 'italic', color: 'var(--text-secondary)', marginBottom: '24px', fontSize: '0.95rem' }}>
-                FY {sortedData[0]?.financialYear || '2023-24'} &bull; Data sourced from RBI and State Budget Documents
+            {sortedData[0]?.financialYear && (
+                <p style={{ fontFamily: 'Lora', fontStyle: 'italic', color: 'var(--text-secondary)', marginBottom: '24px', fontSize: '0.95rem' }}>
+                    FY {sortedData[0].financialYear}
+                </p>
+            )}
+            <p style={{ fontFamily: 'Lora', fontStyle: 'italic', color: 'var(--text-secondary)', marginBottom: '24px', fontSize: '0.85rem' }}>
+                Figures are entered by hand and have not been verified.
             </p>
 
             {sortedData.length === 0 ? (
@@ -174,7 +172,7 @@ export default function StateFinancialHealth({ activeState, lang }) {
               </span>
                         </p>
                         <p style={{ fontSize: '0.85rem', fontStyle: 'italic', color: 'var(--text-secondary)', marginTop: '16px' }}>
-                            Source: RBI State Finances Report &amp; State Budget Documents
+                            Figures are entered by hand and have not been verified.
                         </p>
                     </div>
                 )}

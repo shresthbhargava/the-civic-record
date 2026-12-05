@@ -1,0 +1,27 @@
+.help-desk { border: 3px double var(--border-color); padding: 20px; margin: 24px 0 40px; background: var(--bg-primary); overflow-wrap: anywhere; }
+.help-desk h2 { margin-bottom: 4px; }
+.dh-note { font-size: 0.85rem; color: var(--text-secondary); font-style: italic; margin: 6px 0; }
+.dh-state { display: flex; flex-direction: column; gap: 4px; max-width: 360px; margin-top: 10px; font-weight: 700; }
+.help-desk select { font: inherit; padding: 8px; border: 1px solid var(--border-color); background: #fffdf8; width: 100%; }
+.dh-officer { border: 1px solid var(--border-color); padding: 4px 14px 10px; margin-top: 16px; }
+.dh-choices { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.dh-button { font-family: 'Playfair Display SC', serif; font-size: 0.8rem; padding: 8px 12px; background: transparent; color: var(--text-primary); border: 1px solid var(--border-color); }
+.dh-button[aria-pressed="true"] { background: var(--text-primary); color: var(--bg-primary); }
+.dh-options { border: 1px solid var(--border-color); padding: 10px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.dh-options label { display: flex; gap: 8px; align-items: baseline; }
+.dh-answer, .dh-tracked { border-top: 1px solid var(--border-color); margin-top: 16px; padding-top: 12px; }
+.dh-eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.75rem; font-weight: 700; margin: 16px 0 4px; }
+.dh-channels, .dh-tracked ul { list-style: none; }
+.dh-channels li { font-size: 1.1rem; margin: 4px 0; }
+.help-desk a { color: var(--accent-blue); }
+.dh-fields { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+.dh-fields label { display: flex; flex-direction: column; gap: 4px; flex: 1 1 200px; font-size: 0.85rem; }
+.help-desk input:not([type="radio"]), .help-desk textarea { font: inherit; padding: 6px; border: 1px solid var(--border-color); background: #fffdf8; width: 100%; }
+.dh-copy { margin: 10px 0; }
+.dh-copy pre { white-space: pre-wrap; font: inherit; border: 1px dashed var(--border-color); padding: 10px; margin: 8px 0; }
+.dh-steps { padding-left: 20px; }
+.dh-tracked li { border-left: 4px solid var(--border-color); padding: 6px 10px; margin: 10px 0; }
+.dh-tracked li.dh-overdue { border-color: var(--accent-red); }
+.dh-error { color: var(--accent-red); width: 100%; }
+.dh-link { background: none; border: none; text-decoration: underline; font: inherit; font-size: 0.85rem; color: var(--text-primary); }
+.dh-source { font-size: 0.8rem; }

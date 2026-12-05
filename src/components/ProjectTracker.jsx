@@ -1,9 +1,8 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import Modal from './Modal';
 import './ProjectTracker.css';
 import { getTranslation } from '../i18n';
-
-const API_BASE = 'https://civicos-r2sf.onrender.com';
+import { apiFetch } from '../api';
 
 export default function ProjectTracker({ activeState, lang }) {
   const [projects, setProjects] = useState([]);
@@ -12,19 +11,13 @@ export default function ProjectTracker({ activeState, lang }) {
   const [selectedProject, setSelectedProject] = useState(null);
 
   useEffect(() => {
-    setLoading(true);
-    setError(null);
-    fetch(`${API_BASE}/api/v1/projects/active`)
-        .then(res => {
-          if (!res.ok) throw new Error('Failed to fetch projects');
-          return res.json();
-        })
-        .then(data => {
-            if (data.success && Array.isArray(data.data)) {
-                setProjects(data.data);
+    apiFetch('/api/v1/projects/active')
+        .then(list => {
+            if (Array.isArray(list)) {
+                setProjects(list);
             }
         })
-        .catch(err => {
+        .catch(() => {
           setError('Could not load project records. The works department is unreachable.');
         })
         .finally(() => setLoading(false));
@@ -62,7 +55,7 @@ export default function ProjectTracker({ activeState, lang }) {
               SURVEYING WORKSITES...
             </div>
             <p className="typewriter-text" style={{ fontFamily: 'Lora', fontStyle: 'italic', marginTop: '16px', color: 'var(--text-secondary)' }}>
-              Retrieving project progress from field offices...
+              Retrieving project records...
             </p>
           </div>
         </section>
@@ -86,6 +79,9 @@ export default function ProjectTracker({ activeState, lang }) {
 
         <p style={{ fontFamily: 'Lora', fontStyle: 'italic', color: 'var(--text-secondary)', marginBottom: '24px', fontSize: '0.95rem' }}>
           Tracking {displayProjects.length} active government project{displayProjects.length !== 1 ? 's' : ''} across India
+        </p>
+        <p style={{ fontFamily: 'Lora', fontStyle: 'italic', color: 'var(--text-secondary)', marginBottom: '24px', fontSize: '0.85rem' }}>
+          Figures are entered by hand and have not been verified.
         </p>
 
         {displayProjects.length === 0 ? (

@@ -1,32 +1,22 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import './CivicFeed.css';
 import { getTranslation } from '../i18n';
+import { apiFetch } from '../api';
 
-const API_BASE = 'https://civicos-r2sf.onrender.com';
-
-export default function CivicFeed({ activeState, lang }) {
+export default function CivicFeed({ lang }) {
   const [newsItems, setNewsItems] = useState([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`${API_BASE}/api/v1/news/latest`)
-        .then(res => res.json())
-        .then(data => {
-          if (data.success && data.data) {
-            setNewsItems(data.data);
+    apiFetch('/api/v1/news/latest')
+        .then(articles => {
+          if (articles) {
+            setNewsItems(articles);
           }
         })
         .catch(err => console.warn('News fetch failed:', err))
         .finally(() => setLoading(false));
   }, []);
-
-  const getStamp = (category) => {
-    if (!category) return { label: 'UPDATE', cls: 'stamp-blue' };
-    const c = category.toLowerCase();
-    if (c.includes('rti') || c.includes('breaking')) return { label: 'BREAKING NEWS', cls: 'stamp-red' };
-    if (c.includes('audit') || c.includes('investigation')) return { label: 'INVESTIGATION', cls: 'stamp-blue' };
-    return { label: 'EDITORIAL', cls: 'stamp-red' };
-  };
 
   const formatDate = (dateStr) => {
     if (!dateStr) return '';
@@ -53,7 +43,7 @@ export default function CivicFeed({ activeState, lang }) {
                     PRINTING DISPATCHES...
                   </div>
                   <p className="typewriter-text" style={{ fontFamily: 'Lora', fontStyle: 'italic', marginTop: '16px', color: 'var(--text-secondary)' }}>
-                    Receiving latest telegraphs from correspondents...
+                    Fetching the latest news articles...
                   </p>
                 </div>
             )}
@@ -63,15 +53,14 @@ export default function CivicFeed({ activeState, lang }) {
             )}
 
             {primaryNews.map((item, idx) => {
-              const stamp = getStamp(item.category);
               return (
                   <div
                       className={`dispatch-article ${idx !== primaryNews.length - 1 ? 'border-bottom-thin' : ''}`}
                       style={{ marginBottom: idx !== primaryNews.length - 1 ? '32px' : '0', position: 'relative' }}
                       key={item.id}
                   >
-                    <div className={`vintage-stamp ${stamp.cls}`} style={{ position: 'absolute', top: 0, right: 0, fontSize: '0.8rem' }}>
-                      {stamp.label}
+                    <div className="vintage-stamp stamp-blue" style={{ position: 'absolute', top: 0, right: 0, fontSize: '0.8rem' }}>
+                      WIRE
                     </div>
 
                     <span className="dispatch-category" style={{ fontFamily: 'Playfair Display SC', fontWeight: 'bold' }}>
@@ -119,17 +108,8 @@ export default function CivicFeed({ activeState, lang }) {
                         {item.title?.length > 80 ? item.title.substring(0, 80) + '...' : item.title}
                       </p>
                     </li>
-                )) : (
-                    <>
-                      <li style={{ marginBottom: '16px' }}>
-                        <span className="time" style={{ fontFamily: 'monospace', fontWeight: 'bold' }}>14:00</span>
-                        <p>Finance Ministry announces revised GST slabs for public works contractors.</p>
-                      </li>
-                      <li style={{ marginBottom: '16px' }}>
-                        <span className="time" style={{ fontFamily: 'monospace', fontWeight: 'bold' }}>11:30</span>
-                        <p>High Court stays demolition of heritage market complex pending review.</p>
-                      </li>
-                    </>
+                )) : !loading && (
+                    <li style={{ fontFamily: 'Lora', fontStyle: 'italic' }}>No further dispatches.</li>
                 )}
               </ul>
             </div>

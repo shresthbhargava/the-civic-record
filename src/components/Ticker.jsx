@@ -1,23 +1,20 @@
-import React, { useState, useEffect } from 'react';
-
-const API_BASE = 'https://civicos-r2sf.onrender.com';
+import { useState, useEffect } from 'react';
+import { apiFetch } from '../api';
+import { tickerItems } from './headlines';
 
 export default function Ticker() {
     const [headlines, setHeadlines] = useState([]);
 
     useEffect(() => {
-        fetch(`${API_BASE}/api/v1/news/latest`)
-            .then(res => res.json())
-            .then(data => {
-                if (data.success && data.data) {
-                    setHeadlines(data.data.map(article => article.title));
-                }
+        apiFetch('/api/v1/news/latest')
+            .then(articles => {
+                setHeadlines(tickerItems(articles));
             })
             .catch(err => console.warn('Ticker fetch failed:', err));
     }, []);
 
-    // While loading (or if the fetch fails), show nothing rather than
-    // fabricated headlines - an empty ticker is honest, fake news isn't.
+    // With nothing recent to show (or while loading, or if the fetch fails), show
+    // nothing - an empty ticker is honest, fake or stale news isn't.
     if (headlines.length === 0) {
         return null;
     }
@@ -42,16 +39,12 @@ export default function Ticker() {
                 display: 'inline-block',
                 animation: 'marquee 30s linear infinite'
             }}>
-                {headlines.map((headline, idx) => (
+                {/* The list is repeated for seamless scrolling */}
+                {[...headlines, ...headlines].map((item, idx) => (
                     <span key={idx}>
-            {headline} <span style={{ color: 'var(--text-primary)', margin: '0 16px', fontWeight: 'bold' }}>&diams;</span>
-          </span>
-                ))}
-                {/* Duplicate for seamless scrolling */}
-                {headlines.map((headline, idx) => (
-                    <span key={'dup-' + idx}>
-            {headline} <span style={{ color: 'var(--text-primary)', margin: '0 16px', fontWeight: 'bold' }}>&diams;</span>
-          </span>
+                        {item.title} — {item.source}, {item.date}
+                        <span style={{ color: 'var(--text-primary)', margin: '0 16px', fontWeight: 'bold' }}>&diams;</span>
+                    </span>
                 ))}
             </div>
             <style>{`

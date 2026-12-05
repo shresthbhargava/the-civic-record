@@ -1,4 +1,5 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import html2canvas from 'html2canvas';
 
 export default function ShareCard({ onClose, data }) {
@@ -19,7 +20,8 @@ export default function ShareCard({ onClose, data }) {
     }
   }, []);
 
-  return (
+  // Rendered on <body>, so "fixed" means fixed to the screen
+  return createPortal(
     <div style={{
       position: 'fixed', top: 0, left: 0, right: 0, bottom: 0,
       backgroundColor: 'rgba(0,0,0,0.9)', zIndex: 10000,
@@ -40,20 +42,16 @@ export default function ShareCard({ onClose, data }) {
         }}>
           <div style={{ borderBottom: '4px solid #1A1A1A', paddingBottom: '16px', marginBottom: '24px', textAlign: 'center' }}>
             <h1 style={{ fontFamily: 'Playfair Display SC, serif', fontSize: '3rem', margin: 0, lineHeight: 1 }}>THE CIVIC RECORD</h1>
-            <p style={{ fontStyle: 'italic', margin: '8px 0 0 0' }}>Printed & Verified &bull; {data.date}</p>
-          </div>
-          <div style={{ display: 'inline-block', background: '#1a1a1a', color: '#F5F0E8', padding: '4px 8px', fontFamily: 'Playfair Display SC', fontWeight: 'bold', marginBottom: '16px' }}>
-            BREAKING INVESTIGATION
+            <p style={{ fontStyle: 'italic', margin: '8px 0 0 0' }}>A demonstration project &bull; {data.date}</p>
           </div>
           <h2 style={{ fontFamily: 'Playfair Display SC, serif', fontSize: '2.5rem', lineHeight: 1.1, marginBottom: '16px' }}>
-            {data.headline}
+            {data.headline.split(' — ')[0]}
           </h2>
           <p style={{ fontSize: '1.2rem', fontWeight: 'bold', borderLeft: '4px solid #1a1a1a', paddingLeft: '16px', marginBottom: '24px' }}>
-            Department: {data.department} <br/>
-            Accountability Score: {data.score}
+            Responsible department, as recorded here: {data.department}
           </p>
           <p style={{ fontStyle: 'italic', fontSize: '1.1rem' }}>
-            "The public purse is not a bottomless well. Accountability must be enforced."
+            Being responsible is not the same as being at fault. Check with the department before relying on this.
           </p>
         </div>
       </div>
@@ -76,7 +74,7 @@ export default function ShareCard({ onClose, data }) {
             </a>
             
             <a 
-              href={`https://wa.me/?text=Read%20the%20full%20investigation%20at%20The%20Civic%20Record:%20https://thecivicrecord.in`}
+              href={`https://wa.me/?text=${encodeURIComponent(`The Civic Record, a demonstration project: ${window.location.origin}`)}`}
               target="_blank" rel="noopener noreferrer"
               className="vintage-stamp stamp-blue"
               style={{ background: '#25D366', color: '#fff', borderColor: '#fff', textDecoration: 'none', padding: '12px 24px', fontSize: '1.2rem' }}
@@ -90,6 +88,7 @@ export default function ShareCard({ onClose, data }) {
         <p style={{ color: '#fff', fontStyle: 'italic' }}>Typesetting your clipping...</p>
       )}
 
-    </div>
+    </div>,
+    document.body,
   );
 }

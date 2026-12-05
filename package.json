@@ -7,16 +7,14 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
+    "test": "node --test src/help/*.test.js src/components/*.test.js",
     "preview": "vite preview"
   },
   "dependencies": {
     "@svg-maps/india": "^2.0.0",
     "html2canvas": "^1.4.1",
-    "jspdf": "^4.2.1",
     "react": "^19.2.6",
-    "react-dom": "^19.2.6",
-    "react-simple-maps": "^3.0.0",
-    "react-svg-map": "^2.2.0"
+    "react-dom": "^19.2.6"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

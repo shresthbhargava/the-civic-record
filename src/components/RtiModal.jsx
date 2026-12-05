@@ -1,8 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import ReactDOM from 'react-dom';
 import './RtiModal.css';
-
-const API_BASE = 'https://civicos-r2sf.onrender.com';
+import { apiFetch } from '../api';
 
 const stateCodeMap = {
   'Maharashtra': 'MH', 'Delhi': 'DL', 'Karnataka': 'KA',
@@ -74,29 +73,19 @@ export default function RtiModal({ onClose, department, official, categoryCode =
         departmentCode
       };
 
-      const response = await fetch(`${API_BASE}/api/v1/rti/generate`, {
+      const draft = await apiFetch('/api/v1/rti/generate', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(payload),
+        body: payload,
         signal: controller.signal
       });
 
       clearTimeout(timeoutId);
 
-      if (!response.ok) {
-        throw new Error('Server returned an error.');
-      }
-
-      const result = await response.json();
-      
-      if (result.success && result.data) {
-        setDraftData(result.data);
-        setView('DRAFT');
-      } else {
+      if (!draft) {
         throw new Error('Invalid response format.');
       }
+      setDraftData(draft);
+      setView('DRAFT');
     } catch (err) {
       if (err.name === 'AbortError') {
         setError('Server is taking too long. Please try again.');
@@ -154,7 +143,7 @@ export default function RtiModal({ onClose, department, official, categoryCode =
               <div className="rti-form-label">Department</div>
               <div style={{ marginBottom: '12px', fontFamily: 'Lora' }}>{department || 'N/A'}</div>
               <div className="rti-form-label">PIO (Public Information Officer)</div>
-              <div style={{ fontFamily: 'Lora' }}>{official ? `${official.name} — ${official.title}` : 'Officer information not available'}</div>
+              <div style={{ fontFamily: 'Lora' }}>{official ? `${official.name} — ${official.title}` : 'Officer name not verified'}</div>
             </div>
 
             <form onSubmit={(e) => { e.preventDefault(); handleStampClick(e, () => generateDraft(e)); }}>
@@ -220,7 +209,7 @@ export default function RtiModal({ onClose, department, official, categoryCode =
             <div className="rti-readonly-info" style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '8px', marginBottom: '16px' }}>
               <div>
                 <span className="rti-form-label" style={{ display: 'inline', marginRight: '8px' }}>To:</span>
-                <span style={{ fontFamily: 'Lora', fontSize: '0.9rem' }}>{draftData.pioName || 'PIO'}, {draftData.pioDesignation || ''}</span>
+                <span style={{ fontFamily: 'Lora', fontSize: '0.9rem' }}>{official ? `${draftData.pioName}, ${draftData.pioDesignation}` : 'Public Information Officer (Officer name not verified)'}</span>
               </div>
               <div>
                 <span className="rti-form-label" style={{ display: 'inline', marginRight: '8px' }}>Dept:</span>
