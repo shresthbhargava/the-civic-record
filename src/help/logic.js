@@ -68,7 +68,7 @@ const WORDS = {
 
 /** The one problem a typed sentence is about, or null when it is unclear or matches several. */
 export function matchProblem(text) {
-  const words = ` ${String(text ?? '').toLowerCase().replace(/[^a-zऀ-ॿ\s]/g, ' ')} `;
+  const words = ` ${String(text ?? '').toLowerCase().replace(/[^a-z\p{Script=Devanagari}\s]/gu, ' ')} `;
   const hits = Object.entries(WORDS)
     .map(([id, list]) => [id, list.filter((w) => words.includes(` ${w} `) || (w.includes(' ') && words.includes(w))).length])
     .filter(([, n]) => n > 0)
