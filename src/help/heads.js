@@ -29,8 +29,20 @@ const MCD = {
   readOn: READ,
 };
 
+const NDMC = {
+  department: 'New Delhi Municipal Council (the New Delhi area only)',
+  post: 'Chairperson and Member, NDMC',
+  name: 'Sh. Manoj Kumar Dwivedi, IAS',
+  note: 'The NDMC council page carries no date. A report from August 2026 says the Union Home Ministry appointed him.',
+  source: { name: 'NDMC council members page', url: 'https://ndmc.gov.in/council_members.aspx' },
+  readOn: READ,
+};
+
 export const HEADS = {
   Delhi: {
+    'road-ndmc': NDMC,
+    'garbage-ndmc': NDMC,
+    'light-ndmc': NDMC,
     'road-main': PWD_DELHI,
     'drain-main': PWD_DELHI,
     'light-main': PWD_DELHI,
