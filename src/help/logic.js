@@ -55,3 +55,25 @@ export function channelsFor(data, state, problemId) {
   // The general service stays listed: many specific ones cover only part of a state
   return [...specific, ...all.filter((c) => c.for === 'general')];
 }
+
+// Words citizens use for each problem, including Hindi and Hinglish. A sentence that matches
+// one problem clearly selects it; several or none means the citizen is asked to choose.
+const WORDS = {
+  roads: ['road', 'pothole', 'potholes', 'gaddha', 'gadda', 'sadak', 'sadkon', 'सड़क', 'गड्ढा', 'गड्ढे', 'footpath', 'bridge', 'flyover'],
+  garbage: ['garbage', 'trash', 'waste', 'kachra', 'kooda', 'kuda', 'dustbin', 'sweeping', 'कचरा', 'कूड़ा', 'safai', 'सफाई'],
+  water: ['water', 'paani', 'pani', 'tanker', 'tap', 'pipeline', 'जल', 'पानी'],
+  drains: ['drain', 'sewer', 'naali', 'nali', 'nala', 'waterlogging', 'manhole', 'overflow', 'नाली', 'नाला', 'सीवर'],
+  streetlights: ['streetlight', 'streetlights', 'street light', 'lamp', 'lamppost', 'batti', 'बत्ती', 'light'],
+};
+
+/** The one problem a typed sentence is about, or null when it is unclear or matches several. */
+export function matchProblem(text) {
+  const words = ` ${String(text ?? '').toLowerCase().replace(/[^a-zऀ-ॿ\s]/g, ' ')} `;
+  const hits = Object.entries(WORDS)
+    .map(([id, list]) => [id, list.filter((w) => words.includes(` ${w} `) || (w.includes(' ') && words.includes(w))).length])
+    .filter(([, n]) => n > 0)
+    .sort((a, b) => b[1] - a[1]);
+  if (hits.length === 0) return null;
+  if (hits.length > 1 && hits[0][1] === hits[1][1]) return null;
+  return hits[0][0];
+}

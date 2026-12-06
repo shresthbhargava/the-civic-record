@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { PROBLEMS, CHECKED_ON } from './data';
-import { complaintText, channelsFor } from './logic';
+import { complaintText, channelsFor, matchProblem } from './logic';
 import { STATE_OFFICERS, OFFICERS_SOURCE, officerFor } from './states';
 import { STATE_CHANNELS, CHANNELS_READ_ON } from './channels';
 import { headFor } from './heads';
@@ -140,6 +140,17 @@ export default function HelpDesk({ activeState, onRegionChange }) {
   let option = null;
   if (problem && state) option = detailed ? problem.options.find((o) => o.id === optionId) : generalOption(problem);
 
+  const [typed, setTyped] = useState('');
+  const [typedNote, setTypedNote] = useState('');
+  const describe = (e) => {
+    e.preventDefault();
+    if (!typed.trim()) return;
+    if (!state) { setTypedNote('Choose your state or union territory first.'); return; }
+    const id = matchProblem(typed);
+    if (id) { setProblemId(id); setOptionId(''); setTypedNote(''); }
+    else setTypedNote('We could not tell which problem this is. Pick one of the buttons below.');
+  };
+
   const choose = (next) => {
     setState(next);
     setProblemId('');
@@ -160,6 +171,15 @@ export default function HelpDesk({ activeState, onRegionChange }) {
           {Object.keys(STATE_OFFICERS).map((name) => <option key={name} value={name}>{name}</option>)}
         </select>
       </label>
+
+      <form className="dh-describe" onSubmit={describe}>
+        <label>
+          Or describe the problem in your own words
+          <input value={typed} onChange={(e) => setTyped(e.target.value)} maxLength={200} placeholder="for example: pothole outside my house, or kachra nahi utha" />
+        </label>
+        <button type="submit" className="dh-button">Find who is responsible</button>
+        {typedNote && <p className="dh-note" role="status">{typedNote}</p>}
+      </form>
 
       {state && (
         <>
