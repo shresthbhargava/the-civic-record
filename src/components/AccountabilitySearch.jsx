@@ -9,6 +9,8 @@ import { apiFetch } from '../api';
 const RtiModal = lazy(() => import('./RtiModal'));
 const ShareCard = lazy(() => import('./ShareCard'));
 
+const LOCAL_PROBLEMS = /ROAD|WASTE|GARBAGE|WATER|DRAIN|SEWER|STREET|LIGHT|MUNICIPAL/i;
+
 export default function AccountabilitySearch({ activeState, lang, searchEvent }) {
   const [modalData, setModalData] = useState(null);
   const [isTypesetting, setIsTypesetting] = useState(false);
@@ -136,9 +138,13 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
       {/* Results */}
       {!isSearching && data && (
         <>
-          <h3 className="story-headline" style={{ marginBottom: '24px', fontSize: '4.5rem', borderBottom: '6px solid var(--border-color)', paddingBottom: '16px' }}>
-            {data.headline.split('').map((char, index) => (
-              <span key={index} className="typeset-char" style={{ animationDelay: `${index * 0.02}s` }}>{char}</span>
+          <h3 className="story-headline" style={{ marginBottom: '24px', fontSize: 'clamp(1.6rem, 6vw, 4.5rem)', overflowWrap: 'anywhere', borderBottom: '6px solid var(--border-color)', paddingBottom: '16px' }}>
+            {data.headline.split(' ').map((word, w) => (
+              <span key={w} style={{ display: 'inline-block', whiteSpace: 'nowrap', marginRight: '0.3em' }}>
+                {word.split('').map((char, index) => (
+                  <span key={index} className="typeset-char" style={{ animationDelay: `${(w * 8 + index) * 0.02}s` }}>{char}</span>
+                ))}
+              </span>
             ))}
           </h3>
 
@@ -146,6 +152,13 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
             <span>Compiled automatically from CivicOS records</span>
             <span>{data.date}</span>
           </div>
+
+          {LOCAL_PROBLEMS.test(data.categoryCode) && (
+            <p style={{ fontFamily: 'Lora', fontStyle: 'italic', margin: '0 0 24px', padding: '12px', border: '1px dashed var(--border-color)' }}>
+              This result names a national body. For a local problem such as a road, garbage, water, a drain or a streetlight,
+              the office that actually answers is usually your city or state body. Use the buttons under &ldquo;Who is responsible, and how to complain&rdquo; at the top of the page for the checked office, helpline and source.
+            </p>
+          )}
 
           <div className={`four-column-grid ${isTypesetting ? 'slide-in-column' : ''}`}>
 
