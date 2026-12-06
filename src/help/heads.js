@@ -1,5 +1,5 @@
 // Who heads the responsible department. A name is shown only when an official page names that person
-// and the same person is not contradicted by a newer report. Otherwise `name` stays null and the
+// and the same person is not contradicted by a newer report. Checked against the live page when added. Otherwise `name` stays null and the
 // note says why. Re-read the source before changing anything, and update `readOn`.
 const READ = '6 December 2026';
 
@@ -51,6 +51,177 @@ export const HEADS = {
       source: { name: 'Maharashtra PWD officer list (PDF)', url: 'https://cdnbbsr.s3waas.gov.in/s3ea80421fc06a2ed5c7adc1018e0026df/uploads/2025/04/202504081502964977.pdf' },
       readOn: READ,
     },
+  },
+"Meghalaya": {
+    "roads": {
+      "department": "Public Works Department (Roads & Buildings)",
+      "post": "Commissioner & Secretary, PWD (Roads & Buildings)",
+      "name": "Sanjay Goyal",
+      "note": null,
+      "source": {
+        "name": "meghalaya.gov.in (official list)",
+        "url": "https://meghalaya.gov.in/key-contacts/secretaries"
+      },
+      "readOn": "6 December 2026"
+    },
+    "garbage": {
+      "department": "Urban Affairs Department",
+      "post": "Commissioner & Secretary, Urban Affairs",
+      "name": "Vijay Kumar D",
+      "note": null,
+      "source": {
+        "name": "meghalaya.gov.in (official list)",
+        "url": "https://meghalaya.gov.in/key-contacts/secretaries"
+      },
+      "readOn": "6 December 2026"
+    },
+    "water": {
+      "department": "Public Health Engineering Department",
+      "post": "Commissioner & Secretary, PHE",
+      "name": "Pravin Bakshi",
+      "note": null,
+      "source": {
+        "name": "meghalaya.gov.in (official list)",
+        "url": "https://meghalaya.gov.in/key-contacts/secretaries"
+      },
+      "readOn": "6 December 2026"
+    },
+    "drains": {
+      "department": "Urban Affairs Department",
+      "post": "Commissioner & Secretary, Urban Affairs",
+      "name": "Vijay Kumar D",
+      "note": "Drains are usually looked after by the urban or municipal body. Check with the local office first.",
+      "source": {
+        "name": "meghalaya.gov.in (official list)",
+        "url": "https://meghalaya.gov.in/key-contacts/secretaries"
+      },
+      "readOn": "6 December 2026"
+    },
+    "streetlights": {
+      "department": "Urban Affairs Department (local bodies); MeECL in some areas",
+      "post": "Commissioner & Secretary, Urban Affairs",
+      "name": "Vijay Kumar D",
+      "note": "Who maintains streetlights varies by town. This is the urban body’s department; in some areas the power department does.",
+      "source": {
+        "name": "meghalaya.gov.in (official list)",
+        "url": "https://meghalaya.gov.in/key-contacts/secretaries"
+      },
+      "readOn": "6 December 2026"
+    }
+  },
+  "Nagaland": {
+    "roads": {
+      "department": "Public Works Department (Roads & Bridges)",
+      "post": "Chief Engineer, PWD (R&B)",
+      "name": "Swarai Meru",
+      "note": null,
+      "source": {
+        "name": "nagaland.gov.in (official list)",
+        "url": "https://nagaland.gov.in/hods"
+      },
+      "readOn": "6 December 2026"
+    },
+    "garbage": {
+      "department": "Municipal Affairs Department",
+      "post": "Joint Director & HoD, Municipal Affairs",
+      "name": "Temjenrenla Kechu",
+      "note": null,
+      "source": {
+        "name": "nagaland.gov.in (official list)",
+        "url": "https://nagaland.gov.in/hods"
+      },
+      "readOn": "6 December 2026"
+    },
+    "water": {
+      "department": "Public Health Engineering Department",
+      "post": "Chief Engineer, PHED",
+      "name": "L. Leyang Khiamniungan",
+      "note": null,
+      "source": {
+        "name": "nagaland.gov.in (official list)",
+        "url": "https://nagaland.gov.in/hods"
+      },
+      "readOn": "6 December 2026"
+    },
+    "drains": {
+      "department": "Municipal Affairs Department",
+      "post": "Joint Director & HoD, Municipal Affairs",
+      "name": "Temjenrenla Kechu",
+      "note": "Drains are usually looked after by the urban or municipal body. Check with the local office first.",
+      "source": {
+        "name": "nagaland.gov.in (official list)",
+        "url": "https://nagaland.gov.in/hods"
+      },
+      "readOn": "6 December 2026"
+    },
+    "streetlights": {
+      "department": "Municipal Affairs Department; Department of Power in some areas",
+      "post": "Joint Director & HoD, Municipal Affairs",
+      "name": "Temjenrenla Kechu",
+      "note": "Who maintains streetlights varies by town. This is the urban body’s department; in some areas the power department does.",
+      "source": {
+        "name": "nagaland.gov.in (official list)",
+        "url": "https://nagaland.gov.in/hods"
+      },
+      "readOn": "6 December 2026"
+    }
+  },
+  "Sikkim": {
+    "roads": {
+      "department": "Roads & Bridges Department",
+      "post": "PCE-cum-Secretary, Roads & Bridges",
+      "name": "Sailendra Sharma",
+      "note": null,
+      "source": {
+        "name": "sikkim.gov.in (official list)",
+        "url": "https://sikkim.gov.in/mygovernment/whos-who/head-of-departments"
+      },
+      "readOn": "6 December 2026"
+    },
+    "garbage": {
+      "department": "Urban Development & Housing Department",
+      "post": "Commissioner cum Secretary, Urban Development",
+      "name": "Jitendra Singh Raje",
+      "note": null,
+      "source": {
+        "name": "sikkim.gov.in (official list)",
+        "url": "https://sikkim.gov.in/mygovernment/whos-who/head-of-departments"
+      },
+      "readOn": "6 December 2026"
+    },
+    "water": {
+      "department": "Water Security & Public Health Engineering Department",
+      "post": "PCE-cum-Secretary, PHE",
+      "name": "K.C. Sharma",
+      "note": null,
+      "source": {
+        "name": "sikkim.gov.in (official list)",
+        "url": "https://sikkim.gov.in/mygovernment/whos-who/head-of-departments"
+      },
+      "readOn": "6 December 2026"
+    },
+    "drains": {
+      "department": "Urban Development & Housing Department",
+      "post": "Commissioner cum Secretary, Urban Development",
+      "name": "Jitendra Singh Raje",
+      "note": "Drains are usually looked after by the urban or municipal body. Check with the local office first.",
+      "source": {
+        "name": "sikkim.gov.in (official list)",
+        "url": "https://sikkim.gov.in/mygovernment/whos-who/head-of-departments"
+      },
+      "readOn": "6 December 2026"
+    },
+    "streetlights": {
+      "department": "Urban Development & Housing Department; Energy & Power Department in some areas",
+      "post": "Commissioner cum Secretary, Urban Development",
+      "name": "Jitendra Singh Raje",
+      "note": "Who maintains streetlights varies by town. This is the urban body’s department; in some areas the power department does.",
+      "source": {
+        "name": "sikkim.gov.in (official list)",
+        "url": "https://sikkim.gov.in/mygovernment/whos-who/head-of-departments"
+      },
+      "readOn": "6 December 2026"
+    }
   },
   'Uttar Pradesh': {
     roads: {
