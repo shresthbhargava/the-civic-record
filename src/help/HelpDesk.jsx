@@ -3,6 +3,7 @@ import { PROBLEMS, CHECKED_ON } from './data';
 import { complaintText, channelsFor } from './logic';
 import { STATE_OFFICERS, OFFICERS_SOURCE, officerFor } from './states';
 import { STATE_CHANNELS, CHANNELS_READ_ON } from './channels';
+import { headFor } from './heads';
 import Tracking from './Tracking';
 import CopyBox from './CopyBox';
 import IfIgnored from './IfIgnored';
@@ -98,6 +99,17 @@ function Answer({ state, problem, option }) {
       <p className="dh-eyebrow">{option.general ? 'Usually responsible' : 'Responsible'}</p>
       <h3>{option.body}</h3>
       {option.post && <p><strong>Post:</strong> {option.post}</p>}
+      {(() => {
+        const head = headFor(state, option.id, problem.id);
+        if (!head) return <p className="dh-note">We have not yet confirmed who heads the department for this in {state}.</p>;
+        return (
+          <div className="dh-head">
+            <p className="dh-eyebrow">Head of department</p>
+            <p><strong>{head.name ?? 'Name not confirmed'}</strong>, {head.post}</p>
+            <p className="dh-note">{head.department}.{head.note ? ` ${head.note}` : ''} Source: <a href={head.source.url} {...external}>{head.source.name}</a>, read {head.readOn}.</p>
+          </div>
+        );
+      })()}
       {option.note && <p className="dh-note">{option.note}</p>}
       {option.general && <p className="dh-note">This is general guidance; we have not checked which office covers your street.</p>}
 
