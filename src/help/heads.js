@@ -223,6 +223,14 @@ export const HEADS = {
       "readOn": "6 December 2026"
     }
   },
+  Uttarakhand: Object.fromEntries(['garbage', 'drains', 'streetlights'].map((id) => [id, {
+    department: 'Urban Development Department, Uttarakhand',
+    post: 'Secretary, Urban Development',
+    name: 'Mr. Nitesh Kumar Jha',
+    note: 'The department page was last updated on 4 May 2026; a November 2026 news report names the same person. Drains and streetlights are usually looked after by the town\u2019s own body, so check with it first.',
+    source: { name: 'Uttarakhand Urban Development Department who\u2019s who', url: 'https://udd.uk.gov.in/whos-who' },
+    readOn: READ,
+  }])),
   'Uttar Pradesh': {
     roads: {
       department: 'Public Works Department, Uttar Pradesh',
