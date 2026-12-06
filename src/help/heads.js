@@ -246,10 +246,10 @@ export const HEADS = {
   'Uttar Pradesh': {
     roads: {
       department: 'Public Works Department, Uttar Pradesh',
-      post: 'Principal Secretary, Public Works Department. The Engineer-in-Chief (Development) is the head of department.',
-      name: null,
-      note: 'We found the posts on official lists but no official page naming the current holders.',
-      source: { name: 'CAG list of UP auditee units', url: 'https://cag.gov.in/ag2/uttar-pradesh/en/page-ag2-uttar-pradesh-section-function-auditee-units-amg-iv' },
+      post: 'Principal Secretary, Public Works Department',
+      name: 'Shri Ajay Chauhan',
+      note: 'The department\u2019s home page names him but carries no date. A November 2026 transfer report still lists him as Principal Secretary, PWD, with an extra charge elsewhere. The Engineer-in-Chief (Development) is the head of department.',
+      source: { name: 'UP PWD website', url: 'https://uppwd.gov.in/' },
       readOn: READ,
     },
   },
