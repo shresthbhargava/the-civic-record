@@ -25,3 +25,7 @@
 .dh-error { color: var(--accent-red); width: 100%; }
 .dh-link { background: none; border: none; text-decoration: underline; font: inherit; font-size: 0.85rem; color: var(--text-primary); }
 .dh-source { font-size: 0.8rem; }
+
+.dh-describe { margin: 16px 0; display: grid; gap: 8px; }
+.dh-describe label { display: grid; gap: 4px; font-weight: 600; }
+.dh-describe input { padding: 10px; font: inherit; border: 1px solid currentColor; background: transparent; max-width: 100%; }

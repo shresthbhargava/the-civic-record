@@ -46,3 +46,19 @@ test('a draft with no known office leaves a blank to fill, not a vague phrase', 
   const text = complaintText({ body: '', problem: 'Water supply', location: '', since: '', details: '' });
   assert.match(text, /^To: \[name of the office\]/);
 });
+
+import { matchProblem } from './logic.js';
+
+test('a typed sentence selects the one problem it is about', () => {
+  assert.equal(matchProblem('big pothole on my road'), 'roads');
+  assert.equal(matchProblem('kachra nahi utha raha'), 'garbage');
+  assert.equal(matchProblem('Street light not working'), 'streetlights');
+  assert.equal(matchProblem('gali mein sewer overflow'), 'drains');
+  assert.equal(matchProblem('no paani since morning'), 'water');
+});
+
+test('an unclear or mixed sentence selects nothing', () => {
+  assert.equal(matchProblem('hello'), null);
+  assert.equal(matchProblem(''), null);
+  assert.equal(matchProblem('road and garbage'), null);
+});

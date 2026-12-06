@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { PROBLEMS, CHECKED_ON } from './data';
-import { complaintText, channelsFor } from './logic';
+import { complaintText, channelsFor, matchProblem } from './logic';
 import { STATE_OFFICERS, OFFICERS_SOURCE, officerFor } from './states';
 import { STATE_CHANNELS, CHANNELS_READ_ON } from './channels';
+import { headFor } from './heads';
 import Tracking from './Tracking';
 import CopyBox from './CopyBox';
 import IfIgnored from './IfIgnored';
@@ -98,6 +99,17 @@ function Answer({ state, problem, option }) {
       <p className="dh-eyebrow">{option.general ? 'Usually responsible' : 'Responsible'}</p>
       <h3>{option.body}</h3>
       {option.post && <p><strong>Post:</strong> {option.post}</p>}
+      {(() => {
+        const head = headFor(state, option.id, problem.id);
+        if (!head) return <p className="dh-note">We have not yet confirmed who heads the department for this in {state}.</p>;
+        return (
+          <div className="dh-head">
+            <p className="dh-eyebrow">Head of department</p>
+            <p><strong>{head.name ?? 'Name not confirmed'}</strong>, {head.post}</p>
+            <p className="dh-note">{head.department}.{head.note ? ` ${head.note}` : ''} Source: <a href={head.source.url} {...external}>{head.source.name}</a>, read {head.readOn}.</p>
+          </div>
+        );
+      })()}
       {option.note && <p className="dh-note">{option.note}</p>}
       {option.general && <p className="dh-note">This is general guidance; we have not checked which office covers your street.</p>}
 
@@ -128,6 +140,17 @@ export default function HelpDesk({ activeState, onRegionChange }) {
   let option = null;
   if (problem && state) option = detailed ? problem.options.find((o) => o.id === optionId) : generalOption(problem);
 
+  const [typed, setTyped] = useState('');
+  const [typedNote, setTypedNote] = useState('');
+  const describe = (e) => {
+    e.preventDefault();
+    if (!typed.trim()) return;
+    if (!state) { setTypedNote('Choose your state or union territory first.'); return; }
+    const id = matchProblem(typed);
+    if (id) { setProblemId(id); setOptionId(''); setTypedNote(''); }
+    else setTypedNote('We could not tell which problem this is. Pick one of the buttons below.');
+  };
+
   const choose = (next) => {
     setState(next);
     setProblemId('');
@@ -148,6 +171,15 @@ export default function HelpDesk({ activeState, onRegionChange }) {
           {Object.keys(STATE_OFFICERS).map((name) => <option key={name} value={name}>{name}</option>)}
         </select>
       </label>
+
+      <form className="dh-describe" onSubmit={describe}>
+        <label>
+          Or describe the problem in your own words
+          <input value={typed} onChange={(e) => setTyped(e.target.value)} maxLength={200} placeholder="for example: pothole outside my house, or kachra nahi utha" />
+        </label>
+        <button type="submit" className="dh-button">Find who is responsible</button>
+        {typedNote && <p className="dh-note" role="status">{typedNote}</p>}
+      </form>
 
       {state && (
         <>
