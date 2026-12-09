@@ -33,6 +33,10 @@ A failed run (GitHub emails you) means a source changed its layout or could not 
 
 **One-time setting:** in the repository's **Settings → Actions → General**, tick "Allow GitHub Actions to create and approve pull requests", or the job cannot open its pull request.
 
+Each card says when its data was last checked ("Checked here 9 December 2026 (3 days ago)") and shows a warning once that is more than 60 days old. For officers and MPs that date comes from `src/data/checked.json`, which the robot renews when the official source still matches. It goes through the same pull request, and on its own at most about every three weeks, so there is no weekly date-only pull request. Hand-checked files (`channels.js`, `data.js`, `heads.js`) show the date in them, so they warn once they are left unchecked for two months.
+
+Every card that names a person has a "Wrong name or post? Tell us" link. It opens a prefilled GitHub issue holding only what the card shows, and asks for the official page with the correct name.
+
 Hand-kept judgements go in `scripts/collect/overrides.json`, as `{ "State": { "name": null, "reason": "why" } }`; each pull request lists every override applied.
 
 To run the collection yourself: `node scripts/collect/weekly.js` (it writes the files and `.collect/pr-body.md`).

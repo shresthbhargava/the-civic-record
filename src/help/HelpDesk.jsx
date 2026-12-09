@@ -8,6 +8,7 @@ import Tracking from './Tracking';
 import CopyBox from './CopyBox';
 import IfIgnored from './IfIgnored';
 import PincodeLookup from './PincodeLookup';
+import { DateAge, StaleWarning, ReportWrong } from './CheckedNote';
 import './HelpDesk.css';
 
 const external = { target: '_blank', rel: 'noopener noreferrer' };
@@ -29,12 +30,16 @@ function OfficerCard({ state }) {
   return (
     <div className="dh-officer">
       <p className="dh-eyebrow">Public grievance officer, {state} government</p>
-      <h3>{officer.name ?? officer.post}</h3>
-      {officer.name && <p>{officer.post}</p>}
+      {/* The post comes first: it stays the same when the person is transferred */}
+      <h3>{officer.post}</h3>
+      <p>{officer.name ? <>Named on the official list: <strong>{officer.name}</strong></> : 'The official list does not print a name for this post.'}</p>
       <p className="dh-note">
         Answers for grievances against state government bodies. Not the engineer or inspector for your street, so complain locally first.
-        Source: <a href={OFFICERS_SOURCE.url} {...external}>CPGRAMS nodal officer list</a>, {OFFICERS_SOURCE.pageUpdated ? `page dated ${OFFICERS_SOURCE.pageUpdated}, ` : ''}updated here {OFFICERS_SOURCE.readOn}.
+        Source: <a href={OFFICERS_SOURCE.url} {...external}>CPGRAMS nodal officer list</a>{OFFICERS_SOURCE.pageUpdated ? `, page dated ${OFFICERS_SOURCE.pageUpdated}` : ''}.
+        Checked here <DateAge date={OFFICERS_SOURCE.checkedOn} />.
       </p>
+      <StaleWarning date={OFFICERS_SOURCE.checkedOn} />
+      <ReportWrong card={`Public grievance officer, ${state} government`} post={officer.post} name={officer.name} source={OFFICERS_SOURCE.url} checkedOn={OFFICERS_SOURCE.checkedOn} />
     </div>
   );
 }
@@ -65,7 +70,8 @@ function StateChannels({ state, problem }) {
           </li>
         ))}
       </ul>
-      <p className="dh-note">Read on the official pages shown, {CHANNELS_READ_ON}. We have not phoned the numbers.</p>
+      <p className="dh-note">Read on the official pages shown, <DateAge date={CHANNELS_READ_ON} />. We have not phoned the numbers.</p>
+      <StaleWarning date={CHANNELS_READ_ON} />
     </>
   );
 }
@@ -85,8 +91,9 @@ function DelhiChannels({ option }) {
         {option.time?.url && <> (<a href={option.time.url} {...external}>where this is stated</a>)</>}
       </p>
       <p className="dh-note">
-        Source: <a href={option.source.url} {...external}>{option.source.name}</a>, read {CHECKED_ON}. We have not phoned the numbers.
+        Source: <a href={option.source.url} {...external}>{option.source.name}</a>, read <DateAge date={CHECKED_ON} />. We have not phoned the numbers.
       </p>
+      <StaleWarning date={CHECKED_ON} />
     </>
   );
 }
@@ -106,8 +113,11 @@ function Answer({ state, problem, option }) {
         return (
           <div className="dh-head">
             <p className="dh-eyebrow">Head of department</p>
-            <p><strong>{head.name ?? 'Name not confirmed'}</strong>, {head.post}</p>
-            <p className="dh-note">{head.department}.{head.note ? ` ${head.note}` : ''} Source: <a href={head.source.url} {...external}>{head.source.name}</a>, read {head.readOn}.</p>
+            <p><strong>{head.post}</strong></p>
+            <p>{head.name ? <>Named on the official page: <strong>{head.name}</strong></> : 'Name not confirmed.'}</p>
+            <p className="dh-note">{head.department}.{head.note ? ` ${head.note}` : ''} Source: <a href={head.source.url} {...external}>{head.source.name}</a>, read <DateAge date={head.readOn} />.</p>
+            <StaleWarning date={head.readOn} />
+            <ReportWrong card={`Head of department, ${head.department}${head.department.includes(state) ? "" : `, ${state}`}`} post={head.post} name={head.name} source={head.source.url} checkedOn={head.readOn} />
           </div>
         );
       })()}

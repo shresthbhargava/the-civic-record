@@ -36,6 +36,7 @@ jobs:
           commit-message: 'data: officers and MPs from official sources'
           add-paths: |
             src/data/state-officers.json
+            src/data/checked.json
             public/data/mps.json
           delete-branch: true
 
