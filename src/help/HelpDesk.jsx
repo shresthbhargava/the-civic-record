@@ -8,6 +8,7 @@ import Tracking from './Tracking';
 import CopyBox from './CopyBox';
 import IfIgnored from './IfIgnored';
 import PincodeLookup from './PincodeLookup';
+import DistrictCollector from './DistrictCollector';
 import { DateAge, StaleWarning, ReportWrong } from './CheckedNote';
 import './HelpDesk.css';
 
@@ -217,6 +218,7 @@ export default function HelpDesk({ activeState, onRegionChange }) {
           )}
 
           {option && <Answer key={`${state}-${option.id}`} state={state} problem={problem} option={option} />}
+          <DistrictCollector key={state} state={state} />
           <OfficerCard state={state} />
         </>
       )}

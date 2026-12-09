@@ -21,6 +21,14 @@ test('a host outside the official list is never fetched', async () => {
   assert.equal(called, false);
 });
 
+test('government domains are allowed, look-alikes are not', async () => {
+  const ok = answer('<p>ok</p>');
+  assert.equal(await fetchOfficial('https://jalaun.nic.in/whos-who/', { fetchImpl: ok }), '<p>ok</p>');
+  assert.equal(await fetchOfficial('https://pune.gov.in/whos-who/', { fetchImpl: ok }), '<p>ok</p>');
+  await assert.rejects(fetchOfficial('https://nic.in.example.com/', { fetchImpl: ok }), /not allowed/);
+  await assert.rejects(fetchOfficial('https://fakegov.in/', { fetchImpl: ok }), /not allowed/);
+});
+
 test('a page showing gambling spam is rejected', async () => {
   await assert.rejects(
     fetchOfficial('https://pgportal.gov.in/x', { fetchImpl: answer('<p>Daftar Slot Gacor hari ini</p>') }), /spam/);
@@ -85,6 +93,11 @@ test('dotted phone numbers and pincodes count as contact details', () => {
   assert.equal(hasContactDetail('0771.222.1234'), true);
   assert.equal(hasContactDetail('Mahanadi Bhawan, Raipur-492002'), true);
   assert.equal(hasContactDetail('Deputy Secretary (PG-2)'), false);
+});
+
+test('emails written out as [at] and [dot] count as contact details', () => {
+  assert.equal(hasContactDetail('dmjal[at]nic[dot]in'), true);
+  assert.equal(hasContactDetail('dm (at) nic (dot) in'), true);
 });
 
 test('Keralam is the site\'s Kerala', () => {

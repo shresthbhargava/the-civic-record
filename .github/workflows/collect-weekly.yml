@@ -1,4 +1,4 @@
-name: Collect officers and MPs
+name: Collect officers, MPs and District Collectors
 
 # Proposes changes as a pull request; nothing goes live until a person merges it.
 on:
@@ -31,13 +31,14 @@ jobs:
         uses: peter-evans/create-pull-request@v7
         with:
           branch: data/weekly
-          title: 'Data update: officers and MPs'
+          title: 'Data update: officers, MPs and District Collectors'
           body-path: .collect/pr-body.md
           commit-message: 'data: officers and MPs from official sources'
           add-paths: |
             src/data/state-officers.json
             src/data/checked.json
             public/data/mps.json
+            public/data/districts.json
           delete-branch: true
 
       - name: Report a source that could not be read

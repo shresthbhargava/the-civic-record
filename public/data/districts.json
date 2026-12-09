@@ -1,0 +1,5531 @@
+{
+  "meta": {
+    "source": "https://igod.gov.in/sg/district/states",
+    "collectedOn": "9 December 2026"
+  },
+  "rows": {
+    "Adilabad, Telangana": {
+      "state": "Telangana",
+      "district": "Adilabad",
+      "post": "District Collector & Magistrate",
+      "name": "Sri. Rajarshi Shah, I.A.S.",
+      "source": "https://adilabad.nic.in/whos-who/"
+    },
+    "Agar-Malwa, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Agar-Malwa",
+      "post": "Collector and District Magistrate",
+      "name": "Dr. Sher Singh Meena (IAS)",
+      "source": "https://agarmalwa.nic.in/whos-who/"
+    },
+    "Agra, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Agra",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ahilyanagar, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Ahilyanagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ahmedabad, Gujarat": {
+      "state": "Gujarat",
+      "district": "Ahmedabad",
+      "post": "Collector, Ahmedabad",
+      "name": "Shri Bhavya Verma, IAS",
+      "source": "https://ahmedabad.nic.in/whos-who/"
+    },
+    "Aizawl, Mizoram": {
+      "state": "Mizoram",
+      "district": "Aizawl",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ajmer, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Ajmer",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Akola, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Akola",
+      "post": "Collector",
+      "name": "Varsha Meena (IAS)",
+      "source": "https://akola.gov.in/whos-who/"
+    },
+    "Alappuzha, Kerala": {
+      "state": "Kerala",
+      "district": "Alappuzha",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Aligarh, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Aligarh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Alipurduar, West Bengal": {
+      "state": "West Bengal",
+      "district": "Alipurduar",
+      "post": "District Magistrate & Collector",
+      "name": "Ms. Mayuri Vasu, I.A.S.",
+      "source": "https://alipurduar.gov.in/whos-who/"
+    },
+    "Alirajpur, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Alirajpur",
+      "post": "Collector and District Magistrate",
+      "name": "Mrs. Neetu Mathur (IAS)",
+      "source": "https://alirajpur.nic.in/whos-who/"
+    },
+    "Alluri Sitharama Raju, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Alluri Sitharama Raju",
+      "post": "DM&HO",
+      "name": "ITDA Office, Paderu",
+      "source": "https://allurisitharamaraju.ap.gov.in/whos-who/"
+    },
+    "Almora, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Almora",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Alwar, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Alwar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ambala, Haryana": {
+      "state": "Haryana",
+      "district": "Ambala",
+      "post": "Deputy Commissioner,Ambala",
+      "name": "Sh. Sachin Gupta ,IAS",
+      "source": "https://ambala.gov.in/whos-who/"
+    },
+    "Ambedkar Nagar, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Ambedkar Nagar",
+      "post": "District Magistrate",
+      "name": "Smt. Eesha Priya",
+      "source": "https://ambedkarnagar.nic.in/whos-who/"
+    },
+    "Amethi, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Amethi",
+      "post": "District Magistrate",
+      "name": "Sh. Shashank Chaudhary,IAS",
+      "source": "https://amethi.nic.in/whos-who/"
+    },
+    "Amravati, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Amravati",
+      "post": "Collector Amravati",
+      "name": "Shri. Ashish Yerekar, IAS",
+      "source": "https://amravati.gov.in/whos-who/"
+    },
+    "Amreli, Gujarat": {
+      "state": "Gujarat",
+      "district": "Amreli",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Amritsar, Punjab": {
+      "state": "Punjab",
+      "district": "Amritsar",
+      "post": "Deputy Commissioner",
+      "name": "Sh. Dalwinderjit Singh, IAS",
+      "source": "https://amritsar.nic.in/whos-who/"
+    },
+    "Amroha, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Amroha",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Anakapalli, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Anakapalli",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Anand, Gujarat": {
+      "state": "Gujarat",
+      "district": "Anand",
+      "post": "Collector",
+      "name": "Shri Utsav Gautam, IAS",
+      "source": "https://anand.nic.in/whos-who/"
+    },
+    "Ananthapuramu, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Ananthapuramu",
+      "post": "Collector & District Magistrate",
+      "name": "Sri O.Anand I.A.S.",
+      "source": "https://ananthapuramu.ap.gov.in/whos-who/"
+    },
+    "Anantnag, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Anantnag",
+      "post": "Deputy Commissioner",
+      "name": "Dr. Bilal Mohiuddin Bhat , IAS",
+      "source": "https://anantnag.nic.in/whos-who/"
+    },
+    "Anjaw, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Anjaw",
+      "post": "Deputy Commissioner,Anjaw",
+      "name": "Shri Millo Kojin",
+      "source": "https://anjaw.nic.in/whos-who/"
+    },
+    "Annamayya, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Annamayya",
+      "post": "Collector & District Magistrate",
+      "name": "Sri Nishant Kumar, IAS",
+      "source": "https://annamayya.ap.gov.in/whos-who/"
+    },
+    "Anugola, Odisha": {
+      "state": "Odisha",
+      "district": "Anugola",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Anuppur, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Anuppur",
+      "post": "Collector and District Magistrate",
+      "name": "Mr. Ratnakar Jha",
+      "source": "https://anuppur.nic.in/whos-who/"
+    },
+    "Araria, Bihar": {
+      "state": "Bihar",
+      "district": "Araria",
+      "post": "District Magistrate",
+      "name": "Shri Vinod Duhan (IAS)",
+      "source": "https://araria.nic.in/whos-who/"
+    },
+    "Ariyalur, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Ariyalur",
+      "post": "District Collector",
+      "name": "Tmt. N. Mirunalini, I.A.S.",
+      "source": "https://ariyalur.nic.in/whos-who/"
+    },
+    "Arvalli, Gujarat": {
+      "state": "Gujarat",
+      "district": "Arvalli",
+      "post": "Collector & DM",
+      "name": "Shri Milind Bapna, IAS",
+      "source": "https://arvalli.nic.in/whos-who/"
+    },
+    "Arwal, Bihar": {
+      "state": "Bihar",
+      "district": "Arwal",
+      "post": "DISTRICT COLLECTOR -CUM-DISTRICT MAGISTRATE",
+      "name": "Smt Amrisha Bains, I.A.S",
+      "source": "https://arwal.nic.in/whos-who/"
+    },
+    "Ashoknagar, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Ashoknagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Auraiya, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Auraiya",
+      "post": "District Magistrate",
+      "name": "Shri Brijesh Kumar (I.A.S.)",
+      "source": "https://auraiya.nic.in/whos-who/"
+    },
+    "Aurangabad, Bihar": {
+      "state": "Bihar",
+      "district": "Aurangabad",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ayodhya, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Ayodhya",
+      "post": "DM",
+      "name": "Shashank Tripathi, IAS",
+      "source": "https://ayodhya.nic.in/whos-who/"
+    },
+    "Azamgarh, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Azamgarh",
+      "post": "District Magistrate",
+      "name": "Shri Ravindra Kumar (IAS )",
+      "source": "https://azamgarh.nic.in/whos-who/"
+    },
+    "Bagalkote, Karnataka": {
+      "state": "Karnataka",
+      "district": "Bagalkote",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bageshwar, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Bageshwar",
+      "post": "District Magistrate",
+      "name": "Smt Apurva Pandey, IAS",
+      "source": "https://bageshwar.nic.in/whos-who/"
+    },
+    "Baghpat, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Baghpat",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bahraich, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Bahraich",
+      "post": "District Magistrate",
+      "name": "Rajesh Kumar Pandey, IAS",
+      "source": "https://bahraich.nic.in/whos-who/"
+    },
+    "Bajali, Assam": {
+      "state": "Assam",
+      "district": "Bajali",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Baksa, Assam": {
+      "state": "Assam",
+      "district": "Baksa",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Balaghat, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Balaghat",
+      "post": "Collector",
+      "name": "Mr. Aditya Singh",
+      "source": "https://balaghat.nic.in/whos-who/"
+    },
+    "Balangir, Odisha": {
+      "state": "Odisha",
+      "district": "Balangir",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Baleshwar, Odisha": {
+      "state": "Odisha",
+      "district": "Baleshwar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ballari, Karnataka": {
+      "state": "Karnataka",
+      "district": "Ballari",
+      "post": "Deputy Commissioner & District Magistrate",
+      "name": "K Nagendraprasad, IAS",
+      "source": "https://ballari.nic.in/whos-who/"
+    },
+    "Ballia, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Ballia",
+      "post": "District Magistrate",
+      "name": "Gyanendra Singh, IAS",
+      "source": "https://ballia.nic.in/whos-who/"
+    },
+    "Balod, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Balod",
+      "post": "Collector & District Magistrate",
+      "name": "Ms. Divya Umesh Mishra",
+      "source": "https://balod.gov.in/whos-who/"
+    },
+    "Balodabazar-Bhatapara, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Balodabazar-Bhatapara",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Balotra, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Balotra",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Balrampur-Ramanujganj, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Balrampur-Ramanujganj",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Balrampur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Balrampur",
+      "post": "District Magistrate",
+      "name": "Mr. Vipin Kumar Jain",
+      "source": "https://balrampur.nic.in/whos-who/"
+    },
+    "Banas Kantha, Gujarat": {
+      "state": "Gujarat",
+      "district": "Banas Kantha",
+      "post": "Collector, Banaskantha",
+      "name": "Shri Mihir Pravinkumar Patel",
+      "source": "https://banaskantha.nic.in/whos-who/"
+    },
+    "Banda, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Banda",
+      "post": "District Magistrate Banda",
+      "name": "Shri Amit Aasery (IAS)",
+      "source": "https://banda.nic.in/whos-who/"
+    },
+    "Bandipora, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Bandipora",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Banka, Bihar": {
+      "state": "Bihar",
+      "district": "Banka",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bankura, West Bengal": {
+      "state": "West Bengal",
+      "district": "Bankura",
+      "post": "District Magistrate & Collector",
+      "name": "Shri Aneesh Dasgupta, IAS",
+      "source": "https://bankura.gov.in/whos-who/"
+    },
+    "Banswara, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Banswara",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bapatla, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Bapatla",
+      "post": "Collector & District Magistrate",
+      "name": "Sri Dr. V Vinod Kumar, IAS",
+      "source": "https://bapatla.ap.gov.in/whos-who/"
+    },
+    "Bara Banki, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Bara Banki",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Baragada, Odisha": {
+      "state": "Odisha",
+      "district": "Baragada",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Baramulla, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Baramulla",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Baran, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Baran",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bareilly, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Bareilly",
+      "post": "District Magistrate",
+      "name": "Sh Avinash Singh",
+      "source": "https://bareilly.nic.in/whos-who/"
+    },
+    "Barmer, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Barmer",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Barnala, Punjab": {
+      "state": "Punjab",
+      "district": "Barnala",
+      "post": "Deputy Commissioner, Barnala",
+      "name": "Abhijeet Kaplish, IAS",
+      "source": "https://barnala.gov.in/whos-who/"
+    },
+    "Barpeta, Assam": {
+      "state": "Assam",
+      "district": "Barpeta",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Barwani, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Barwani",
+      "post": "Collector and District Magistrate",
+      "name": "Smt. Jayati Singh (I.A.S.)",
+      "source": "https://barwani.nic.in/whos-who/"
+    },
+    "Bastar, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Bastar",
+      "post": "Collector & District Magistrate",
+      "name": "Akash Chhikara(IAS)",
+      "source": "https://bastar.gov.in/whos-who/"
+    },
+    "Basti, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Basti",
+      "post": "DM Basti",
+      "name": "Smt. Krittika Jyotsna",
+      "source": "https://basti.nic.in/whos-who/"
+    },
+    "Bathinda, Punjab": {
+      "state": "Punjab",
+      "district": "Bathinda",
+      "post": "Deputy Commissioner Bathinda",
+      "name": "Sh. Rajesh Dhiman, IAS",
+      "source": "https://bathinda.nic.in/whos-who/"
+    },
+    "Beawar, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Beawar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Beed, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Beed",
+      "post": "District Collector & Magistrate",
+      "name": "Shri. Vivek Johnson, I.A.S",
+      "source": "https://beed.gov.in/whos-who/"
+    },
+    "Begusarai, Bihar": {
+      "state": "Bihar",
+      "district": "Begusarai",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Belagavi, Karnataka": {
+      "state": "Karnataka",
+      "district": "Belagavi",
+      "post": "DC Belagavi",
+      "name": "Mohammad Roshan, IAS",
+      "source": "https://belagavi.nic.in/whos-who/"
+    },
+    "Bemetara, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Bemetara",
+      "post": "Collector & District Magistrate",
+      "name": "Ms. Pratishtha Mamgain (IAS)",
+      "source": "https://bemetara.gov.in/whos-who/"
+    },
+    "Bengaluru Rural, Karnataka": {
+      "state": "Karnataka",
+      "district": "Bengaluru Rural",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bengaluru South, Karnataka": {
+      "state": "Karnataka",
+      "district": "Bengaluru South",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bengaluru Urban, Karnataka": {
+      "state": "Karnataka",
+      "district": "Bengaluru Urban",
+      "post": "Deputy Commissioner & District Magistrate",
+      "name": "Shri. P.S.Kantharaju, IAS",
+      "source": "https://bengaluruurban.nic.in/whos-who/"
+    },
+    "Betul, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Betul",
+      "post": "Collector & District Magistrate",
+      "name": "Dr. Saurabh Sanjay Sonawane",
+      "source": "https://betul.nic.in/whos-who/"
+    },
+    "Bhadohi, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Bhadohi",
+      "post": "District Magistrate",
+      "name": "Shri Anil Kumar Singh",
+      "source": "https://bhadohi.nic.in/whos-who/"
+    },
+    "Bhadradri Kothagudem, Telangana": {
+      "state": "Telangana",
+      "district": "Bhadradri Kothagudem",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bhadrak, Odisha": {
+      "state": "Odisha",
+      "district": "Bhadrak",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bhagalpur, Bihar": {
+      "state": "Bihar",
+      "district": "Bhagalpur",
+      "post": "District Magistrate",
+      "name": "Alankrita Pandey",
+      "source": "https://bhagalpur.nic.in/whos-who/"
+    },
+    "Bhandara, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Bhandara",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bharatpur, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Bharatpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bharuch, Gujarat": {
+      "state": "Gujarat",
+      "district": "Bharuch",
+      "post": "Collector & D.M.",
+      "name": "Dr. Navnath Kondiba Gavhane, IAS",
+      "source": "https://bharuch.nic.in/whos-who/"
+    },
+    "Bhavnagar, Gujarat": {
+      "state": "Gujarat",
+      "district": "Bhavnagar",
+      "post": "Collector and DM",
+      "name": "Dr. Manish Kumar, IAS",
+      "source": "https://bhavnagar.nic.in/whos-who/"
+    },
+    "Bhilwara, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Bhilwara",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bhind, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Bhind",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Pavan Kumar Jain (IAS)",
+      "source": "https://bhind.nic.in/whos-who/"
+    },
+    "Bhiwani, Haryana": {
+      "state": "Haryana",
+      "district": "Bhiwani",
+      "post": "Deputy Commissioner, Bhiwani",
+      "name": "Sh. Sahil Gupta, IAS",
+      "source": "https://bhiwani.gov.in/whos-who/"
+    },
+    "Bhojpur, Bihar": {
+      "state": "Bihar",
+      "district": "Bhojpur",
+      "post": "District Magistrate",
+      "name": "Sri Manesh Kumar Meena (I.A.S.)",
+      "source": "https://bhojpur.nic.in/whos-who/"
+    },
+    "Bhopal, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Bhopal",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Priyank Mishra (IAS)",
+      "source": "https://bhopal.nic.in/whos-who/"
+    },
+    "Bichom, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Bichom",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bidar, Karnataka": {
+      "state": "Karnataka",
+      "district": "Bidar",
+      "post": "Deputy Commissioner",
+      "name": "Smt. Shilpa Sharma, IAS",
+      "source": "https://bidar.nic.in/whos-who/"
+    },
+    "Bijapur, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Bijapur",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Vishwadeep, IAS",
+      "source": "https://bijapur.nic.in/whos-who/"
+    },
+    "Bijnor, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Bijnor",
+      "post": "District Magistrate",
+      "name": "Shri Jogindra Singh, IAS",
+      "source": "https://bijnor.nic.in/whos-who/"
+    },
+    "Bikaner, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Bikaner",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bilaspur, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Bilaspur",
+      "post": "Collector & DM",
+      "name": "Shri Sanjay Agrawal (IAS)",
+      "source": "https://bilaspur.gov.in/whos-who/"
+    },
+    "Bilaspur, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Bilaspur",
+      "post": "Collector & DM",
+      "name": "Shri Sanjay Agrawal (IAS)",
+      "source": "https://bilaspur.gov.in/whos-who/"
+    },
+    "Birbhum, West Bengal": {
+      "state": "West Bengal",
+      "district": "Birbhum",
+      "post": "District Magistrate",
+      "name": "Shri Dhaval Jain, I.A.S",
+      "source": "https://birbhum.nic.in/whos-who/"
+    },
+    "Bishnupur, Manipur": {
+      "state": "Manipur",
+      "district": "Bishnupur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Biswanath, Assam": {
+      "state": "Assam",
+      "district": "Biswanath",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bokaro, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Bokaro",
+      "post": "Deputy Commissioner",
+      "name": "Sri Ajay Nath Jha, I.A.S",
+      "source": "https://bokaro.nic.in/whos-who/"
+    },
+    "Bongaigaon, Assam": {
+      "state": "Assam",
+      "district": "Bongaigaon",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Botad, Gujarat": {
+      "state": "Gujarat",
+      "district": "Botad",
+      "post": "Collector and DM",
+      "name": "Dr. Jincy Roy",
+      "source": "https://botad.nic.in/whos-who/"
+    },
+    "Boudh, Odisha": {
+      "state": "Odisha",
+      "district": "Boudh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Budaun, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Budaun",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Budgam, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Budgam",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Bulandshahr, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Bulandshahr",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Buldhana, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Buldhana",
+      "post": "District Collector & Magistrate",
+      "name": "Dr.Pravinkumar Deore,I.A.S",
+      "source": "https://buldhana.nic.in/whos-who/"
+    },
+    "Bundi, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Bundi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Burhanpur, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Burhanpur",
+      "post": "Collector & District Magistrate",
+      "name": "Shri. Vivek Kumar",
+      "source": "https://burhanpur.nic.in/whos-who/"
+    },
+    "Buxar, Bihar": {
+      "state": "Bihar",
+      "district": "Buxar",
+      "post": "District Magistrate",
+      "name": "Dr. Bidya Nand Singh, IAS",
+      "source": "https://buxar.nic.in/whos-who/"
+    },
+    "Cachar, Assam": {
+      "state": "Assam",
+      "district": "Cachar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Central North, Delhi": {
+      "state": "Delhi",
+      "district": "Central North",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Central, Delhi": {
+      "state": "Delhi",
+      "district": "Central",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chamarajanagar, Karnataka": {
+      "state": "Karnataka",
+      "district": "Chamarajanagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chamba, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Chamba",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chamoli, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Chamoli",
+      "post": "District Magistrate",
+      "name": "Shri Gaurav Kumar",
+      "source": "https://chamoli.gov.in/whos-who/"
+    },
+    "Champawat, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Champawat",
+      "post": "District Magistrate",
+      "name": "Shri Manish Kumar",
+      "source": "https://champawat.nic.in/whos-who/"
+    },
+    "Champhai, Mizoram": {
+      "state": "Mizoram",
+      "district": "Champhai",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chandauli, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Chandauli",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chandel, Manipur": {
+      "state": "Manipur",
+      "district": "Chandel",
+      "post": "Deputy Commissioner/Executive Director, DRDA Chandel",
+      "name": "Smt. Mamoni Doley IAS",
+      "source": "https://chandel.nic.in/whos-who/"
+    },
+    "Chandigarh, Chandigarh": {
+      "state": "Chandigarh",
+      "district": "Chandigarh",
+      "post": "Deputy Commissioner",
+      "name": "Sh. Nishant Kumar Yadav, IAS",
+      "source": "https://chandigarhdistrict.nic.in/whos-who/"
+    },
+    "Chandrapur, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Chandrapur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Changlang, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Changlang",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Changthang, Ladakh": {
+      "state": "Ladakh",
+      "district": "Changthang",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Charaideo, Assam": {
+      "state": "Assam",
+      "district": "Charaideo",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Charkhi Dadri, Haryana": {
+      "state": "Haryana",
+      "district": "Charkhi Dadri",
+      "post": "Deputy Commissioner, District Charkhi Dadri",
+      "name": "Mandeep Kaur, IAS",
+      "source": "https://charkhidadri.nic.in/whos-who/"
+    },
+    "Chatra, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Chatra",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chengalpattu, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Chengalpattu",
+      "post": "District Collector",
+      "name": "Thiru.Dr M Veerappan I.A.S.",
+      "source": "https://chengalpattu.nic.in/whos-who/"
+    },
+    "Chennai, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chhatarpur, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Chhatarpur",
+      "post": "District Magistrate",
+      "name": "Shri Mrinal Meena",
+      "source": "https://chhatarpur.nic.in/whos-who/"
+    },
+    "Chhatrapati Sambhajinagar, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Chhatrapati Sambhajinagar",
+      "post": "Collector and District Magistrate",
+      "name": "Shri. Vinay Gowda G. C.",
+      "source": "https://chhatrapatisambhajinagar.maharashtra.gov.in/whos-who/"
+    },
+    "Chhindwara, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Chhindwara",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Harendra Narayan, IAS",
+      "source": "https://chhindwara.nic.in/whos-who/"
+    },
+    "Chhotaudepur, Gujarat": {
+      "state": "Gujarat",
+      "district": "Chhotaudepur",
+      "post": "Collector & DIstrict Magistrate",
+      "name": "Smt. Gargi Jain- IAS",
+      "source": "https://chhotaudepur.nic.in/whos-who/"
+    },
+    "Chikkaballapura, Karnataka": {
+      "state": "Karnataka",
+      "district": "Chikkaballapura",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chikkamagaluru, Karnataka": {
+      "state": "Karnataka",
+      "district": "Chikkamagaluru",
+      "post": "Deputy Commissioner and District Magistate",
+      "name": "Shri. Bhanwar Singh Meena., I.A.S",
+      "source": "https://chikkamagaluru.nic.in/whos-who/"
+    },
+    "Chirang, Assam": {
+      "state": "Assam",
+      "district": "Chirang",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chitradurga, Karnataka": {
+      "state": "Karnataka",
+      "district": "Chitradurga",
+      "post": "Deputy Commissioner",
+      "name": "Smt. Ramya S, I.A.S.",
+      "source": "https://chitradurga.nic.in/whos-who/"
+    },
+    "Chitrakoot, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Chitrakoot",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chittoor, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Chittoor",
+      "post": "Collector and District Magistrate",
+      "name": "SUMIT KUMAR, I.A.S.",
+      "source": "https://chittoor.ap.gov.in/whos-who/"
+    },
+    "Chittorgarh, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Chittorgarh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Chumoukedima, Nagaland": {
+      "state": "Nagaland",
+      "district": "Chumoukedima",
+      "post": "Deputy Commissioner",
+      "name": "Polan John, NCS",
+      "source": "https://chumoukedima.nic.in/whos-who/"
+    },
+    "Churachandpur, Manipur": {
+      "state": "Manipur",
+      "district": "Churachandpur",
+      "post": "Deputy Commissioner & District Magistrate",
+      "name": "Shri Krishna Kumar, IAS",
+      "source": "https://churachandpur.nic.in/whos-who/"
+    },
+    "Churu, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Churu",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Coimbatore, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Coimbatore",
+      "post": "District Collector and District Magistrate",
+      "name": "Thiru. Pavankumar G Giriyappanavar, I.A.S.",
+      "source": "https://coimbatore.nic.in/whos-who/"
+    },
+    "Cooch Behar, West Bengal": {
+      "state": "West Bengal",
+      "district": "Cooch Behar",
+      "post": "District Magistrate & Collector",
+      "name": "SHRI. JITIN YADAV, IAS",
+      "source": "https://coochbehar.gov.in/whos-who/"
+    },
+    "Cuddalore, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Cuddalore",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dadra And Nagar Haveli, Dadra and Nagar Haveli": {
+      "state": "Dadra and Nagar Haveli",
+      "district": "Dadra And Nagar Haveli",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dahod, Gujarat": {
+      "state": "Gujarat",
+      "district": "Dahod",
+      "post": "Collector",
+      "name": "Ms. Surabhi Gautam (IAS)",
+      "source": "https://dahod.nic.in/whos-who/"
+    },
+    "Dakshin Bastar Dantewada, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Dakshin Bastar Dantewada",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dakshin Dinajpur, West Bengal": {
+      "state": "West Bengal",
+      "district": "Dakshin Dinajpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dakshina Kannada, Karnataka": {
+      "state": "Karnataka",
+      "district": "Dakshina Kannada",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Daman, Daman and Diu": {
+      "state": "Daman and Diu",
+      "district": "Daman",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Damoh, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Damoh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dangs, Gujarat": {
+      "state": "Gujarat",
+      "district": "Dangs",
+      "post": "Collector & District Magistrate",
+      "name": "Shri N.D.Parmar, IAS",
+      "source": "https://dangs.nic.in/whos-who/"
+    },
+    "Darbhanga, Bihar": {
+      "state": "Bihar",
+      "district": "Darbhanga",
+      "post": "District Magistrate",
+      "name": "Shri Kaushal Kumar, IAS",
+      "source": "https://darbhanga.nic.in/whos-who/"
+    },
+    "Darjeeling, West Bengal": {
+      "state": "West Bengal",
+      "district": "Darjeeling",
+      "post": "District Magistrate",
+      "name": "Shri Harishanker Panicker, IAS",
+      "source": "https://darjeeling.gov.in/whos-who/"
+    },
+    "Darrang, Assam": {
+      "state": "Assam",
+      "district": "Darrang",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Datia, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Datia",
+      "post": "Collector & DM",
+      "name": "Shri Swapnil Wankhade",
+      "source": "https://datia.nic.in/whos-who/"
+    },
+    "Dausa, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Dausa",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Davanagere, Karnataka": {
+      "state": "Karnataka",
+      "district": "Davanagere",
+      "post": "Deputy Commissioner & District Magistrate",
+      "name": "Shri Gangadharaswamy G M, I.A.S",
+      "source": "https://davanagere.nic.in/whos-who/"
+    },
+    "Debagada, Odisha": {
+      "state": "Odisha",
+      "district": "Debagada",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Deeg, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Deeg",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dehradun, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Dehradun",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Deoghar, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Deoghar",
+      "post": "Deputy Commissioner",
+      "name": "Shri Saurabh Kumar Bhuwania, I.A.S",
+      "source": "https://deoghar.nic.in/whos-who/"
+    },
+    "Deoria, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Deoria",
+      "post": "DM",
+      "name": "Madhusudan Hulgi",
+      "source": "https://deoria.nic.in/whos-who/"
+    },
+    "Devbhumi Dwarka, Gujarat": {
+      "state": "Gujarat",
+      "district": "Devbhumi Dwarka",
+      "post": "Collector & DM",
+      "name": "Shri R. M. Tanna, (IAS)",
+      "source": "https://devbhumidwarka.nic.in/whos-who/"
+    },
+    "Dewas, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Dewas",
+      "post": "Collector, Dewas",
+      "name": "Smt. Neha Meena",
+      "source": "https://dewas.nic.in/whos-who/"
+    },
+    "Dhalai, Tripura": {
+      "state": "Tripura",
+      "district": "Dhalai",
+      "post": "District Magistrate & Collector",
+      "name": "Shri Vivek H B, IAS",
+      "source": "https://dhalai.nic.in/whos-who/"
+    },
+    "Dhamtari, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Dhamtari",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Abinash Mishra, IAS",
+      "source": "https://dhamtari.gov.in/whos-who/"
+    },
+    "Dhanbad, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Dhanbad",
+      "post": "Deputy Commissioner, Dhanbad",
+      "name": "Shri Aditya Ranjan",
+      "source": "https://dhanbad.nic.in/whos-who/"
+    },
+    "Dhar, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Dhar",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Rajeev Ranjan Meena (IAS)",
+      "source": "https://dhar.nic.in/whos-who/"
+    },
+    "Dharashiv, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Dharashiv",
+      "post": "Collector & District Magistrate, Dharashiv",
+      "name": "Shri Keerthi Kiran Pujar (I.A.S.)",
+      "source": "https://dharashiv.maharashtra.gov.in/whos-who/"
+    },
+    "Dharmapuri, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Dharmapuri",
+      "post": "District Collector",
+      "name": "Thiru V.SARAVANAN I.A.S.",
+      "source": "https://dharmapuri.nic.in/whos-who/"
+    },
+    "Dharwad, Karnataka": {
+      "state": "Karnataka",
+      "district": "Dharwad",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dhemaji, Assam": {
+      "state": "Assam",
+      "district": "Dhemaji",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dhenkanal, Odisha": {
+      "state": "Odisha",
+      "district": "Dhenkanal",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dholpur, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Dholpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dhubri, Assam": {
+      "state": "Assam",
+      "district": "Dhubri",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dhule, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Dhule",
+      "post": "Collector & District Magistrate",
+      "name": "Smt. Bhagyashree Vispute (I.A.S.)",
+      "source": "https://dhule.gov.in/whos-who/"
+    },
+    "Dibang Valley, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Dibang Valley",
+      "post": "Deputy Commissioner",
+      "name": "Shri Shri Yashwant Meena (IAS)",
+      "source": "https://dibangvalley.nic.in/whos-who/"
+    },
+    "Dibrugarh, Assam": {
+      "state": "Assam",
+      "district": "Dibrugarh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Didwana-Kuchaman, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Didwana-Kuchaman",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dima Hasao, Assam": {
+      "state": "Assam",
+      "district": "Dima Hasao",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dimapur, Nagaland": {
+      "state": "Nagaland",
+      "district": "Dimapur",
+      "post": "Deputy Commissioner",
+      "name": "Dr. Tinojongshi Chang, NCS",
+      "source": "https://dimapur.nic.in/whos-who/"
+    },
+    "Dindigul, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Dindigul",
+      "post": "District Collector",
+      "name": "Tmt. Durgamoorthi, IAS.",
+      "source": "https://dindigul.nic.in/whos-who/"
+    },
+    "Dindori, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Dindori",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Diu, Daman and Diu": {
+      "state": "Daman and Diu",
+      "district": "Diu",
+      "post": "Collector",
+      "name": "Shri Rahul Dev Boora",
+      "source": "https://diu.gov.in/whos-who/"
+    },
+    "Doda, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Doda",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dr. B.R. Ambedkar Konaseema, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Dr. B.R. Ambedkar Konaseema",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Drass, Ladakh": {
+      "state": "Ladakh",
+      "district": "Drass",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Dumka, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Dumka",
+      "post": "Deputy Commissioner(D.C)",
+      "name": "Sri Abhijeet Sinha, I.A.S",
+      "source": "https://dumka.nic.in/whos-who/"
+    },
+    "Dungarpur, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Dungarpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Durg, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Durg",
+      "post": "Collector & District Magistrate",
+      "name": "Mr. Abhijeet Singh (I.A.S.)",
+      "source": "https://durg.gov.in/whos-who/"
+    },
+    "East Garo Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "East Garo Hills",
+      "post": "Deputy Commissioner",
+      "name": "Shri. R. P Marak, IAS",
+      "source": "https://eastgarohills.gov.in/whos-who/"
+    },
+    "East Godavari, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "East Godavari",
+      "post": "Collector and District Magistrate",
+      "name": "KIRTI CHEKURI (I.A.S. – 2016)",
+      "source": "https://eastgodavari.ap.gov.in/whos-who/"
+    },
+    "East Jaintia Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "East Jaintia Hills",
+      "post": "Deputy Commissioner",
+      "name": "Shri Manish Kumar, IAS",
+      "source": "https://eastjaintiahills.gov.in/whos-who/"
+    },
+    "East Kameng, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "East Kameng",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "East Khasi Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "East Khasi Hills",
+      "post": "Deputy Commissioner",
+      "name": "Shri. Abhilash Baranwal, IAS",
+      "source": "https://eastkhasihills.nic.in/whos-who/"
+    },
+    "East Siang, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "East Siang",
+      "post": "Deputy Commissioner",
+      "name": "Sonalika Jiwani, IAS",
+      "source": "https://eastsiang.nic.in/whos-who/"
+    },
+    "East Singhbum, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "East Singhbum",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "East, Delhi": {
+      "state": "Delhi",
+      "district": "East",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Eastern West Khasi Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "Eastern West Khasi Hills",
+      "post": "Deputy Commissioner",
+      "name": "Smt. Anita Kharpor, IAS",
+      "source": "https://easternwestkhasihills.meghalaya.gov.in/whos-who/"
+    },
+    "Eluru, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Eluru",
+      "post": "Collector & District Magistrate",
+      "name": "Smt K. Vetri Selvi, I.A.S",
+      "source": "https://eluru.ap.gov.in/whos-who/"
+    },
+    "Ernakulam, Kerala": {
+      "state": "Kerala",
+      "district": "Ernakulam",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Erode, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Erode",
+      "post": "District Collector",
+      "name": "Thiru S.KANDASAMY I.A.S.",
+      "source": "https://erode.nic.in/whos-who/"
+    },
+    "Etah, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Etah",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Etawah, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Etawah",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Faridabad, Haryana": {
+      "state": "Haryana",
+      "district": "Faridabad",
+      "post": "Deputy Commissioner, Faridabad",
+      "name": "Sh. Ayush Sinha, IAS",
+      "source": "https://faridabad.nic.in/whos-who/"
+    },
+    "Faridkot, Punjab": {
+      "state": "Punjab",
+      "district": "Faridkot",
+      "post": "Deputy Commissioner, Faridkot",
+      "name": "Shri Rahul Chaba, I.A.S",
+      "source": "https://faridkot.nic.in/whos-who/"
+    },
+    "Farrukhabad, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Farrukhabad",
+      "post": "District Magistrate",
+      "name": null,
+      "source": "https://farrukhabad.nic.in/whos-who/"
+    },
+    "Fatehabad, Haryana": {
+      "state": "Haryana",
+      "district": "Fatehabad",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Fatehgarh Sahib, Punjab": {
+      "state": "Punjab",
+      "district": "Fatehgarh Sahib",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Fatehpur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Fatehpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Fazilka, Punjab": {
+      "state": "Punjab",
+      "district": "Fazilka",
+      "post": "Deputy Commissioner",
+      "name": "Smt. Amarpreet Kaur Sandhu, IAS",
+      "source": "https://fazilka.nic.in/whos-who/"
+    },
+    "Ferozepur, Punjab": {
+      "state": "Punjab",
+      "district": "Ferozepur",
+      "post": "Deputy Commissioner cum District Magistrate",
+      "name": "Smt. Deepshikha Sharma IAS",
+      "source": "https://ferozepur.nic.in/whos-who/"
+    },
+    "Firozabad, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Firozabad",
+      "post": "District Magistrate",
+      "name": "Shri Santosh Kumar Sharma (I.A.S.)",
+      "source": "https://firozabad.nic.in/whos-who/"
+    },
+    "Gadag, Karnataka": {
+      "state": "Karnataka",
+      "district": "Gadag",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Gadchiroli, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Gadchiroli",
+      "post": "Collector & DM",
+      "name": "Shri. Avishyant Panda, I.A.S.",
+      "source": "https://gadchiroli.nic.in/whos-who/"
+    },
+    "Gajapati, Odisha": {
+      "state": "Odisha",
+      "district": "Gajapati",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ganderbal, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Ganderbal",
+      "post": "Deputy Commissioner",
+      "name": "Ms.Shreya Singhal",
+      "source": "https://ganderbal.nic.in/whos-who/"
+    },
+    "Gandhinagar, Gujarat": {
+      "state": "Gujarat",
+      "district": "Gandhinagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ganganagar, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Ganganagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Gangtok, Sikkim": {
+      "state": "Sikkim",
+      "district": "Gangtok",
+      "post": "District Magistrate (Gangtok)",
+      "name": "Shri Agawane Rohan Ramesh, IAS",
+      "source": "https://gangtokdistrict.nic.in/whos-who/"
+    },
+    "Ganjam, Odisha": {
+      "state": "Odisha",
+      "district": "Ganjam",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Garhwa, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Garhwa",
+      "post": "Deputy Commissioner",
+      "name": "Shri Pashupati Nath Mishra",
+      "source": "https://garhwa.nic.in/whos-who/"
+    },
+    "Gariyaband, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Gariyaband",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Gaurela-Pendra-Marwahi, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Gaurela-Pendra-Marwahi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Gautam Buddha Nagar, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Gautam Buddha Nagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Gaya, Bihar": {
+      "state": "Bihar",
+      "district": "Gaya",
+      "post": "District Magistrate, Gaya",
+      "name": "Sri Shashank Shubhankar I.A.S.",
+      "source": "https://gaya.nic.in/whos-who/"
+    },
+    "Ghaziabad, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Ghaziabad",
+      "post": "District Magistrate",
+      "name": "Shri Ravindra Kumar Mandar, IAS",
+      "source": "https://ghaziabad.nic.in/whos-who/"
+    },
+    "Ghazipur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Ghazipur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Gir Somnath, Gujarat": {
+      "state": "Gujarat",
+      "district": "Gir Somnath",
+      "post": "Collector & DM",
+      "name": "Shri J. N. Vaghela, IAS",
+      "source": "https://girsomnath.nic.in/whos-who/"
+    },
+    "Giridih, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Giridih",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Goalpara, Assam": {
+      "state": "Assam",
+      "district": "Goalpara",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Godda, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Godda",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Golaghat, Assam": {
+      "state": "Assam",
+      "district": "Golaghat",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Gomati, Tripura": {
+      "state": "Tripura",
+      "district": "Gomati",
+      "post": "DIstrict Magistrate & Collector",
+      "name": "Sri Rinku Lather (I.A.S)",
+      "source": "https://gomati.nic.in/whos-who/"
+    },
+    "Gonda, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Gonda",
+      "post": "District Magistrate, Gonda",
+      "name": "Shri Ramesh Ranjan (I.A.S.)",
+      "source": "https://gonda.nic.in/whos-who/"
+    },
+    "Gondia, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Gondia",
+      "post": "District Collector & Magistrate",
+      "name": "Shri. Mandar Patki, (I.A.S.)",
+      "source": "https://gondia.gov.in/whos-who/"
+    },
+    "Gopalganj, Bihar": {
+      "state": "Bihar",
+      "district": "Gopalganj",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Sameer Saurabh, I.A.S.",
+      "source": "https://gopalganj.nic.in/whos-who/"
+    },
+    "Gorakhpur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Gorakhpur",
+      "post": "District Magistrate",
+      "name": "Sh. Deepak Meena",
+      "source": "https://gorakhpur.nic.in/whos-who/"
+    },
+    "Gumla, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Gumla",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Guna, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Guna",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Kishore Kumar Kanyal",
+      "source": "https://guna.nic.in/whos-who/"
+    },
+    "Guntur, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Guntur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Gurdaspur, Punjab": {
+      "state": "Punjab",
+      "district": "Gurdaspur",
+      "post": "Deputy Commissioner",
+      "name": "Sh. Aditya Uppal , IAS",
+      "source": "https://gurdaspur.nic.in/whos-who/"
+    },
+    "Gurugram, Haryana": {
+      "state": "Haryana",
+      "district": "Gurugram",
+      "post": "Deputy Commissioner, Gurugram",
+      "name": "Sh. Uttam Singh, IAS",
+      "source": "https://gurugram.gov.in/whos-who/"
+    },
+    "Gwalior, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Gwalior",
+      "post": "Collector Gwalior",
+      "name": "Smt Ruchika Chauhan (IAS)",
+      "source": "https://gwalior.nic.in/whos-who/"
+    },
+    "Gyalshing, Sikkim": {
+      "state": "Sikkim",
+      "district": "Gyalshing",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Hailakandi, Assam": {
+      "state": "Assam",
+      "district": "Hailakandi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Hamirpur, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Hamirpur",
+      "post": "District Magistrate",
+      "name": "Shri Ashok Kumar, IAS",
+      "source": "https://hamirpur.nic.in/whos-who/"
+    },
+    "Hamirpur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Hamirpur",
+      "post": "District Magistrate",
+      "name": "Shri Ashok Kumar, IAS",
+      "source": "https://hamirpur.nic.in/whos-who/"
+    },
+    "Hansi, Haryana": {
+      "state": "Haryana",
+      "district": "Hansi",
+      "post": "Deputy Commissioner",
+      "name": "Sh. Rahul Narwal, IAS",
+      "source": "https://hansi.haryana.gov.in/whos-who/"
+    },
+    "Hanumakonda, Telangana": {
+      "state": "Telangana",
+      "district": "Hanumakonda",
+      "post": "District Collector",
+      "name": "Smt. Chahat Bajpai, I.A.S",
+      "source": "https://hanumakonda.telangana.gov.in/whos-who/"
+    },
+    "Hanumangarh, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Hanumangarh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Hapur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Hapur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Harda, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Harda",
+      "post": "Collector & DM",
+      "name": "Mr. Kumar Satyam",
+      "source": "https://harda.nic.in/whos-who/"
+    },
+    "Hardoi, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Hardoi",
+      "post": "District Magistrate, Hardoi",
+      "name": "Mr. Rahul Pandey",
+      "source": "https://hardoi.nic.in/whos-who/"
+    },
+    "Haridwar, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Haridwar",
+      "post": "District Magistrate",
+      "name": "Mr. Mayur Dixit (IAS)",
+      "source": "https://haridwar.nic.in/whos-who/"
+    },
+    "Hassan, Karnataka": {
+      "state": "Karnataka",
+      "district": "Hassan",
+      "post": "Deputy Commissioner & District Magistrate",
+      "name": "Smt K S Lathakumari, I.A.S",
+      "source": "https://hassan.nic.in/whos-who/"
+    },
+    "Hathras, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Hathras",
+      "post": "District Magistrate",
+      "name": "Satya Prakash Patel (I.A.S)",
+      "source": "https://hathras.nic.in/whos-who/"
+    },
+    "Haveri, Karnataka": {
+      "state": "Karnataka",
+      "district": "Haveri",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Hazaribagh, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Hazaribagh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Hingoli, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Hingoli",
+      "post": "District Collector & Magistrate",
+      "name": "Mr. Rahul Gupta (I.A.S.)",
+      "source": "https://hingoli.nic.in/whos-who/"
+    },
+    "Hisar, Haryana": {
+      "state": "Haryana",
+      "district": "Hisar",
+      "post": "Deputy Commissioner",
+      "name": "Sh. Mahender Pal, IAS",
+      "source": "https://hisar.gov.in/whos-who/"
+    },
+    "Hnahthial, Mizoram": {
+      "state": "Mizoram",
+      "district": "Hnahthial",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Hojai, Assam": {
+      "state": "Assam",
+      "district": "Hojai",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Hooghly, West Bengal": {
+      "state": "West Bengal",
+      "district": "Hooghly",
+      "post": "District Magistrate & Collector",
+      "name": "Shri Khursheed Ali Qadri, IAS",
+      "source": "https://hooghly.nic.in/whos-who/"
+    },
+    "Hoshiarpur, Punjab": {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "post": "Deputy Commissioner, Hoshiarpur",
+      "name": "Smt. Aashika Jain, I.A.S.",
+      "source": "https://hoshiarpur.nic.in/whos-who/"
+    },
+    "Howrah, West Bengal": {
+      "state": "West Bengal",
+      "district": "Howrah",
+      "post": "District Magistrate & Collector",
+      "name": "Dr. (Ms.) P. Deepap Priya , IAS",
+      "source": "https://howrah.gov.in/whos-who/"
+    },
+    "Hyderabad, Telangana": {
+      "state": "Telangana",
+      "district": "Hyderabad",
+      "post": "District Collector Hyderabad",
+      "name": "Dr Priyanka Ala IAS",
+      "source": "https://hyderabad.telangana.gov.in/whos-who/"
+    },
+    "Idukki, Kerala": {
+      "state": "Kerala",
+      "district": "Idukki",
+      "post": "District Collector & District Magistrate",
+      "name": "Dr. Dinesan Cheruvat IAS",
+      "source": "https://idukki.nic.in/whos-who/"
+    },
+    "Imphal East, Manipur": {
+      "state": "Manipur",
+      "district": "Imphal East",
+      "post": "Deputy commissioner, Imphal East",
+      "name": "Dr. Nivedita Lairenlakpam, IAS",
+      "source": "https://imphaleast.nic.in/whos-who/"
+    },
+    "Imphal West, Manipur": {
+      "state": "Manipur",
+      "district": "Imphal West",
+      "post": "Deputy Commissioner",
+      "name": "Mayanglambam Rajkumar Singh",
+      "source": "https://imphalwest.nic.in/whos-who/"
+    },
+    "Indore, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Indore",
+      "post": "District Collector Indore",
+      "name": "Shri Shivam Verma, IAS",
+      "source": "https://indore.nic.in/whos-who/"
+    },
+    "Jabalpur, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Jabalpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jagatsinghapur, Odisha": {
+      "state": "Odisha",
+      "district": "Jagatsinghapur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jagitial, Telangana": {
+      "state": "Telangana",
+      "district": "Jagitial",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jaipur, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Jaipur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jaisalmer, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Jaisalmer",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jajpur, Odisha": {
+      "state": "Odisha",
+      "district": "Jajpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jalandhar, Punjab": {
+      "state": "Punjab",
+      "district": "Jalandhar",
+      "post": "Deputy Commissioner Jalandhar",
+      "name": "Varjeet Walia, IAS",
+      "source": "https://jalandhar.nic.in/whos-who/"
+    },
+    "Jalaun, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Jalaun",
+      "post": "District Magistrate",
+      "name": "Mr. Sameer",
+      "source": "https://jalaun.nic.in/whos-who/"
+    },
+    "Jalgaon, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Jalgaon",
+      "post": "District Collector Jalgaon",
+      "name": "Shri. Rohan Ghuge",
+      "source": "https://jalgaon.nic.in/whos-who/"
+    },
+    "Jalna, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Jalna",
+      "post": "Collector & District Magistrate",
+      "name": "Hon. Mr. Anmol Sagar (I.A.S.)",
+      "source": "https://jalna.gov.in/whos-who/"
+    },
+    "Jalore, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Jalore",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jalpaiguri, West Bengal": {
+      "state": "West Bengal",
+      "district": "Jalpaiguri",
+      "post": "District Magistrate",
+      "name": "Smt. Aditi Chaudhary, IAS",
+      "source": "https://jalpaiguri.gov.in/whos-who/"
+    },
+    "Jammu, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Jammu",
+      "post": "District Magistrate Jammu",
+      "name": "Minga Sherpa, IAS",
+      "source": "https://jammu.nic.in/whos-who/"
+    },
+    "Jamnagar, Gujarat": {
+      "state": "Gujarat",
+      "district": "Jamnagar",
+      "post": "Collector & DM",
+      "name": "Shri P. B. Pandya, IAS",
+      "source": "https://jamnagar.nic.in/whos-who/"
+    },
+    "Jamtara, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Jamtara",
+      "post": "Deputy Commissioner",
+      "name": "Shri Alok Kumar, I.A.S",
+      "source": "https://jamtara.nic.in/whos-who/"
+    },
+    "Jamui, Bihar": {
+      "state": "Bihar",
+      "district": "Jamui",
+      "post": "District Magistrate & Collector",
+      "name": "Navin , I.A.S",
+      "source": "https://jamui.nic.in/whos-who/"
+    },
+    "Jangoan, Telangana": {
+      "state": "Telangana",
+      "district": "Jangoan",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Janjgir-Champa, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Janjgir-Champa",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jashpur, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Jashpur",
+      "post": "Collector & District Magistrate, Jashpur District",
+      "name": "Shri Rohit Vyas (I.A.S.)",
+      "source": "https://jashpur.nic.in/whos-who/"
+    },
+    "Jaunpur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Jaunpur",
+      "post": "District Magistrate",
+      "name": "Shri Umesh Mishra",
+      "source": "https://jaunpur.nic.in/whos-who/"
+    },
+    "Jayashankar Bhupalapally, Telangana": {
+      "state": "Telangana",
+      "district": "Jayashankar Bhupalapally",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jehanabad, Bihar": {
+      "state": "Bihar",
+      "district": "Jehanabad",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jhabua, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Jhabua",
+      "post": "Collector and District Megistrate",
+      "name": "Dr. Yogesh Tukaram Bharsat",
+      "source": "https://jhabua.nic.in/whos-who/"
+    },
+    "Jhalawar, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Jhalawar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jhansi, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Jhansi",
+      "post": "District Magistrate",
+      "name": "Gaurang Rathi",
+      "source": "https://jhansi.nic.in/whos-who/"
+    },
+    "Jhargram, West Bengal": {
+      "state": "West Bengal",
+      "district": "Jhargram",
+      "post": "District Magistrate",
+      "name": "Smt. Akanksha Bhaskar, IAS",
+      "source": "https://jhargram.gov.in/whos-who/"
+    },
+    "Jharsuguda, Odisha": {
+      "state": "Odisha",
+      "district": "Jharsuguda",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jhunjhunu, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Jhunjhunu",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jind, Haryana": {
+      "state": "Haryana",
+      "district": "Jind",
+      "post": "Deputy Commissioner",
+      "name": "Dr. Vaishali Sharma, I.A.S",
+      "source": "https://jind.gov.in/whos-who/"
+    },
+    "Jiribam, Manipur": {
+      "state": "Manipur",
+      "district": "Jiribam",
+      "post": "Deputy Commissioner",
+      "name": "Arvind Hanglem, IAS",
+      "source": "https://jiribam.nic.in/whos-who/"
+    },
+    "Jodhpur, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Jodhpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jogulamba Gadwal, Telangana": {
+      "state": "Telangana",
+      "district": "Jogulamba Gadwal",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Jorhat, Assam": {
+      "state": "Assam",
+      "district": "Jorhat",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Junagadh, Gujarat": {
+      "state": "Gujarat",
+      "district": "Junagadh",
+      "post": "Collector & DM",
+      "name": "Shri Yogesh Choudhary, IAS",
+      "source": "https://junagadh.nic.in/whos-who/"
+    },
+    "Kabeerdham, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Kabeerdham",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kachchh, Gujarat": {
+      "state": "Gujarat",
+      "district": "Kachchh",
+      "post": "Collector",
+      "name": "Shri Anil Ranavasiya, IAS",
+      "source": "https://kachchh.nic.in/whos-who/"
+    },
+    "Kaimur (Bhabua), Bihar": {
+      "state": "Bihar",
+      "district": "Kaimur (Bhabua)",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kaithal, Haryana": {
+      "state": "Haryana",
+      "district": "Kaithal",
+      "post": "Deputy Commissioner, Kaithal",
+      "name": "Ms Aparajita, IAS",
+      "source": "https://kaithal.gov.in/whos-who/"
+    },
+    "Kakching, Manipur": {
+      "state": "Manipur",
+      "district": "Kakching",
+      "post": "DC/DM",
+      "name": "Angeline Renita R. , I.A.S.",
+      "source": "https://kakching.nic.in/whos-who/"
+    },
+    "Kakinada, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Kakinada",
+      "post": "Collector & District Magistrate",
+      "name": "Sri M. N. Harendhira Prasad (IAS-2015)",
+      "source": "https://kakinada.ap.gov.in/whos-who/"
+    },
+    "Kalaburagi, Karnataka": {
+      "state": "Karnataka",
+      "district": "Kalaburagi",
+      "post": "Deputy Commissioner and District Magistrate",
+      "name": "Shri. Mohammed Ikramulla Shariff, IAS",
+      "source": "https://kalaburagi.nic.in/whos-who/"
+    },
+    "Kalahandi, Odisha": {
+      "state": "Odisha",
+      "district": "Kalahandi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kalimpong, West Bengal": {
+      "state": "West Bengal",
+      "district": "Kalimpong",
+      "post": "District Magistrate",
+      "name": "Smt. Kuhuk Bhushan, IAS",
+      "source": "https://kalimpong.gov.in/whos-who/"
+    },
+    "Kallakurichi, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Kallakurichi",
+      "post": "District Collector",
+      "name": "Tmt. J.E. Padmaja, IAS.",
+      "source": "https://kallakurichi.nic.in/whos-who/"
+    },
+    "Kamareddy, Telangana": {
+      "state": "Telangana",
+      "district": "Kamareddy",
+      "post": "Collector & District Magistrate",
+      "name": "Sri. Ashish Sangwan, I.A.S",
+      "source": "https://kamareddy.telangana.gov.in/whos-who/"
+    },
+    "Kamjong, Manipur": {
+      "state": "Manipur",
+      "district": "Kamjong",
+      "post": "Deputy Commissioner",
+      "name": "Shri LN KASHUNG, IAS",
+      "source": "https://kamjong.nic.in/whos-who/"
+    },
+    "Kamle, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Kamle",
+      "post": "Deputy Commissioner, General Administration",
+      "name": "Shri J T Obi",
+      "source": "https://kamle.nic.in/whos-who/"
+    },
+    "Kamrup Metro, Assam": {
+      "state": "Assam",
+      "district": "Kamrup Metro",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kamrup, Assam": {
+      "state": "Assam",
+      "district": "Kamrup",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kancheepuram, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Kancheepuram",
+      "post": "District Collector",
+      "name": "Tmt . D.Sneha I.A.S",
+      "source": "https://kancheepuram.nic.in/whos-who/"
+    },
+    "Kandhamala, Odisha": {
+      "state": "Odisha",
+      "district": "Kandhamala",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kangpokpi, Manipur": {
+      "state": "Manipur",
+      "district": "Kangpokpi",
+      "post": "Deputy Commissioner Kangpokpi",
+      "name": "Shri Mahesh Chaudhari, IAS",
+      "source": "https://kangpokpi.nic.in/whos-who/"
+    },
+    "Kangra, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Kangra",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kannauj, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Kannauj",
+      "post": "DM",
+      "name": "Ashutosh Mohan Agnihotri, IAS",
+      "source": "https://kannauj.nic.in/whos-who/"
+    },
+    "Kanniyakumari, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Kanniyakumari",
+      "post": "District Collector",
+      "name": "Thiru.M.Prathap,I.A.S.",
+      "source": "https://kanniyakumari.nic.in/whos-who/"
+    },
+    "Kannur, Kerala": {
+      "state": "Kerala",
+      "district": "Kannur",
+      "post": "District Collector",
+      "name": "Vishnuraj P IAS",
+      "source": "https://kannur.nic.in/whos-who/"
+    },
+    "Kanpur Dehat, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Kanpur Dehat",
+      "post": "District Magistrate",
+      "name": "Mr. Kapil Singh I.A.S.",
+      "source": "https://kanpurdehat.nic.in/whos-who/"
+    },
+    "Kanpur Nagar, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Kanpur Nagar",
+      "post": "District Magistrate Kanpur Nagar",
+      "name": "Mahendra Singh Tanwar, IAS",
+      "source": "https://kanpurnagar.nic.in/whos-who/"
+    },
+    "Kapurthala, Punjab": {
+      "state": "Punjab",
+      "district": "Kapurthala",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Karaikal, Puducherry": {
+      "state": "Puducherry",
+      "district": "Karaikal",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Karauli, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Karauli",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Karbi Anglong, Assam": {
+      "state": "Assam",
+      "district": "Karbi Anglong",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kargil, Ladakh": {
+      "state": "Ladakh",
+      "district": "Kargil",
+      "post": "District Magistrate / Deputy Commissioner / CEO LAHDC Kargil",
+      "name": "Sh. Rakesh Kumar, IAS",
+      "source": "https://kargil.nic.in/whos-who/"
+    },
+    "Karimnagar, Telangana": {
+      "state": "Telangana",
+      "district": "Karimnagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Karnal, Haryana": {
+      "state": "Haryana",
+      "district": "Karnal",
+      "post": "Deputy Commissioner, Karnal",
+      "name": "Sh. Anand Kumar Sharma, IAS",
+      "source": "https://karnal.gov.in/en/whos-who/"
+    },
+    "Karur, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Karur",
+      "post": "District Collector",
+      "name": "S.Prasanna Ramasamy , I.A.S",
+      "source": "https://karur.nic.in/whos-who/"
+    },
+    "Kasaragod, Kerala": {
+      "state": "Kerala",
+      "district": "Kasaragod",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kasganj, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Kasganj",
+      "post": "District Magistrate",
+      "name": "Shri Pranay Singh, IAS",
+      "source": "https://kasganj.nic.in/whos-who/"
+    },
+    "Kataka, Odisha": {
+      "state": "Odisha",
+      "district": "Kataka",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kathua, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Kathua",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Katihar, Bihar": {
+      "state": "Bihar",
+      "district": "Katihar",
+      "post": "District Magistrate & Collector",
+      "name": "Ashutosh Dwivedi, IAS",
+      "source": "https://katihar.nic.in/whos-who/"
+    },
+    "Katni, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Katni",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Ashish Tiwari, IAS",
+      "source": "https://katni.nic.in/whos-who/"
+    },
+    "Kaushambi, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Kaushambi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kendrapada, Odisha": {
+      "state": "Odisha",
+      "district": "Kendrapada",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kendujhar, Odisha": {
+      "state": "Odisha",
+      "district": "Kendujhar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Keyi Panyor, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Keyi Panyor",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Khagaria, Bihar": {
+      "state": "Bihar",
+      "district": "Khagaria",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Khairagarh-Chhuikhadan-Gandai, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Khairagarh-Chhuikhadan-Gandai",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Khairthal-Tijara, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Khairthal-Tijara",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Khammam, Telangana": {
+      "state": "Telangana",
+      "district": "Khammam",
+      "post": "District Collector",
+      "name": "Sri Divakara, I.A.S",
+      "source": "https://khammam.nic.in/whos-who/"
+    },
+    "Khandwa (East Nimar), Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Khandwa (East Nimar)",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Khargone (West Nimar), Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Khargone (West Nimar)",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Khawzawl, Mizoram": {
+      "state": "Mizoram",
+      "district": "Khawzawl",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kheda, Gujarat": {
+      "state": "Gujarat",
+      "district": "Kheda",
+      "post": "Collector & DM",
+      "name": "Shri N. V. Upadhyay (I.A.S.)",
+      "source": "https://kheda.nic.in/whos-who/"
+    },
+    "Kheri, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Kheri",
+      "post": "District Magistrate",
+      "name": "Mr. Anjani Kumar Singh, IAS",
+      "source": "https://kheri.nic.in/whos-who/"
+    },
+    "Khordha, Odisha": {
+      "state": "Odisha",
+      "district": "Khordha",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Khowai, Tripura": {
+      "state": "Tripura",
+      "district": "Khowai",
+      "post": "District Magistrate & Collector",
+      "name": "Shri Rajat Pant, IAS",
+      "source": "https://khowai.nic.in/whos-who/"
+    },
+    "Khunti, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Khunti",
+      "post": "DC, Khunti",
+      "name": "Md. Jawed Hussain(IAS)",
+      "source": "https://khunti.nic.in/whos-who/"
+    },
+    "Kinnaur, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Kinnaur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kiphire, Nagaland": {
+      "state": "Nagaland",
+      "district": "Kiphire",
+      "post": "Deputy Commissioner",
+      "name": "Temsuwati Longkumer NCS",
+      "source": "https://kiphire.nic.in/whos-who/"
+    },
+    "Kishanganj, Bihar": {
+      "state": "Bihar",
+      "district": "Kishanganj",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kishtwar, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Kishtwar",
+      "post": "Deputy Commissioner/District Magistrate/District Development Commissioner",
+      "name": "Mr. Pankaj Kumar Sharma, JKAS",
+      "source": "https://kishtwar.nic.in/whos-who/"
+    },
+    "Kodagu, Karnataka": {
+      "state": "Karnataka",
+      "district": "Kodagu",
+      "post": "Deputy Commissioner & District Magistrate",
+      "name": "Somashekar S.J. I.A.S",
+      "source": "https://kodagu.nic.in/whos-who/"
+    },
+    "Koderma, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Koderma",
+      "post": "Deputy Commissioner Koderma",
+      "name": "Shri Utkarsh Gupta (IAS)",
+      "source": "https://koderma.nic.in/whos-who/"
+    },
+    "Kohima, Nagaland": {
+      "state": "Nagaland",
+      "district": "Kohima",
+      "post": "Deputy Commissioner, Kohima",
+      "name": "B. Henok Buchem, NCS",
+      "source": "https://kohima.nic.in/whos-who/"
+    },
+    "Kokrajhar, Assam": {
+      "state": "Assam",
+      "district": "Kokrajhar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kolar, Karnataka": {
+      "state": "Karnataka",
+      "district": "Kolar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kolasib, Mizoram": {
+      "state": "Mizoram",
+      "district": "Kolasib",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kolhapur, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Kolhapur",
+      "post": "Collector and District Magistrate",
+      "name": "Dr. Vijay Rathod",
+      "source": "https://kolhapur.gov.in/whos-who/"
+    },
+    "Kolkata, West Bengal": {
+      "state": "West Bengal",
+      "district": "Kolkata",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kollam, Kerala": {
+      "state": "Kerala",
+      "district": "Kollam",
+      "post": "District Collector",
+      "name": "ANIE JULA THOMAS IAS",
+      "source": "https://kollam.nic.in/whos-who/"
+    },
+    "Kondagaon, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Kondagaon",
+      "post": "Collector & District Magistrate",
+      "name": "Nupur Rashi Panna (I.A.S.)",
+      "source": "https://kondagaon.gov.in/whos-who/"
+    },
+    "Koppal, Karnataka": {
+      "state": "Karnataka",
+      "district": "Koppal",
+      "post": "Deputy Commissioner & District Magistrate",
+      "name": "Shri.Dr.Suresh B Itnal, IAS",
+      "source": "https://koppal.nic.in/whos-who/"
+    },
+    "Koraput, Odisha": {
+      "state": "Odisha",
+      "district": "Koraput",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Korba, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Korba",
+      "post": "Collector and District Magistrate",
+      "name": "Shree Kunal Dudawat, IAS",
+      "source": "https://korba.gov.in/whos-who/"
+    },
+    "Korea, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Korea",
+      "post": "Collector & District Magistrate",
+      "name": "Smt Roktima Yadav, IAS",
+      "source": "https://korea.gov.in/whos-who/"
+    },
+    "Kota, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Kota",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kotputli-Behror, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Kotputli-Behror",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kottayam, Kerala": {
+      "state": "Kerala",
+      "district": "Kottayam",
+      "post": "District Collector, Kottayam",
+      "name": "Shri. Chethan Kumar Meena IAS",
+      "source": "https://kottayam.nic.in/whos-who/"
+    },
+    "Kozhikode, Kerala": {
+      "state": "Kerala",
+      "district": "Kozhikode",
+      "post": "DISTRICT COLLECTOR & DISTRICT MAGISTRATE",
+      "name": "M S MADHAVIKUTTY IAS",
+      "source": "https://kozhikode.nic.in/whos-who/"
+    },
+    "Kra Daadi, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Kra Daadi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Krishna, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Krishna",
+      "post": "Collector and District Magistrate",
+      "name": "Sri D.K.BALAJI , I.A.S.",
+      "source": "https://krishna.ap.gov.in/en/whos-who/"
+    },
+    "Krishnagiri, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Krishnagiri",
+      "post": "District Collector",
+      "name": "Thiru C DINESH KUMAR I.A.S",
+      "source": "https://krishnagiri.nic.in/whos-who/"
+    },
+    "Kulgam, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Kulgam",
+      "post": "Deputy Commissioner Kulgam",
+      "name": "Mr. Shahzad Alam (IAS)",
+      "source": "https://kulgam.nic.in/whos-who/"
+    },
+    "Kullu, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Kullu",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kumuram Bheem Asifabad, Telangana": {
+      "state": "Telangana",
+      "district": "Kumuram Bheem Asifabad",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kupwara, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Kupwara",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kurnool, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Kurnool",
+      "post": "Collector & District Magistrate",
+      "name": "Dr.A.SIRI, I.A.S.",
+      "source": "https://kurnool.ap.gov.in/whos-who/"
+    },
+    "Kurukshetra, Haryana": {
+      "state": "Haryana",
+      "district": "Kurukshetra",
+      "post": "Deputy Commissioner, Kurukshetra",
+      "name": "Vishram Kumar Meena, IAS",
+      "source": "https://kurukshetra.nic.in/whos-who/"
+    },
+    "Kurung Kumey, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Kurung Kumey",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Kushavati, Goa": {
+      "state": "Goa",
+      "district": "Kushavati",
+      "post": "Collector & District Magistrate, Kushavati",
+      "name": "Shri Gurudas S. T. Desai",
+      "source": "https://kushavati.goa.gov.in/whos-who/"
+    },
+    "Kushinagar, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Kushinagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Lahaul And Spiti, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Lahaul And Spiti",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Lakhimpur, Assam": {
+      "state": "Assam",
+      "district": "Lakhimpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Lakhisarai, Bihar": {
+      "state": "Bihar",
+      "district": "Lakhisarai",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Lakshadweep District, Lakshadweep": {
+      "state": "Lakshadweep",
+      "district": "Lakshadweep District",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Lalitpur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Lalitpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Latehar, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Latehar",
+      "post": "Deputy Commissioner",
+      "name": "SHRI SANDIP KUMAR (I.A.S.)",
+      "source": "https://latehar.nic.in/whos-who/"
+    },
+    "Latur, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Latur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Lawngtlai, Mizoram": {
+      "state": "Mizoram",
+      "district": "Lawngtlai",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Leh Ladakh, Ladakh": {
+      "state": "Ladakh",
+      "district": "Leh Ladakh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Leparada, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Leparada",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Lohardaga, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Lohardaga",
+      "post": "Deputy Commissioner, Lohardaga",
+      "name": "Sri Sandeep Kumar Meena (I.A.S)",
+      "source": "https://lohardaga.nic.in/whos-who/"
+    },
+    "Lohit, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Lohit",
+      "post": "Deputy Commissioner",
+      "name": "Shri Kesang Ngurup Damo, APCS",
+      "source": "https://lohit.nic.in/whos-who/"
+    },
+    "Longding, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Longding",
+      "post": "Deputy Commissioner (DC)",
+      "name": "Shri Kunal Yadav, IAS",
+      "source": "https://longding.nic.in/whos-who/"
+    },
+    "Longleng, Nagaland": {
+      "state": "Nagaland",
+      "district": "Longleng",
+      "post": "DEPUTY COMMISSIONER",
+      "name": "Shri W. MANPAI PHOM, NCS",
+      "source": "https://longleng.nic.in/whos-who/"
+    },
+    "Lower Dibang Valley, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Lower Dibang Valley",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Lower Siang, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Lower Siang",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Lower Subansiri, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Lower Subansiri",
+      "post": "Deputy Commissioner",
+      "name": "Oli Perme, APCS (AG)",
+      "source": "https://lowersubansiri.nic.in/whos-who/"
+    },
+    "Lucknow, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Lucknow",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ludhiana, Punjab": {
+      "state": "Punjab",
+      "district": "Ludhiana",
+      "post": "Deputy Commissioner Ludhiana",
+      "name": "Dr. Himanshu Aggarwal, IAS",
+      "source": "https://ludhiana.nic.in/whos-who/"
+    },
+    "Lunglei, Mizoram": {
+      "state": "Mizoram",
+      "district": "Lunglei",
+      "post": "Deputy Commissioner",
+      "name": "Navneet Mann IAS",
+      "source": "https://lunglei.nic.in/whos-who/"
+    },
+    "Madhepura, Bihar": {
+      "state": "Bihar",
+      "district": "Madhepura",
+      "post": "District Magistrate",
+      "name": "Shri. Abhishek Ranjan, IAS",
+      "source": "https://madhepura.nic.in/whos-who/"
+    },
+    "Madhubani, Bihar": {
+      "state": "Bihar",
+      "district": "Madhubani",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Madurai, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Madurai",
+      "post": "District Collector",
+      "name": "Thiru Nishant Krishna, I.A.S",
+      "source": "https://madurai.nic.in/whos-who/"
+    },
+    "Mahabubabad, Telangana": {
+      "state": "Telangana",
+      "district": "Mahabubabad",
+      "post": "Collector & District Magistrate",
+      "name": "Smt. Sneha Shabarish, I.A.S",
+      "source": "https://mahabubabad.telangana.gov.in/whos-who/"
+    },
+    "Mahabubnagar, Telangana": {
+      "state": "Telangana",
+      "district": "Mahabubnagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Mahasamund, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Mahasamund",
+      "post": "District Magistrate",
+      "name": "Shri. Vinay Kumar Langeh(IAS)",
+      "source": "https://mahasamund.gov.in/whos-who/"
+    },
+    "Mahendragarh, Haryana": {
+      "state": "Haryana",
+      "district": "Mahendragarh",
+      "post": "Deputy Commissioner",
+      "name": "Smt. Anupama Anjali, IAS",
+      "source": "https://mahendragarh.nic.in/whos-who/"
+    },
+    "Mahesana, Gujarat": {
+      "state": "Gujarat",
+      "district": "Mahesana",
+      "post": "Collector & District Magistrate",
+      "name": "Shri S. K. Prajapati, IAS",
+      "source": "https://mahesana.nic.in/whos-who/"
+    },
+    "Mahisagar, Gujarat": {
+      "state": "Gujarat",
+      "district": "Mahisagar",
+      "post": "Collector & DM",
+      "name": "Ms. Arpit Sagar, IAS",
+      "source": "https://mahisagar.nic.in/whos-who/"
+    },
+    "Mahoba, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Mahoba",
+      "post": "District Magistrate",
+      "name": "Shri Prabhash Kumar",
+      "source": "https://mahoba.nic.in/whos-who/"
+    },
+    "Mahrajganj, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Mahrajganj",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Maihar, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Maihar",
+      "post": "Collector & DM Maihar",
+      "name": "Mrs. Bidisha Mukherjee",
+      "source": "https://maihar.nic.in/whos-who/"
+    },
+    "Mainpuri, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Mainpuri",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Majuli, Assam": {
+      "state": "Assam",
+      "district": "Majuli",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Malappuram, Kerala": {
+      "state": "Kerala",
+      "district": "Malappuram",
+      "post": "District Collector",
+      "name": "Dr . VINAY GOYAL IAS",
+      "source": "https://malappuram.nic.in/whos-who/"
+    },
+    "Malda, West Bengal": {
+      "state": "West Bengal",
+      "district": "Malda",
+      "post": "District Magistrate & Collector, Malda",
+      "name": "SHRI RAJANVIR SINGH KAPUR, IAS",
+      "source": "https://malda.gov.in/whos-who/"
+    },
+    "Malerkotla, Punjab": {
+      "state": "Punjab",
+      "district": "Malerkotla",
+      "post": "Deputy Commissioner, Malerkotla",
+      "name": "Sh.Viraj Shyamkarn Tidke,IAS",
+      "source": "https://malerkotla.nic.in/whos-who/"
+    },
+    "Malkangiri, Odisha": {
+      "state": "Odisha",
+      "district": "Malkangiri",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Mamit, Mizoram": {
+      "state": "Mizoram",
+      "district": "Mamit",
+      "post": "Deputy Commissioner",
+      "name": "Suvigya S Chandra, IAS",
+      "source": "https://mamit.nic.in/whos-who/"
+    },
+    "Mancherial, Telangana": {
+      "state": "Telangana",
+      "district": "Mancherial",
+      "post": "District Collector & Magistrate",
+      "name": "Sri Kumar Deepak, IAS",
+      "source": "https://mancherial.nic.in/whos-who/"
+    },
+    "Mandi, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Mandi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Mandla, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Mandla",
+      "post": "District Collector",
+      "name": "Shri Rahul Namdev Dhote",
+      "source": "https://mandla.nic.in/whos-who/"
+    },
+    "Mandsaur, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Mandsaur",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Divyank Singh",
+      "source": "https://mandsaur.nic.in/whos-who/"
+    },
+    "Mandya, Karnataka": {
+      "state": "Karnataka",
+      "district": "Mandya",
+      "post": "Deputy Commissioner",
+      "name": "Dr. Kumar , IAS",
+      "source": "https://mandya.nic.in/whos-who/"
+    },
+    "Manendragarh-Chirmiri-Bharatpur(M C B), Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Manendragarh-Chirmiri-Bharatpur(M C B)",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Mangan, Sikkim": {
+      "state": "Sikkim",
+      "district": "Mangan",
+      "post": "DISTRICT COLLECTOR",
+      "name": "LAND REVENUE & DISASTER MANAGEMENT DEPARTMENT",
+      "source": "https://mangan.nic.in/whos-who/"
+    },
+    "Mansa, Punjab": {
+      "state": "Punjab",
+      "district": "Mansa",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Marigaon, Assam": {
+      "state": "Assam",
+      "district": "Marigaon",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Markapuram, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Markapuram",
+      "post": "Collector & District Magistrate",
+      "name": "Smt M.Vijaya Suneetha,IAS",
+      "source": "https://markapuram.ap.gov.in/whos-who/"
+    },
+    "Mathura, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Mathura",
+      "post": "DM MATHURA",
+      "name": "Shri Chandra Prakash Singh ( I.A.S.)",
+      "source": "https://mathura.nic.in/whos-who/"
+    },
+    "Mau, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Mau",
+      "post": "District Magistrate",
+      "name": "Shri Anand Vardhan IAS",
+      "source": "https://mau.nic.in/whos-who/"
+    },
+    "MAUGANJ, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "MAUGANJ",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Sanjay Kumar Jain",
+      "source": "https://mauganj.nic.in/whos-who/"
+    },
+    "Mayiladuthurai, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Mayiladuthurai",
+      "post": "District Collector",
+      "name": "Thiru. H.S.SRIKANTH.,IAS",
+      "source": "https://mayiladuthurai.nic.in/whos-who/"
+    },
+    "Mayurbhanj, Odisha": {
+      "state": "Odisha",
+      "district": "Mayurbhanj",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Medak, Telangana": {
+      "state": "Telangana",
+      "district": "Medak",
+      "post": "Collector & District Magistrate",
+      "name": "Smt Pratima Singh., I.A.S.",
+      "source": "https://medak.telangana.gov.in/whos-who/"
+    },
+    "Medchal Malkajgiri, Telangana": {
+      "state": "Telangana",
+      "district": "Medchal Malkajgiri",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Meerut, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Meerut",
+      "post": "District Magistrate",
+      "name": "Dr. Vijay Kumar Singh",
+      "source": "https://meerut.nic.in/whos-who/"
+    },
+    "Meluri, Nagaland": {
+      "state": "Nagaland",
+      "district": "Meluri",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Mirzapur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Mirzapur",
+      "post": "District Magistrate",
+      "name": "Shri Pawan Kumar Gangwar (I.A.S.)",
+      "source": "https://mirzapur.nic.in/whos-who/"
+    },
+    "Moga, Punjab": {
+      "state": "Punjab",
+      "district": "Moga",
+      "post": "Deputy Commissioner",
+      "name": "Sh. Sagar Setia, IAS",
+      "source": "https://moga.nic.in/whos-who/"
+    },
+    "Mohla-Manpur-Ambagarh Chouki, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Mohla-Manpur-Ambagarh Chouki",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Mokokchung, Nagaland": {
+      "state": "Nagaland",
+      "district": "Mokokchung",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Mon, Nagaland": {
+      "state": "Nagaland",
+      "district": "Mon",
+      "post": "Deputy Commissioner, Mon",
+      "name": "Shri. Wennyei Konyak, NCS",
+      "source": "https://mon.nic.in/whos-who/"
+    },
+    "Moradabad, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Moradabad",
+      "post": "District Magistrate",
+      "name": "Shri Anunaya Jha",
+      "source": "https://moradabad.nic.in/whos-who/"
+    },
+    "Morbi, Gujarat": {
+      "state": "Gujarat",
+      "district": "Morbi",
+      "post": "Collector & DM",
+      "name": "Shri Swapnil Khare, IAS",
+      "source": "https://morbi.nic.in/whos-who/"
+    },
+    "Morena, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Morena",
+      "post": "DM & Collector Morena",
+      "name": "Shri Lokesh Kumar Jangid",
+      "source": "https://morena.nic.in/whos-who/"
+    },
+    "Mulugu, Telangana": {
+      "state": "Telangana",
+      "district": "Mulugu",
+      "post": "Collector & District Magistrate",
+      "name": "Sri. Bhorkhade Hemant Sahadeorao, IAS",
+      "source": "https://mulugu.telangana.gov.in/whos-who/"
+    },
+    "Mumbai Suburban, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Mumbai Suburban",
+      "post": "District Collector and Magistrate",
+      "name": "Shri. Saurabh Katiyar",
+      "source": "https://mumbaisuburban.gov.in/whos-who/"
+    },
+    "Mumbai, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Mumbai",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Mungeli, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Mungeli",
+      "post": "Collector & District Magistrate",
+      "name": "Mr. Amrit Vikas Topno (I.A.S.)",
+      "source": "https://mungeli.gov.in/whos-who/"
+    },
+    "Munger, Bihar": {
+      "state": "Bihar",
+      "district": "Munger",
+      "post": "District Magistrate",
+      "name": "Nikhil Dhanraj Nippanikar, I.A.S",
+      "source": "https://munger.nic.in/whos-who/"
+    },
+    "Murshidabad, West Bengal": {
+      "state": "West Bengal",
+      "district": "Murshidabad",
+      "post": "District Magistrate",
+      "name": "SHRI R ARJUN , IAS",
+      "source": "https://murshidabad.gov.in/whos-who/"
+    },
+    "Muzaffarnagar, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Muzaffarnagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Muzaffarpur, Bihar": {
+      "state": "Bihar",
+      "district": "Muzaffarpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Mysuru, Karnataka": {
+      "state": "Karnataka",
+      "district": "Mysuru",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nabarangpur, Odisha": {
+      "state": "Odisha",
+      "district": "Nabarangpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nadia, West Bengal": {
+      "state": "West Bengal",
+      "district": "Nadia",
+      "post": "District Magistrate",
+      "name": "Dr. Srikanth Palli, IAS",
+      "source": "https://nadia.gov.in/whos-who/"
+    },
+    "Nagaon, Assam": {
+      "state": "Assam",
+      "district": "Nagaon",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nagapattinam, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Nagapattinam",
+      "post": "District Collector",
+      "name": "Thiru. K.J.Praveen Kumar, I.A.S",
+      "source": "https://nagapattinam.nic.in/whos-who/"
+    },
+    "Nagarkurnool, Telangana": {
+      "state": "Telangana",
+      "district": "Nagarkurnool",
+      "post": "Collector and District Magistrate",
+      "name": "Sri. HEMANTA KESHAV PATIL, I.A.S",
+      "source": "https://nagarkurnool.telangana.gov.in/whos-who/"
+    },
+    "Nagaur, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Nagaur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nagpur, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Nagpur",
+      "post": "Collector And District Magistrate",
+      "name": "Shri. Kumar Ashirwad, IAS",
+      "source": "https://nagpur.gov.in/whos-who/"
+    },
+    "Nainital, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Nainital",
+      "post": "District Magistrate",
+      "name": "Shri Anshul Singh",
+      "source": "https://nainital.nic.in/whos-who/"
+    },
+    "Nalanda, Bihar": {
+      "state": "Bihar",
+      "district": "Nalanda",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nalbari, Assam": {
+      "state": "Assam",
+      "district": "Nalbari",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nalgonda, Telangana": {
+      "state": "Telangana",
+      "district": "Nalgonda",
+      "post": "DISTRICT COLLECTOR",
+      "name": "Sri Chandrashekar Badugu,IAS.",
+      "source": "https://nalgonda.telangana.gov.in/whos-who/"
+    },
+    "Namakkal, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Namakkal",
+      "post": "District Collector",
+      "name": "L. Madhubalan I.A.S",
+      "source": "https://namakkal.nic.in/whos-who/"
+    },
+    "Namchi, Sikkim": {
+      "state": "Sikkim",
+      "district": "Namchi",
+      "post": "District Collector",
+      "name": "Ms Anupa Tamling – SCS",
+      "source": "https://namchi.nic.in/whos-who/"
+    },
+    "Namsai, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Namsai",
+      "post": "Deputy Commissioner",
+      "name": "Lobsang Tsering, APCS",
+      "source": "https://namsai.nic.in/whos-who/"
+    },
+    "Nanded, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Nanded",
+      "post": "District Collector, Nanded",
+      "name": "Shri Rahul Kardile (IAS)",
+      "source": "https://nanded.nic.in/whos-who/"
+    },
+    "Nandurbar, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Nandurbar",
+      "post": "District Collector",
+      "name": "Dr.Mittali Sethi (IAS)",
+      "source": "https://nandurbar.gov.in/whos-who/"
+    },
+    "Nandyal, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Nandyal",
+      "post": "Collector & District Magistrate",
+      "name": "Smt.Rajakumari Ganiya I.A.S.",
+      "source": "https://nandyal.ap.gov.in/whos-who/"
+    },
+    "Narayanpet, Telangana": {
+      "state": "Telangana",
+      "district": "Narayanpet",
+      "post": "Collector & District Megistrate, Narayanpet",
+      "name": "Ms. Ch Priyanka , I.A.S.",
+      "source": "https://narayanpet.telangana.gov.in/whos-who/"
+    },
+    "Narayanpur, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Narayanpur",
+      "post": "Collector & Dist. Magistrate",
+      "name": "Mrs. Namrata Jain (I.A.S.)",
+      "source": "https://narayanpur.gov.in/whos-who/"
+    },
+    "Narmada, Gujarat": {
+      "state": "Gujarat",
+      "district": "Narmada",
+      "post": "Collector Narmada",
+      "name": "Shri Ganga Singh, IAS",
+      "source": "https://narmada.nic.in/whos-who/"
+    },
+    "Narmadapuram, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Narmadapuram",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Ashish Vashishth",
+      "source": "https://narmadapuram.nic.in/whos-who/"
+    },
+    "Narsimhapur, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Narsimhapur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nashik, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Nashik",
+      "post": "District Magistrate & Collector",
+      "name": "Shri. Ayush Prasad",
+      "source": "https://nashik.nic.in/whos-who/"
+    },
+    "Navsari, Gujarat": {
+      "state": "Gujarat",
+      "district": "Navsari",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nawada, Bihar": {
+      "state": "Bihar",
+      "district": "Nawada",
+      "post": "District Magistrate & Collector, Nawada",
+      "name": "Shri Ravi Prakash, I.A.S",
+      "source": "https://nawada.nic.in/whos-who/"
+    },
+    "Nayagada, Odisha": {
+      "state": "Odisha",
+      "district": "Nayagada",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Neemuch, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Neemuch",
+      "post": "Collector and District Magistrate",
+      "name": "Sh. Himanshu Chandra",
+      "source": "https://neemuch.nic.in/whos-who/"
+    },
+    "New Delhi, Delhi": {
+      "state": "Delhi",
+      "district": "New Delhi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nicobars, Andaman and Nicobar Islands": {
+      "state": "Andaman and Nicobar Islands",
+      "district": "Nicobars",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nirmal, Telangana": {
+      "state": "Telangana",
+      "district": "Nirmal",
+      "post": "Collector & District Magistrate",
+      "name": "Sri. Bhavesh Mishra, I.A.S",
+      "source": "https://nirmal.telangana.gov.in/whos-who/"
+    },
+    "Niuland, Nagaland": {
+      "state": "Nagaland",
+      "district": "Niuland",
+      "post": "Deputy Commissioner",
+      "name": "Shri T.L. Kiusumong Tikhir",
+      "source": "https://niuland.nic.in/whos-who/"
+    },
+    "Niwari, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Niwari",
+      "post": "Collector & District Magistrate",
+      "name": "Mrs. Jamuna Bhide",
+      "source": "https://niwari.nic.in/whos-who/"
+    },
+    "Nizamabad, Telangana": {
+      "state": "Telangana",
+      "district": "Nizamabad",
+      "post": "Collector & District Magistrate",
+      "name": "Smt. Ila Tripathi, I.A.S.",
+      "source": "https://nizamabad.telangana.gov.in/whos-who/"
+    },
+    "Noklak, Nagaland": {
+      "state": "Nagaland",
+      "district": "Noklak",
+      "post": "Deputy Commissioner",
+      "name": "ARIKUMBA, NCS",
+      "source": "https://noklak.nic.in/whos-who/"
+    },
+    "Noney, Manipur": {
+      "state": "Manipur",
+      "district": "Noney",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "North 24 Parganas, West Bengal": {
+      "state": "West Bengal",
+      "district": "North 24 Parganas",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "North And Middle Andaman, Andaman and Nicobar Islands": {
+      "state": "Andaman and Nicobar Islands",
+      "district": "North And Middle Andaman",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "North East, Delhi": {
+      "state": "Delhi",
+      "district": "North East",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "North Garo Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "North Garo Hills",
+      "post": "Deputy Commissioner",
+      "name": "Smti Mary Sonty N. Marak IAS (SCS: 2017)",
+      "source": "https://northgarohills.gov.in/whos-who/"
+    },
+    "North Goa, Goa": {
+      "state": "Goa",
+      "district": "North Goa",
+      "post": "Collector & District Magistrate North Goa",
+      "name": "Surendra F. Naik",
+      "source": "https://northgoa.gov.in/whos-who/"
+    },
+    "North Tripura, Tripura": {
+      "state": "Tripura",
+      "district": "North Tripura",
+      "post": "District Magistrate & Collector",
+      "name": "Ms. Chandni Chandran, IAS",
+      "source": "https://northtripura.nic.in/whos-who/"
+    },
+    "North West, Delhi": {
+      "state": "Delhi",
+      "district": "North West",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "North, Delhi": {
+      "state": "Delhi",
+      "district": "North",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ntr, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Ntr",
+      "post": "Collector and District Magistrate",
+      "name": "Dr. G.Lakshmisha, I.A.S",
+      "source": "https://ntr.ap.gov.in/whos-who/"
+    },
+    "Nuapada, Odisha": {
+      "state": "Odisha",
+      "district": "Nuapada",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nubra, Ladakh": {
+      "state": "Ladakh",
+      "district": "Nubra",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Nuh, Haryana": {
+      "state": "Haryana",
+      "district": "Nuh",
+      "post": "Deputy Commissioner Nuh",
+      "name": "Sh. Akhil Pilani, IAS",
+      "source": "https://nuh.gov.in/whos-who/"
+    },
+    "Old Delhi, Delhi": {
+      "state": "Delhi",
+      "district": "Old Delhi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Outer North, Delhi": {
+      "state": "Delhi",
+      "district": "Outer North",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Pakke Kessang, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Pakke Kessang",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Pakur, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Pakur",
+      "post": "Deputy Commissioner",
+      "name": "Smt. Megha Bhardwaj ,IAS",
+      "source": "https://pakur.nic.in/whos-who/"
+    },
+    "Pakyong, Sikkim": {
+      "state": "Sikkim",
+      "district": "Pakyong",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Palakkad, Kerala": {
+      "state": "Kerala",
+      "district": "Palakkad",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Palamu, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Palamu",
+      "post": "Deputy Commissioner, Palamu",
+      "name": "Shri Dilip Pratap Singh Sekhawat (IAS)",
+      "source": "https://palamu.nic.in/whos-who/"
+    },
+    "Palghar, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Palghar",
+      "post": "Collector and District Magistrate Palghar",
+      "name": "Dr. Indu Rani Jakhar",
+      "source": "https://palghar.gov.in/whos-who/"
+    },
+    "Pali, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Pali",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Palnadu, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Palnadu",
+      "post": "Collector & District Magistrate",
+      "name": "Dr. Kritika Shukla, IAS",
+      "source": "https://palnadu.ap.gov.in/whos-who/"
+    },
+    "Palwal, Haryana": {
+      "state": "Haryana",
+      "district": "Palwal",
+      "post": "Deputy Commissioner, Palwal",
+      "name": "Dr. Jainder Singh Chhillar, I.A.S.",
+      "source": "https://palwal.gov.in/whos-who/"
+    },
+    "Panch Mahals, Gujarat": {
+      "state": "Gujarat",
+      "district": "Panch Mahals",
+      "post": "Collector",
+      "name": "Shri Ajay Dahiya, IAS",
+      "source": "https://panchmahals.nic.in/whos-who/"
+    },
+    "Panchkula, Haryana": {
+      "state": "Haryana",
+      "district": "Panchkula",
+      "post": "Deputy Commissioner, Panchkula",
+      "name": "Mr. Satpal Sharma, IAS",
+      "source": "https://panchkula.nic.in/whos-who/"
+    },
+    "Pandhurna, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Pandhurna",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Neeraj Kumar Vashishtha, IAS",
+      "source": "https://pandhurna.nic.in/whos-who/"
+    },
+    "Panipat, Haryana": {
+      "state": "Haryana",
+      "district": "Panipat",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Panna, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Panna",
+      "post": "Collector & District Magistrate",
+      "name": "Mr Harsh Singh (IAS)",
+      "source": "https://panna.nic.in/whos-who/"
+    },
+    "Papum Pare, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Papum Pare",
+      "post": "DC, Papum Pare",
+      "name": "Mamu Hage, IAS",
+      "source": "https://papumpare.nic.in/whos-who/"
+    },
+    "Parbhani, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Parbhani",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Parvathipuram Manyam, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Parvathipuram Manyam",
+      "post": "Collector and District Magistrate",
+      "name": "Sri N.Prabhakara Reddy, IAS",
+      "source": "https://parvathipurammanyam.ap.gov.in/whos-who/"
+    },
+    "Paschim Bardhaman, West Bengal": {
+      "state": "West Bengal",
+      "district": "Paschim Bardhaman",
+      "post": "District Magistrate & District Collector",
+      "name": "Shri Ponnambalam S. , IAS",
+      "source": "https://paschimbardhaman.gov.in/whos-who/"
+    },
+    "Paschim Medinipur, West Bengal": {
+      "state": "West Bengal",
+      "district": "Paschim Medinipur",
+      "post": "District Magistrate & Collector",
+      "name": "Shri Bijin Krishna, IAS",
+      "source": "https://paschimmedinipur.gov.in/whos-who/"
+    },
+    "Pashchim Champaran, Bihar": {
+      "state": "Bihar",
+      "district": "Pashchim Champaran",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Patan, Gujarat": {
+      "state": "Gujarat",
+      "district": "Patan",
+      "post": "Collector & DM",
+      "name": "Dr. Prashant Jilova, IAS",
+      "source": "https://patan.nic.in/whos-who/"
+    },
+    "Pathanamthitta, Kerala": {
+      "state": "Kerala",
+      "district": "Pathanamthitta",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Pathankot, Punjab": {
+      "state": "Punjab",
+      "district": "Pathankot",
+      "post": "Deputy Commissioner, Pathankot",
+      "name": "Dr. Palavi, IAS",
+      "source": "https://pathankot.nic.in/whos-who/"
+    },
+    "Patiala, Punjab": {
+      "state": "Punjab",
+      "district": "Patiala",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Patna, Bihar": {
+      "state": "Bihar",
+      "district": "Patna",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Pauri Garhwal, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Pauri Garhwal",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Peddapalli, Telangana": {
+      "state": "Telangana",
+      "district": "Peddapalli",
+      "post": "Collector & District Magistrate",
+      "name": "Sri KOYA SREE HARSHA I.A.S",
+      "source": "https://peddapalli.telangana.gov.in/whos-who/"
+    },
+    "Perambalur, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Perambalur",
+      "post": "District Collector",
+      "name": "Thiru. F. Abdul Razick I.A.S",
+      "source": "https://perambalur.nic.in/whos-who/"
+    },
+    "Peren, Nagaland": {
+      "state": "Nagaland",
+      "district": "Peren",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Phalodi, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Phalodi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Phek, Nagaland": {
+      "state": "Nagaland",
+      "district": "Phek",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Pherzawl, Manipur": {
+      "state": "Manipur",
+      "district": "Pherzawl",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Pilibhit, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Pilibhit",
+      "post": "District Magistrate",
+      "name": "Shri Alok Kumar (I.A.S.)",
+      "source": "https://pilibhit.nic.in/whos-who/"
+    },
+    "Pithoragarh, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Pithoragarh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Polavaram, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Polavaram",
+      "post": "Collector & District Magistrate",
+      "name": "Sri K. Dinesh Kumar, IAS",
+      "source": "https://polavaram.ap.gov.in/whos-who/"
+    },
+    "Poonch, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Poonch",
+      "post": "Deputy Commissioner Poonch",
+      "name": "Mr. Ashok Kumar Sharma, JKAS",
+      "source": "https://poonch.nic.in/whos-who/"
+    },
+    "Porbandar, Gujarat": {
+      "state": "Gujarat",
+      "district": "Porbandar",
+      "post": "Collector & DM",
+      "name": "Shri S. D. Dhanani ,IAS",
+      "source": "https://porbandar.nic.in/whos-who/"
+    },
+    "Prakasam, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Prakasam",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Pratapgarh, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Pratapgarh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Pratapgarh, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Pratapgarh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Prayagraj, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Prayagraj",
+      "post": "District Magistrate, Prayagraj",
+      "name": "Shri Manish Kumar Verma, IAS",
+      "source": "https://prayagraj.nic.in/whos-who/"
+    },
+    "Puducherry, Puducherry": {
+      "state": "Puducherry",
+      "district": "Puducherry",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Pudukkottai, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Pudukkottai",
+      "post": "District Collector",
+      "name": "Tmt. M. Aruna, I.A.S.",
+      "source": "https://pudukkottai.nic.in/whos-who/"
+    },
+    "Pulwama, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Pulwama",
+      "post": "Deputy Commissioner Pulwama",
+      "name": "Sh. Kuldeep Krishan Sidha, JKAS",
+      "source": "https://pulwama.gov.in/whos-who/"
+    },
+    "Pune, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Pune",
+      "post": "District Collector, Pune",
+      "name": "Shri. Jitendra Dudi",
+      "source": "https://pune.gov.in/whos-who/"
+    },
+    "Purba Bardhaman, West Bengal": {
+      "state": "West Bengal",
+      "district": "Purba Bardhaman",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Purba Medinipur, West Bengal": {
+      "state": "West Bengal",
+      "district": "Purba Medinipur",
+      "post": "District Magistrate & Collector",
+      "name": "Shri Niranjan Kumar, IAS",
+      "source": "https://purbamedinipur.gov.in/whos-who/"
+    },
+    "Purbi Champaran, Bihar": {
+      "state": "Bihar",
+      "district": "Purbi Champaran",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Puri, Odisha": {
+      "state": "Odisha",
+      "district": "Puri",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Purnia, Bihar": {
+      "state": "Bihar",
+      "district": "Purnia",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Purulia, West Bengal": {
+      "state": "West Bengal",
+      "district": "Purulia",
+      "post": "District Magistrate",
+      "name": "Shri Sudhir Kontham, I.A.S",
+      "source": "https://purulia.nic.in/whos-who/"
+    },
+    "Rae Bareli, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Rae Bareli",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Raichur, Karnataka": {
+      "state": "Karnataka",
+      "district": "Raichur",
+      "post": "Deputy Commissioner And District Magistrate",
+      "name": "Smt Poovitha S, IAS",
+      "source": "https://raichur.nic.in/whos-who/"
+    },
+    "Raigad, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Raigad",
+      "post": "District Collector and District Magistrate, Raigad",
+      "name": "Shri. Kishan Narayanrao Jawale(IAS)",
+      "source": "https://raigad.nic.in/whos-who/"
+    },
+    "Raigarh, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Raigarh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Raipur, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Raipur",
+      "post": "Collector & DM ,Raipur",
+      "name": "Dr. Gaurav Kumar Singh , I.A.S.",
+      "source": "https://raipur.gov.in/whos-who/"
+    },
+    "Raisen, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Raisen",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Rajanna Sircilla, Telangana": {
+      "state": "Telangana",
+      "district": "Rajanna Sircilla",
+      "post": "Collector & District Magistrate",
+      "name": "Smt. Garima Agrawal I.A.S",
+      "source": "https://rajannasircilla.telangana.gov.in/whos-who/"
+    },
+    "Rajgarh, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Rajgarh",
+      "post": "Collector",
+      "name": "Dr. Girish Kumar Mishra",
+      "source": "https://rajgarh.nic.in/whos-who/"
+    },
+    "Rajkot, Gujarat": {
+      "state": "Gujarat",
+      "district": "Rajkot",
+      "post": "Collector & DM",
+      "name": "Dr. Om Prakash, IAS",
+      "source": "https://rajkot.nic.in/whos-who/"
+    },
+    "Rajnandgaon, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Rajnandgaon",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Rajouri, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Rajouri",
+      "post": "DC/DM/DDC",
+      "name": "Dr. Devansh Yadav (I.A.S)",
+      "source": "https://rajouri.nic.in/whos-who/"
+    },
+    "Rajsamand, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Rajsamand",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ramanathapuram, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Ramanathapuram",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ramban, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Ramban",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ramgarh, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Ramgarh",
+      "post": "Deputy Commissioner-cum- District Magistrate",
+      "name": "Shri Rituraj (I.A.S)",
+      "source": "https://ramgarh.nic.in/whos-who/"
+    },
+    "Rampur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Rampur",
+      "post": "District Magistrate",
+      "name": "Shri Ajay Kumar Dwivedi (IAS)",
+      "source": "https://rampur.nic.in/whos-who/"
+    },
+    "Ranchi, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Ranchi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Ranga Reddy, Telangana": {
+      "state": "Telangana",
+      "district": "Ranga Reddy",
+      "post": "District Collector and Magistrate",
+      "name": "Sri. C. Narayana Reddy I.A.S",
+      "source": "https://rangareddy.telangana.gov.in/en/whos-who/"
+    },
+    "Ranipet, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Ranipet",
+      "post": "District Collector",
+      "name": "Tmt.N.Priya Ravichandran,I.A.S.",
+      "source": "https://ranipet.nic.in/whos-who/"
+    },
+    "Ratlam, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Ratlam",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Ajay Katesaria (I.A.S.)",
+      "source": "https://ratlam.nic.in/whos-who/"
+    },
+    "Ratnagiri, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Ratnagiri",
+      "post": "District Collector",
+      "name": "Shri. Manuj Jindal",
+      "source": "https://ratnagiri.gov.in/whos-who/"
+    },
+    "Rayagada, Odisha": {
+      "state": "Odisha",
+      "district": "Rayagada",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Reasi, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Reasi",
+      "post": "Deputy Commissioner",
+      "name": "Sh. Kumar Abhishek, IAS",
+      "source": "https://reasi.nic.in/whos-who/"
+    },
+    "Rewa, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Rewa",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Narendra Kumar Suryavanshi",
+      "source": "https://rewa.nic.in/whos-who/"
+    },
+    "Rewari, Haryana": {
+      "state": "Haryana",
+      "district": "Rewari",
+      "post": "Deputy Commissioner, Rewari",
+      "name": "Sh. Abhishek Meena , IAS",
+      "source": "https://rewari.gov.in/whos-who/"
+    },
+    "Ri Bhoi, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "Ri Bhoi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Rohtak, Haryana": {
+      "state": "Haryana",
+      "district": "Rohtak",
+      "post": "Deputy Commissioner, Rohtak",
+      "name": "Sh. Satbir Singh, IAS",
+      "source": "https://rohtak.gov.in/whos-who/"
+    },
+    "Rohtas, Bihar": {
+      "state": "Bihar",
+      "district": "Rohtas",
+      "post": "District Magistrate -cum- Collector",
+      "name": "Deepak Kumar Mishra, IAS",
+      "source": "https://rohtas.nic.in/whos-who/"
+    },
+    "Rudraprayag, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Rudraprayag",
+      "post": "District Magistrate",
+      "name": "Vishal Mishra",
+      "source": "https://rudraprayag.nic.in/whos-who/"
+    },
+    "Rupnagar, Punjab": {
+      "state": "Punjab",
+      "district": "Rupnagar",
+      "post": "Deputy Commissioner",
+      "name": "Smt. Komal Mittal, IAS",
+      "source": "https://rupnagar.nic.in/whos-who/"
+    },
+    "S.A.S Nagar, Punjab": {
+      "state": "Punjab",
+      "district": "S.A.S Nagar",
+      "post": "Deputy Commissioner SAS Nagar",
+      "name": "Smt. Komal Mittal IAS",
+      "source": "https://sasnagar.nic.in/whos-who/"
+    },
+    "Sabar Kantha, Gujarat": {
+      "state": "Gujarat",
+      "district": "Sabar Kantha",
+      "post": "Collector & DM",
+      "name": "Shri Lalit Narayan Singh Sandu, IAS",
+      "source": "https://sabarkantha.nic.in/whos-who/"
+    },
+    "Sagar, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Sagar",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Dilip Kumar Yadav",
+      "source": "https://sagar.nic.in/whos-who/"
+    },
+    "Saharanpur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Saharanpur",
+      "post": "District Magistrate",
+      "name": "Shri Arvind Kumar Chauhan (I.A.S.)",
+      "source": "https://saharanpur.nic.in/whos-who/"
+    },
+    "Saharsa, Bihar": {
+      "state": "Bihar",
+      "district": "Saharsa",
+      "post": "DM, SAHARSA",
+      "name": "DEEPESH KUMAR, IAS",
+      "source": "https://saharsa.nic.in/whos-who/"
+    },
+    "Sahebganj, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Sahebganj",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Saitual, Mizoram": {
+      "state": "Mizoram",
+      "district": "Saitual",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sakti, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Sakti",
+      "post": "Collector & District Magistrate",
+      "name": "Amrit Vikas Topno, IAS",
+      "source": "https://sakti.cg.gov.in/whos-who/"
+    },
+    "Salem, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Salem",
+      "post": "District Collector and District Magistrate, Salem",
+      "name": "Thiru.K.Elambahavath, I.A.S.",
+      "source": "https://salem.nic.in/whos-who/"
+    },
+    "Salumbar, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Salumbar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Samastipur, Bihar": {
+      "state": "Bihar",
+      "district": "Samastipur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Samba, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Samba",
+      "post": "Deputy Commissioner/ District Development Commissioner/ District Magistrate/ District Election Officer",
+      "name": "Dr. Rupesh Kumar, IAS",
+      "source": "https://samba.gov.in/whos-who/"
+    },
+    "Sambalpur, Odisha": {
+      "state": "Odisha",
+      "district": "Sambalpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sambhal, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Sambhal",
+      "post": "District Magistrate",
+      "name": "Mr. Ankit Khandelwal",
+      "source": "https://sambhal.nic.in/whos-who/"
+    },
+    "Sangareddy, Telangana": {
+      "state": "Telangana",
+      "district": "Sangareddy",
+      "post": "Collector & District Magistrate",
+      "name": "Sri Prateek Jain, I.A.S.",
+      "source": "https://sangareddy.nic.in/whos-who/"
+    },
+    "Sangli, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Sangli",
+      "post": "Collector and District Magistrate",
+      "name": "Shri. Mainak Ghosh IAS",
+      "source": "https://sangli.nic.in/whos-who/"
+    },
+    "Sangrur, Punjab": {
+      "state": "Punjab",
+      "district": "Sangrur",
+      "post": "Deputy Commissioner Sangrur",
+      "name": "Smt. Punamdeep Kaur, IAS",
+      "source": "https://sangrur.nic.in/whos-who/"
+    },
+    "Sankoo, Ladakh": {
+      "state": "Ladakh",
+      "district": "Sankoo",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sant Kabir Nagar, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Sant Kabir Nagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Saraikela Kharsawan, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Saraikela Kharsawan",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Saran, Bihar": {
+      "state": "Bihar",
+      "district": "Saran",
+      "post": "District Magistrate",
+      "name": "Shri Vaibhava Srivastava, IAS",
+      "source": "https://saran.nic.in/whos-who/"
+    },
+    "Sarangarh-Bilaigarh, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Sarangarh-Bilaigarh",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Satara, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Satara",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Satna, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Satna",
+      "post": "Collector & District Magistrate Satna",
+      "name": "Dr Satish Kumar S",
+      "source": "https://satna.nic.in/whos-who/"
+    },
+    "Sawai Madhopur, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Sawai Madhopur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sehore, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Sehore",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Balaguru K. (IAS)",
+      "source": "https://sehore.nic.in/whos-who/"
+    },
+    "Senapati, Manipur": {
+      "state": "Manipur",
+      "district": "Senapati",
+      "post": "Deputy Commissioner & District Magistrate",
+      "name": "Dharun Kumar S., IAS",
+      "source": "https://senapati.nic.in/whos-who/"
+    },
+    "Seoni, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Seoni",
+      "post": "Collector",
+      "name": "Smt. Anju Arun Kumar",
+      "source": "https://seoni.nic.in/whos-who/"
+    },
+    "Sepahijala, Tripura": {
+      "state": "Tripura",
+      "district": "Sepahijala",
+      "post": "District Magistrate & Collector",
+      "name": "Shri Prashant Badal Negi, IAS",
+      "source": "https://sepahijala.nic.in/whos-who/"
+    },
+    "Serchhip, Mizoram": {
+      "state": "Mizoram",
+      "district": "Serchhip",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Shahdol, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Shahdol",
+      "post": "Collector and District Magistrate",
+      "name": "Parth Jaiswal (I.A.S)",
+      "source": "https://shahdol.nic.in/whos-who/"
+    },
+    "Shahid Bhagat Singh Nagar, Punjab": {
+      "state": "Punjab",
+      "district": "Shahid Bhagat Singh Nagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Shahjahanpur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Shahjahanpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Shajapur, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Shajapur",
+      "post": "Collector & District Magistrate",
+      "name": "Dr. Parikshit Sanjayrao Zade, IAS",
+      "source": "https://shajapur.nic.in/whos-who/"
+    },
+    "Sham, Ladakh": {
+      "state": "Ladakh",
+      "district": "Sham",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Shamator, Nagaland": {
+      "state": "Nagaland",
+      "district": "Shamator",
+      "post": "Deputy Commissioner",
+      "name": "Chubatemjen, NCS",
+      "source": "https://shamator.nic.in/whos-who/"
+    },
+    "Shamli, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Shamli",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sheikhpura, Bihar": {
+      "state": "Bihar",
+      "district": "Sheikhpura",
+      "post": "District Magistrate",
+      "name": "Shekhar Anand, IAS",
+      "source": "https://sheikhpura.nic.in/whos-who/"
+    },
+    "Sheohar, Bihar": {
+      "state": "Bihar",
+      "district": "Sheohar",
+      "post": "District Magistrate",
+      "name": "Pratibha Rani, IAS",
+      "source": "https://sheohar.nic.in/whos-who/"
+    },
+    "Sheopur, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Sheopur",
+      "post": "Collector & District Magistrate",
+      "name": "Miss Sheela Dahima",
+      "source": "https://sheopur.nic.in/whos-who/"
+    },
+    "Shi Yomi, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Shi Yomi",
+      "post": "Deputy Commissioner",
+      "name": "Sh Liyi Bagra",
+      "source": "https://shiyomi.nic.in/whos-who/"
+    },
+    "Shimla, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Shimla",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Shivamogga, Karnataka": {
+      "state": "Karnataka",
+      "district": "Shivamogga",
+      "post": "Deputy Commissioner",
+      "name": "Shri Prakash G. T. Nittali, I.A.S",
+      "source": "https://shivamogga.nic.in/whos-who/"
+    },
+    "Shivpuri, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Shivpuri",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Arpit Verma",
+      "source": "https://shivpuri.nic.in/whos-who/"
+    },
+    "Shopian, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Shopian",
+      "post": "District Magistrate/Deputy Commissioner/District Development Commissioner/District Election Officer",
+      "name": "Sh Charandeep Singh, JKAS",
+      "source": "https://shopian.nic.in/whos-who/"
+    },
+    "Shrawasti, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Shrawasti",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Siaha, Mizoram": {
+      "state": "Mizoram",
+      "district": "Siaha",
+      "post": "Deputy Commissioner",
+      "name": "Pi Saizikpuii, MCS",
+      "source": "https://siaha.nic.in/whos-who/"
+    },
+    "Siang, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Siang",
+      "post": "Deputy Commissioner",
+      "name": "Shri Tayi Taggu,APCS (AG)",
+      "source": "https://siang.nic.in/whos-who/"
+    },
+    "Siddharthnagar, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Siddharthnagar",
+      "post": "District Magistrate",
+      "name": "Shri Gaurav Singh Sogarwal",
+      "source": "https://siddharthnagar.nic.in/whos-who/"
+    },
+    "Siddipet, Telangana": {
+      "state": "Telangana",
+      "district": "Siddipet",
+      "post": "Collector & District Magistrate",
+      "name": "Smt. K.Hymavathi, I.A.S",
+      "source": "https://siddipet.telangana.gov.in/whos-who/"
+    },
+    "Sidhi, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Sidhi",
+      "post": "District Collector",
+      "name": "Shri Vikas Mishra",
+      "source": "https://sidhi.nic.in/whos-who/"
+    },
+    "Sikar, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Sikar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Simdega, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "Simdega",
+      "post": "Deputy Commissioner, Simdega",
+      "name": "Mrs. Kanchan Singh",
+      "source": "https://simdega.nic.in/whos-who/"
+    },
+    "Sindhudurg, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Sindhudurg",
+      "post": "Collector Sindhudurg",
+      "name": "Smt. Trupti Dhodmise, I.A.S",
+      "source": "https://sindhudurg.nic.in/whos-who/"
+    },
+    "Singrauli, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Singrauli",
+      "post": "Collector & District Magistrate",
+      "name": "Mr. Ankit Asthana IAS",
+      "source": "https://singrauli.nic.in/whos-who/"
+    },
+    "Sirmaur, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Sirmaur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sirohi, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Sirohi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sirsa, Haryana": {
+      "state": "Haryana",
+      "district": "Sirsa",
+      "post": "Deputy Commissioner",
+      "name": "Sh. Shantanu Sharma, IAS",
+      "source": "https://sirsa.gov.in/whos-who/"
+    },
+    "Sitamarhi, Bihar": {
+      "state": "Bihar",
+      "district": "Sitamarhi",
+      "post": "District Magistrate, Sitamarhi",
+      "name": "Shri Tanai Sultania, IAS",
+      "source": "https://sitamarhi.nic.in/whos-who/"
+    },
+    "Sitapur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Sitapur",
+      "post": "District Magistrate",
+      "name": "Shri Prathmesh Kumar",
+      "source": "https://sitapur.nic.in/whos-who/"
+    },
+    "Sivaganga, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Sivaganga",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sivasagar, Assam": {
+      "state": "Assam",
+      "district": "Sivasagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Siwan, Bihar": {
+      "state": "Bihar",
+      "district": "Siwan",
+      "post": "Collector cum District Magistrate",
+      "name": "Shri Vijay Prakash Meena, IAS",
+      "source": "https://siwan.nic.in/whos-who/"
+    },
+    "Solan, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Solan",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Solapur, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Solapur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sonbhadra, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Sonbhadra",
+      "post": "District Magistrate",
+      "name": "Mr Charchit Gaur",
+      "source": "https://sonbhadra.nic.in/whos-who/"
+    },
+    "Sonipat, Haryana": {
+      "state": "Haryana",
+      "district": "Sonipat",
+      "post": "Deputy Commissioner, Sonipat",
+      "name": "Ms. Neha Singh, IAS, (2015)",
+      "source": "https://sonipat.nic.in/whos-who/"
+    },
+    "Sonitpur, Assam": {
+      "state": "Assam",
+      "district": "Sonitpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Soreng, Sikkim": {
+      "state": "Sikkim",
+      "district": "Soreng",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "South 24 Parganas, West Bengal": {
+      "state": "West Bengal",
+      "district": "South 24 Parganas",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "South Andamans, Andaman and Nicobar Islands": {
+      "state": "Andaman and Nicobar Islands",
+      "district": "South Andamans",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "South East, Delhi": {
+      "state": "Delhi",
+      "district": "South East",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "South Garo Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "South Garo Hills",
+      "post": "Deputy Commissioner",
+      "name": "Shri. Sumit Kumar Singh, IAS",
+      "source": "https://southgarohills.gov.in/whos-who/"
+    },
+    "South Goa, Goa": {
+      "state": "Goa",
+      "district": "South Goa",
+      "post": "Collector & District Magistrate South Goa",
+      "name": "Ms. Egna Cleetus, IAS",
+      "source": "https://southgoa.nic.in/whos-who/"
+    },
+    "South Salmara Mancachar, Assam": {
+      "state": "Assam",
+      "district": "South Salmara Mancachar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "South Tripura, Tripura": {
+      "state": "Tripura",
+      "district": "South Tripura",
+      "post": "DM & Collector",
+      "name": "Muhammad Sajad P., IAS",
+      "source": "https://southtripura.nic.in/whos-who/"
+    },
+    "South West Garo Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "South West Garo Hills",
+      "post": "Deputy Commissioner",
+      "name": "Smt Anendya Raajsshre, IAS",
+      "source": "https://southwestgarohills.gov.in/whos-who/"
+    },
+    "South West Khasi Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "South West Khasi Hills",
+      "post": "Deputy Commissioner, South West Khasi Hills District",
+      "name": "Smti. Aitinolin L. Mawlong, IAS",
+      "source": "https://southwestkhasihills.gov.in/whos-who/"
+    },
+    "South West, Delhi": {
+      "state": "Delhi",
+      "district": "South West",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "South, Delhi": {
+      "state": "Delhi",
+      "district": "South",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sri Muktsar Sahib, Punjab": {
+      "state": "Punjab",
+      "district": "Sri Muktsar Sahib",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sri Potti Sriramulu Nellore, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Sri Potti Sriramulu Nellore",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sri Sathya Sai, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Sri Sathya Sai",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sribhumi, Assam": {
+      "state": "Assam",
+      "district": "Sribhumi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Srikakulam, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Srikakulam",
+      "post": "Collector & District Magistrate",
+      "name": "Sri. Swapnil Dinkar Pundkar, I.A.S.",
+      "source": "https://srikakulam.ap.gov.in/whos-who/"
+    },
+    "Srinagar, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Srinagar",
+      "post": "Deputy Commissioner",
+      "name": "Sh. Akshay Labroo (I.A.S)",
+      "source": "https://srinagar.nic.in/whos-who/"
+    },
+    "Subarnapur, Odisha": {
+      "state": "Odisha",
+      "district": "Subarnapur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sukma, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Sukma",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Amit Kumar, I.A.S",
+      "source": "https://sukma.gov.in/whos-who/"
+    },
+    "Sultanpur, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Sultanpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Sundaragada, Odisha": {
+      "state": "Odisha",
+      "district": "Sundaragada",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Supaul, Bihar": {
+      "state": "Bihar",
+      "district": "Supaul",
+      "post": "District Magistrate",
+      "name": "Shri Sawan Kumar (I.A.S)",
+      "source": "https://supaul.nic.in/whos-who/"
+    },
+    "Surajpur, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Surajpur",
+      "post": "Collector",
+      "name": "Smt. Rena Jamil, IAS",
+      "source": "https://surajpur.nic.in/en/whos-who/"
+    },
+    "Surat, Gujarat": {
+      "state": "Gujarat",
+      "district": "Surat",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Tejas Parmar IAS",
+      "source": "https://surat.nic.in/whos-who/"
+    },
+    "Surendranagar, Gujarat": {
+      "state": "Gujarat",
+      "district": "Surendranagar",
+      "post": "Collector & DM",
+      "name": "Shri G. H. Solanki, IAS",
+      "source": "https://surendranagar.nic.in/whos-who/"
+    },
+    "Surguja, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Surguja",
+      "post": "Collector & District Magistrate - Surguja",
+      "name": "Shri AJEET VASANT (I.A.S)",
+      "source": "https://surguja.gov.in/whos-who/"
+    },
+    "Suryapet, Telangana": {
+      "state": "Telangana",
+      "district": "Suryapet",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Tamenglong, Manipur": {
+      "state": "Manipur",
+      "district": "Tamenglong",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Tamulpur, Assam": {
+      "state": "Assam",
+      "district": "Tamulpur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Tapi, Gujarat": {
+      "state": "Gujarat",
+      "district": "Tapi",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Dev Choudhary, IAS",
+      "source": "https://tapi.nic.in/whos-who/"
+    },
+    "Tarn Taran, Punjab": {
+      "state": "Punjab",
+      "district": "Tarn Taran",
+      "post": "Deputy Commissioner",
+      "name": "Sh. Nirmal Ouseppachan, I.A.S.",
+      "source": "https://tarntaran.nic.in/whos-who/"
+    },
+    "Tawang, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Tawang",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Tehri Garhwal, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Tehri Garhwal",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Tengnoupal, Manipur": {
+      "state": "Manipur",
+      "district": "Tengnoupal",
+      "post": "Deputy Commissioner/District Magistrate Tengnoupal",
+      "name": "Shri Saurabh Yadav, IAS",
+      "source": "https://tengnoupal.nic.in/whos-who/"
+    },
+    "Tenkasi, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Tenkasi",
+      "post": "District Collector",
+      "name": "Dr. Monika Rana, I.A.S.",
+      "source": "https://tenkasi.nic.in/whos-who/"
+    },
+    "Thane, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Thane",
+      "post": "Collector & District Magistrate",
+      "name": "Dr. Shrikrishna Panchal (I.A.S.)",
+      "source": "https://thane.nic.in/whos-who/"
+    },
+    "Thanjavur, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Thanjavur",
+      "post": "District Collector",
+      "name": "Tmt. R. Revathi, I.A.S.",
+      "source": "https://thanjavur.nic.in/whos-who/"
+    },
+    "The Nilgiris, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "The Nilgiris",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Theni, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Theni",
+      "post": "District Collector",
+      "name": "Thiru V. Sivakrishnamurthy, I.A.S.",
+      "source": "https://theni.nic.in/whos-who/"
+    },
+    "Thiruvallur, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Thiruvallur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Thiruvananthapuram, Kerala": {
+      "state": "Kerala",
+      "district": "Thiruvananthapuram",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Thiruvarur, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Thiruvarur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Thoothukkudi, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Thoothukkudi",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Thoubal, Manipur": {
+      "state": "Manipur",
+      "district": "Thoubal",
+      "post": "Deputy Commissioner",
+      "name": "Yumnam Robita, IAS",
+      "source": "https://thoubal.nic.in/whos-who/"
+    },
+    "Thrissur, Kerala": {
+      "state": "Kerala",
+      "district": "Thrissur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Tikamgarh, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Tikamgarh",
+      "post": "Collector & District Magistrate",
+      "name": "Shri Vivek Shrotriya",
+      "source": "https://tikamgarh.nic.in/whos-who/"
+    },
+    "Tinsukia, Assam": {
+      "state": "Assam",
+      "district": "Tinsukia",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Tirap, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Tirap",
+      "post": "Deputy Commissioner",
+      "name": "Shri Badonlum Tawshik, APCS(AG)",
+      "source": "https://tirap.nic.in/whos-who/"
+    },
+    "Tiruchirappalli, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Tiruchirappalli",
+      "post": "DISTRICT COLLECTOR",
+      "name": "Thiru. Pratik Tayal, I.A.S",
+      "source": "https://tiruchirappalli.nic.in/whos-who/"
+    },
+    "Tirunelveli, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Tirunelveli",
+      "post": "District Collector",
+      "name": "Thiru.Anand Mohan, I.A.S.",
+      "source": "https://tirunelveli.nic.in/whos-who/"
+    },
+    "Tirupathur, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Tirupathur",
+      "post": "District Collector",
+      "name": "Thiru V. Nallasivan, I.A.S.",
+      "source": "https://tirupathur.nic.in/whos-who/"
+    },
+    "Tirupati, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Tirupati",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Dr.S.Venkateswar, IAS.",
+      "source": "https://tirupati.ap.gov.in/whos-who/"
+    },
+    "Tiruppur, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Tiruppur",
+      "post": "District Collector",
+      "name": "Thiru. C. Muthukumaran, I.A.S",
+      "source": "https://tiruppur.nic.in/whos-who/"
+    },
+    "Tiruvannamalai, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Tiruvannamalai",
+      "post": "District Collector",
+      "name": "Tmt. Vandana Garg, I.A.S.",
+      "source": "https://tiruvannamalai.nic.in/whos-who/"
+    },
+    "Tonk, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Tonk",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Tseminyu, Nagaland": {
+      "state": "Nagaland",
+      "district": "Tseminyu",
+      "post": "Deputy Commissioner",
+      "name": "Japheth Woch, NCS",
+      "source": "https://tseminyu.nic.in/whos-who/"
+    },
+    "Tuensang, Nagaland": {
+      "state": "Nagaland",
+      "district": "Tuensang",
+      "post": "Deputy Commissioner",
+      "name": "Smt. Lithrongla Tongpi Rusta (NCS)",
+      "source": "https://tuensang.nic.in/whos-who/"
+    },
+    "Tumakuru, Karnataka": {
+      "state": "Karnataka",
+      "district": "Tumakuru",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Udaipur, Rajasthan": {
+      "state": "Rajasthan",
+      "district": "Udaipur",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Udalguri, Assam": {
+      "state": "Assam",
+      "district": "Udalguri",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Udham Singh Nagar, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Udham Singh Nagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Udhampur, Jammu and Kashmir": {
+      "state": "Jammu and Kashmir",
+      "district": "Udhampur",
+      "post": "Deputy Commissioner Udhampur",
+      "name": "Ananth Dwivedi , IAS",
+      "source": "https://udhampur.nic.in/whos-who/"
+    },
+    "Udupi, Karnataka": {
+      "state": "Karnataka",
+      "district": "Udupi",
+      "post": "Deputy Commissioner & District Magistrate",
+      "name": "Smt. Swaroopa T.K, I.A.S.",
+      "source": "https://udupi.nic.in/whos-who/"
+    },
+    "Ujjain, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Ujjain",
+      "post": "Collector and District Magistrate",
+      "name": "Shri Raushan Kumar Singh, IAS",
+      "source": "https://ujjain.nic.in/whos-who/"
+    },
+    "Ukhrul, Manipur": {
+      "state": "Manipur",
+      "district": "Ukhrul",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Umaria, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Umaria",
+      "post": "Collector/ D.M.",
+      "name": "Smt. Rakhi Sahay",
+      "source": "https://umaria.nic.in/whos-who/"
+    },
+    "Una, Himachal Pradesh": {
+      "state": "Himachal Pradesh",
+      "district": "Una",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Unakoti, Tripura": {
+      "state": "Tripura",
+      "district": "Unakoti",
+      "post": "District Magistrate & Collector",
+      "name": "Ms. Megha Jain, IAS",
+      "source": "https://unakoti.nic.in/whos-who/"
+    },
+    "Unnao, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Unnao",
+      "post": "DM",
+      "name": "Ghanshyam Meena",
+      "source": "https://unnao.nic.in/whos-who/"
+    },
+    "Upper Siang, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Upper Siang",
+      "post": "Deputy Commissioner",
+      "name": "Dr. Ashok Tajo, APCS",
+      "source": "https://uppersiang.nic.in/whos-who/"
+    },
+    "Upper Subansiri, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "Upper Subansiri",
+      "post": "Deputy Commissioner",
+      "name": "Shri Tasso Gambo",
+      "source": "https://uppersubansiri.nic.in/whos-who/"
+    },
+    "Uttar Bastar Kanker, Chhattisgarh": {
+      "state": "Chhattisgarh",
+      "district": "Uttar Bastar Kanker",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Uttar Dinajpur, West Bengal": {
+      "state": "West Bengal",
+      "district": "Uttar Dinajpur",
+      "post": "District Magistrate & Collector",
+      "name": "Shri. Shevale Abhijit Tukaram, IAS",
+      "source": "https://uttardinajpur.gov.in/whos-who/"
+    },
+    "Uttara Kannada, Karnataka": {
+      "state": "Karnataka",
+      "district": "Uttara Kannada",
+      "post": "DEPUTY COMMISSIONER",
+      "name": "Bhoyar Harshal Narayanrao, I.A.S",
+      "source": "https://uttarakannada.nic.in/whos-who/"
+    },
+    "Uttarkashi, Uttarakhand": {
+      "state": "Uttarakhand",
+      "district": "Uttarkashi",
+      "post": "District Magistrate",
+      "name": "Shri Prashant Arya",
+      "source": "https://uttarkashi.nic.in/whos-who/"
+    },
+    "Vadodara, Gujarat": {
+      "state": "Gujarat",
+      "district": "Vadodara",
+      "post": "Collector & DM, Vadodara",
+      "name": "Shri Anil Dhameliya, IAS",
+      "source": "https://vadodara.nic.in/whos-who/"
+    },
+    "Vaishali, Bihar": {
+      "state": "Bihar",
+      "district": "Vaishali",
+      "post": "District Magistrate",
+      "name": "smt. Varsha Singh, I.A.S",
+      "source": "https://vaishali.nic.in/whos-who/"
+    },
+    "Valsad, Gujarat": {
+      "state": "Gujarat",
+      "district": "Valsad",
+      "post": "District Collector",
+      "name": "Shri Nitin V. Sangwan, IAS",
+      "source": "https://valsad.nic.in/whos-who/"
+    },
+    "Varanasi, Uttar Pradesh": {
+      "state": "Uttar Pradesh",
+      "district": "Varanasi",
+      "post": "District Magistrate, Varanasi",
+      "name": "Shri Satyendra Kumar (I.A.S.)",
+      "source": "https://varanasi.nic.in/whos-who/"
+    },
+    "Vav-Tharad, Gujarat": {
+      "state": "Gujarat",
+      "district": "Vav-Tharad",
+      "post": "Collector, Vav-Tharad",
+      "name": "Shri M.J.Dave, I.A.S",
+      "source": "https://vavtharad.nic.in/whos-who/"
+    },
+    "Vellore, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Vellore",
+      "post": "District Collector",
+      "name": "Tmt.P.S.Leela Alex,I.A.S",
+      "source": "https://vellore.nic.in/whos-who/"
+    },
+    "Vidisha, Madhya Pradesh": {
+      "state": "Madhya Pradesh",
+      "district": "Vidisha",
+      "post": "Collector and DM",
+      "name": "Shree Anshul Gupta",
+      "source": "https://vidisha.nic.in/whos-who/"
+    },
+    "Vijayanagara, Karnataka": {
+      "state": "Karnataka",
+      "district": "Vijayanagara",
+      "post": "Deputy Commissioner",
+      "name": "Smt. KAVITHA S MANNIKERI, I.A.S.",
+      "source": "https://vijayanagara.nic.in/whos-who/"
+    },
+    "Vijayapura, Karnataka": {
+      "state": "Karnataka",
+      "district": "Vijayapura",
+      "post": "Deputy Commissioner",
+      "name": "Shri. Dr Anandh K, IAS",
+      "source": "https://vijayapura.nic.in/whos-who/"
+    },
+    "Vikarabad, Telangana": {
+      "state": "Telangana",
+      "district": "Vikarabad",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Viluppuram, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Viluppuram",
+      "post": "District Collector",
+      "name": "Thiru. S.Sheik Abdul Rahaman I.A.S",
+      "source": "https://viluppuram.nic.in/whos-who/"
+    },
+    "Virudhunagar, Tamil Nadu": {
+      "state": "Tamil Nadu",
+      "district": "Virudhunagar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Visakhapatnam, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Visakhapatnam",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Vizianagaram, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Vizianagaram",
+      "post": "Collector and District Magistrate",
+      "name": "Sri S RamSundar Reddy I.A.S.",
+      "source": "https://vizianagaram.ap.gov.in/whos-who/"
+    },
+    "Wanaparthy, Telangana": {
+      "state": "Telangana",
+      "district": "Wanaparthy",
+      "post": "Collector & District Magistrate",
+      "name": "Sri. Adarsh Surabhi , IAS",
+      "source": "https://wanaparthy.telangana.gov.in/whos-who/"
+    },
+    "Warangal, Telangana": {
+      "state": "Telangana",
+      "district": "Warangal",
+      "post": "Collector & District Magistrate",
+      "name": "Dr. Satya Sharada IAS",
+      "source": "https://warangal.nic.in/whos-who/"
+    },
+    "Wardha, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Wardha",
+      "post": "Collector, Wardha",
+      "name": "Smt. Vanmathi C.",
+      "source": "https://wardha.nic.in/whos-who/"
+    },
+    "Washim, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Washim",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Wayanad, Kerala": {
+      "state": "Kerala",
+      "district": "Wayanad",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "West Garo Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "West Garo Hills",
+      "post": "Deputy Commissioner",
+      "name": "Shri. Vibhor Aggarwal, IAS",
+      "source": "https://westgarohills.gov.in/whos-who/"
+    },
+    "West Godavari, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "West Godavari",
+      "post": "Collector & District Magistrate",
+      "name": "Smt. C NAGARANI IAS",
+      "source": "https://westgodavari.ap.gov.in/whos-who/"
+    },
+    "West Jaintia Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "West Jaintia Hills",
+      "post": "Deputy Commissioner",
+      "name": "Shri Abhinav Kumar Singh, IAS",
+      "source": "https://westjaintiahills.gov.in/whos-who/"
+    },
+    "West Kameng, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "West Kameng",
+      "post": "Deputy Commissioner",
+      "name": "Dr. Dilip Kumar, APCS",
+      "source": "https://westkameng.nic.in/whos-who/"
+    },
+    "West Karbi Anglong, Assam": {
+      "state": "Assam",
+      "district": "West Karbi Anglong",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "West Khasi Hills, Meghalaya": {
+      "state": "Meghalaya",
+      "district": "West Khasi Hills",
+      "post": "Deputy Commissioner",
+      "name": "Smt. Hema Nayak, IAS",
+      "source": "https://westkhasihills.gov.in/whos-who/"
+    },
+    "West Siang, Arunachal Pradesh": {
+      "state": "Arunachal Pradesh",
+      "district": "West Siang",
+      "post": "Deputy Commissioner",
+      "name": "Shri Mindo Loyi",
+      "source": "https://westsiang.nic.in/whos-who/"
+    },
+    "West Singhbhum, Jharkhand": {
+      "state": "Jharkhand",
+      "district": "West Singhbhum",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "West Tripura, Tripura": {
+      "state": "Tripura",
+      "district": "West Tripura",
+      "post": "DM & Collector",
+      "name": "Dr. Vishal Kumar, IAS",
+      "source": "https://westtripura.nic.in/whos-who/"
+    },
+    "West, Delhi": {
+      "state": "Delhi",
+      "district": "West",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Wokha, Nagaland": {
+      "state": "Nagaland",
+      "district": "Wokha",
+      "post": "Deputy Commissioner",
+      "name": "Mhathung Tsanglao, NCS",
+      "source": "https://wokha.nic.in/whos-who/"
+    },
+    "Y.S.R. Kadapa, Andhra Pradesh": {
+      "state": "Andhra Pradesh",
+      "district": "Y.S.R. Kadapa",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Yadadri Bhuvanagiri, Telangana": {
+      "state": "Telangana",
+      "district": "Yadadri Bhuvanagiri",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Yadgir, Karnataka": {
+      "state": "Karnataka",
+      "district": "Yadgir",
+      "post": "Deputy Commissioner",
+      "name": "Shree Pandve Rahul Tukaram, I.A.S",
+      "source": "https://yadgir.nic.in/whos-who/"
+    },
+    "Yamunanagar, Haryana": {
+      "state": "Haryana",
+      "district": "Yamunanagar",
+      "post": "Deputy Commissioner, Yamunanagar",
+      "name": "Ms Preeti, IAS",
+      "source": "https://yamunanagar.nic.in/whos-who/"
+    },
+    "Yavatmal, Maharashtra": {
+      "state": "Maharashtra",
+      "district": "Yavatmal",
+      "post": "District Collector",
+      "name": "Shri. Vikas Meena (I.A.S)",
+      "source": "https://yavatmal.gov.in/whos-who/"
+    },
+    "Zanskar, Ladakh": {
+      "state": "Ladakh",
+      "district": "Zanskar",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    },
+    "Zunheboto, Nagaland": {
+      "state": "Nagaland",
+      "district": "Zunheboto",
+      "post": "District Collector / District Magistrate",
+      "name": null,
+      "source": null
+    }
+  }
+}

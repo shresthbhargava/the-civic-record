@@ -12,7 +12,8 @@ export const SITE_STATES = [
   'West Bengal',
 ];
 
-const ALLOWED_HOSTS = ['pgportal.gov.in', 'sansad.in', 'api.data.gov.in', 'lgdirectory.gov.in'];
+// Government domains only: .gov.in and .nic.in are issued only to government bodies in India
+const ALLOWED_HOSTS = ['gov.in', 'nic.in', 'sansad.in'];
 // Found on two official-looking sites that had been taken over (5 December 2026)
 const SPAM = /\b(casino|slot ?gacor|gacor|judi|togel|sbobet|situs slot|maxwin|rtp slot|online betting)\b/i;
 
@@ -62,7 +63,7 @@ export function isTitleLike(name, post) {
 }
 
 // An email, or a run of 5+ digits once spacing and punctuation are removed (phones, pincodes)
-export const hasContactDetail = (text) => /@/.test(text) || /\d{5,}/.test(String(text).replace(/[\s.\-()/]/g, ''));
+export const hasContactDetail = (text) => /@|[[(]\s*at\s*[\])]/i.test(text) || /\d{5,}/.test(String(text).replace(/[\s.\-()/]/g, ''));
 
 export function guardRemovals(oldKeys, newKeys) {
   if (newKeys.length === 0) return { ok: false, reason: 'the source returned nothing' };
@@ -83,6 +84,13 @@ export function writeJsonIfChanged(path, next, compareKey = 'rows', { compact = 
   writeFileSync(path, `${JSON.stringify(next, null, compact ? 0 : 2)}\n`);
   return true;
 }
+
+const decode = (s) => s.replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+  .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  .replace(/&amp;/g, '&');
+
+/** The visible text of an HTML fragment, on one line */
+export const htmlText = (html) => decode(String(html).replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 
 /** "7 December 2026" */
 export const longDate = (date) =>
