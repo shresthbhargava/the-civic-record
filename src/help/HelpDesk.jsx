@@ -32,7 +32,7 @@ function OfficerCard({ state }) {
       {officer.name && <p>{officer.post}</p>}
       <p className="dh-note">
         Answers for grievances against state government bodies. Not the engineer or inspector for your street, so complain locally first.
-        Source: <a href={OFFICERS_SOURCE.url} {...external}>CPGRAMS nodal officer list</a>, updated {OFFICERS_SOURCE.pageUpdated}, read {OFFICERS_SOURCE.readOn}.
+        Source: <a href={OFFICERS_SOURCE.url} {...external}>CPGRAMS nodal officer list</a>, page dated {OFFICERS_SOURCE.pageUpdated}, updated here {OFFICERS_SOURCE.readOn}.
       </p>
     </div>
   );
