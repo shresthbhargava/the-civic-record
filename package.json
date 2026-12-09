@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "test": "node --test src/help/*.test.js src/components/*.test.js",
+    "test": "node --test src/help/*.test.js src/components/*.test.js scripts/collect/*.test.js",
     "preview": "vite preview"
   },
   "dependencies": {

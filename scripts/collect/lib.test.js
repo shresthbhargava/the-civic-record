@@ -1,0 +1,76 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import {
+  SITE_STATES, fetchOfficial, siteStateName, isTitleLike, hasContactDetail, guardRemovals, writeJsonIfChanged,
+} from './lib.js';
+
+const answer = (body, status = 200) => async () => new Response(body, { status });
+
+test('there are 37 site states, including Ladakh', () => {
+  assert.equal(SITE_STATES.length, 37);
+  assert.ok(SITE_STATES.includes('Ladakh'));
+});
+
+test('a host outside the official list is never fetched', async () => {
+  let called = false;
+  const fetchImpl = async () => { called = true; return new Response('x'); };
+  await assert.rejects(fetchOfficial('https://example.com/', { fetchImpl }), /not allowed/);
+  assert.equal(called, false);
+});
+
+test('a page showing gambling spam is rejected', async () => {
+  await assert.rejects(
+    fetchOfficial('https://pgportal.gov.in/x', { fetchImpl: answer('<p>Daftar Slot Gacor hari ini</p>') }), /spam/);
+});
+
+test('a refused request is an error naming the status', async () => {
+  await assert.rejects(fetchOfficial('https://sansad.in/x', { fetchImpl: answer('no', 403) }), /403/);
+});
+
+test('an official page body is returned', async () => {
+  assert.equal(await fetchOfficial('https://pgportal.gov.in/x', { fetchImpl: answer('<table></table>') }), '<table></table>');
+});
+
+test('source state names map to the site names', () => {
+  assert.equal(siteStateName('Chattisgarh'), 'Chhattisgarh');
+  assert.equal(siteStateName('NCT of Delhi'), 'Delhi');
+  assert.equal(siteStateName('Union Territory of Dadra & Nagar Haveli'), 'Dadra and Nagar Haveli');
+  assert.equal(siteStateName('Union Territory of Andaman & Nicobar'), 'Andaman and Nicobar Islands');
+  assert.equal(siteStateName('Union Territory of Jammu and Kashmir'), 'Jammu and Kashmir');
+  assert.equal(siteStateName('KARNATAKA'), 'Karnataka');
+  assert.equal(siteStateName('Atlantis'), null);
+});
+
+test('a job title printed where a name belongs is recognised', () => {
+  assert.equal(isTitleLike('Additional Chief Secretary', 'Removal of Grievances'), true);
+  assert.equal(isTitleLike('Under Secretary', 'Under Secretary'), true);
+  assert.equal(isTitleLike('Suma.S', 'Under Secretary'), false);
+});
+
+test('emails and phone numbers are recognised as contact details', () => {
+  assert.equal(hasContactDetail('pg@gov.in'), true);
+  assert.equal(hasContactDetail('011-2309 2345'), true);
+  assert.equal(hasContactDetail('Under Secretary'), false);
+});
+
+test('losing more than a quarter of the rows is refused', () => {
+  const keys = (n) => Array.from({ length: n }, (_, i) => `k${i}`);
+  assert.deepEqual(guardRemovals(keys(10), keys(8)), { ok: true });
+  const cut = guardRemovals(keys(10), keys(7));
+  assert.equal(cut.ok, false);
+  assert.match(cut.reason, /30%/);
+  assert.equal(guardRemovals(keys(10), []).ok, false);
+});
+
+test('a file that differs only in its dates is not rewritten', () => {
+  const path = join(mkdtempSync(join(tmpdir(), 'collect-')), 'data.json');
+  const original = '{"meta":{"collectedOn":"1 December 2026"},"rows":{"A":1}}';
+  writeFileSync(path, original);
+  assert.equal(writeJsonIfChanged(path, { meta: { collectedOn: '9 December 2026' }, rows: { A: 1 } }), false);
+  assert.equal(readFileSync(path, 'utf8'), original);
+  assert.equal(writeJsonIfChanged(path, { meta: { collectedOn: '9 December 2026' }, rows: { A: 2 } }), true);
+  assert.equal(JSON.parse(readFileSync(path, 'utf8')).rows.A, 2);
+});

@@ -1,0 +1,80 @@
+// Shared checks for collecting "who is responsible" data from official sources.
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { dirname } from 'node:path';
+
+/** The site's 37 states and union territories, in the order the site lists them. */
+export const SITE_STATES = [
+  'Andaman and Nicobar Islands', 'Andhra Pradesh', 'Arunachal Pradesh', 'Assam', 'Bihar', 'Chandigarh',
+  'Chhattisgarh', 'Dadra and Nagar Haveli', 'Daman and Diu', 'Delhi', 'Goa', 'Gujarat', 'Haryana',
+  'Himachal Pradesh', 'Jammu and Kashmir', 'Jharkhand', 'Karnataka', 'Kerala', 'Ladakh', 'Lakshadweep',
+  'Madhya Pradesh', 'Maharashtra', 'Manipur', 'Meghalaya', 'Mizoram', 'Nagaland', 'Odisha', 'Puducherry',
+  'Punjab', 'Rajasthan', 'Sikkim', 'Tamil Nadu', 'Telangana', 'Tripura', 'Uttar Pradesh', 'Uttarakhand',
+  'West Bengal',
+];
+
+const ALLOWED_HOSTS = ['pgportal.gov.in', 'sansad.in', 'api.data.gov.in', 'lgdirectory.gov.in'];
+// Found on two official-looking sites that had been taken over (5 December 2026)
+const SPAM = /\b(casino|slot ?gacor|gacor|judi|togel|sbobet|situs slot|maxwin|rtp slot|online betting)\b/i;
+
+export async function fetchOfficial(url, { fetchImpl = fetch, timeoutMs = 30000 } = {}) {
+  const { hostname } = new URL(url);
+  if (!ALLOWED_HOSTS.some((h) => hostname === h || hostname.endsWith(`.${h}`))) {
+    throw new Error(`${hostname} is not allowed as a source`);
+  }
+  const response = await fetchImpl(url, {
+    headers: { 'User-Agent': 'TheCivicRecord-data-check (+https://the-civic-record.vercel.app)' },
+    signal: AbortSignal.timeout(timeoutMs),
+  });
+  if (!response.ok) throw new Error(`${url} answered ${response.status}`);
+  const body = await response.text();
+  if (SPAM.test(body)) throw new Error(`${url} shows spam words; the site may have been taken over`);
+  return body;
+}
+
+// Source spellings that differ from the site's
+const ALIASES = {
+  chattisgarh: 'Chhattisgarh',
+  'nct of delhi': 'Delhi',
+  'andaman and nicobar': 'Andaman and Nicobar Islands',
+  pondicherry: 'Puducherry',
+  orissa: 'Odisha',
+};
+const BY_LOWER = Object.fromEntries(SITE_STATES.map((s) => [s.toLowerCase(), s]));
+
+export function siteStateName(raw) {
+  const key = String(raw ?? '').replace(/^union territory of\s+/i, '').replace(/&/g, 'and')
+    .replace(/\s+/g, ' ').trim().toLowerCase();
+  if (key in ALIASES) return ALIASES[key];
+  return BY_LOWER[key] ?? null;
+}
+
+const TITLE_WORDS = /\b(secretary|officer|director|commissioner|nodal|deputy|under|joint|additional|principal|section)\b/i;
+
+export const isTitleLike = (name, post) =>
+  TITLE_WORDS.test(name) || name.trim().toLowerCase() === String(post).trim().toLowerCase();
+
+export const hasContactDetail = (text) => /@/.test(text) || /\d{8,}/.test(String(text).replace(/[\s-]/g, ''));
+
+export function guardRemovals(oldKeys, newKeys) {
+  if (newKeys.length === 0) return { ok: false, reason: 'the source returned nothing' };
+  const kept = new Set(newKeys);
+  const removed = oldKeys.filter((k) => !kept.has(k)).length;
+  if (oldKeys.length && removed / oldKeys.length > 0.25) {
+    return { ok: false, reason: `it would remove ${Math.round((removed / oldKeys.length) * 100)}% of the rows` };
+  }
+  return { ok: true };
+}
+
+export const readJson = (path) => (existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : null);
+
+export function writeJsonIfChanged(path, next, compareKey = 'rows') {
+  const current = readJson(path);
+  if (current && JSON.stringify(current[compareKey]) === JSON.stringify(next[compareKey])) return false;
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, `${JSON.stringify(next, null, 2)}\n`);
+  return true;
+}
+
+/** "7 December 2026" */
+export const longDate = (date) =>
+  date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
