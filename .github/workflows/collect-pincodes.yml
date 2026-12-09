@@ -1,0 +1,46 @@
+name: Collect pincode directory
+
+# Proposes changes as a pull request; nothing goes live until a person merges it.
+on:
+  schedule:
+    - cron: '30 3 1 * *' # the 1st of each month, 09:00 India time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - run: npm ci
+
+      - name: Collect from India Post's directory
+        id: collect
+        continue-on-error: true
+        env:
+          DATA_GOV_IN_API_KEY: ${{ secrets.DATA_GOV_IN_API_KEY }}
+        run: node scripts/collect/monthly.js
+
+      - name: Propose the changes
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: data/pincodes
+          title: 'Data update: pincode directory'
+          body-path: .collect/pr-body.md
+          commit-message: 'data: pincode directory from India Post'
+          add-paths: public/data/pincodes
+          delete-branch: true
+
+      - name: Report a source that could not be read
+        if: steps.collect.outcome == 'failure'
+        run: |
+          cat .collect/pr-body.md
+          exit 1

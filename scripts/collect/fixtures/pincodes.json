@@ -1,0 +1,14 @@
+{
+  "total": 6,
+  "count": 6,
+  "limit": "1000",
+  "offset": "0",
+  "records": [
+    { "circlename": "Made-up Circle", "regionname": "R", "divisionname": "D", "officename": "Sample Nagar S.O", "pincode": "560001", "officetype": "S.O", "delivery": "Delivery", "district": "Sample District", "statename": "KARNATAKA", "latitude": "12.9", "longitude": "77.5" },
+    { "circlename": "Made-up Circle", "regionname": "R", "divisionname": "D", "officename": "Test Road B.O", "pincode": "560001", "officetype": "B.O", "delivery": "Delivery", "district": "Sample District", "statename": "KARNATAKA", "latitude": "NA", "longitude": "NA" },
+    { "circlename": "Made-up Circle", "regionname": "R", "divisionname": "D", "officename": "Border Town B.O", "pincode": "403999", "officetype": "B.O", "delivery": "Delivery", "district": "North Example", "statename": "GOA", "latitude": "NA", "longitude": "NA" },
+    { "circlename": "Made-up Circle", "regionname": "R", "divisionname": "D", "officename": "Border Village B.O", "pincode": "403999", "officetype": "B.O", "delivery": "Delivery", "district": "Example Ghats", "statename": "MAHARASHTRA", "latitude": "NA", "longitude": "NA" },
+    { "circlename": "Made-up Circle", "regionname": "R", "divisionname": "D", "officename": "Fake Bhawan H.O", "pincode": "110001", "officetype": "H.O", "delivery": "Delivery", "district": "Imaginary Delhi", "statename": "DELHI", "latitude": "NA", "longitude": "NA" },
+    { "circlename": "Made-up Circle", "regionname": "R", "divisionname": "D", "officename": "Nowhere S.O", "pincode": "999999", "officetype": "S.O", "delivery": "Delivery", "district": "Nowhere", "statename": "ATLANTIS", "latitude": "NA", "longitude": "NA" }
+  ]
+}

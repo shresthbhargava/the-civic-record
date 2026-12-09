@@ -37,6 +37,12 @@ Hand-kept judgements go in `scripts/collect/overrides.json`, as `{ "State": { "n
 
 To run the collection yourself: `node scripts/collect/weekly.js` (it writes the files and `.collect/pr-body.md`).
 
+### Pincodes
+
+`.github/workflows/collect-pincodes.yml` runs on the 1st of each month ("Collect pincode directory") and fills `public/data/pincodes/` from India Post's [All India Pincode Directory](https://www.data.gov.in/catalog/all-india-pincode-directory-through-webservice) (Government Open Data Licence – India): one file per state, plus `index.json`. Its pull request is summarised as counts per state with a few examples. A state that would lose more than a quarter of its pincodes keeps its old file.
+
+It needs a free data.gov.in API key (sign up at data.gov.in, then "My Account" → API key), saved as the repository secret `DATA_GOV_IN_API_KEY` (**Settings → Secrets and variables → Actions**). Without it the job fails and changes nothing. Locally: set `DATA_GOV_IN_API_KEY` in your shell, then `node scripts/collect/monthly.js`.
+
 ## Run locally
 
 Start the CivicOS backend first (see its README); it listens on `http://localhost:8080` and allows `http://localhost:5173` by default.
