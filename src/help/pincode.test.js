@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { normalisePincode, lookupPincode, shownAfterRebuild } from './pincode.js';
+import { normalisePincode, lookupPincode, shownAfterRebuild, placeLine } from './pincode.js';
 
 test('a found pincode is still shown after the page switches to its state', () => {
   const last = { text: '110001', result: { status: 'found', states: ['Delhi'], places: [] } };
@@ -55,4 +55,10 @@ test('a pincode in two states gives both states', async () => {
   assert.equal(result.status, 'found');
   assert.deepEqual(result.states, ['Goa', 'Maharashtra']);
   assert.equal(result.places.length, 2);
+});
+
+test('a place names its state when the pincode covers several', () => {
+  const place = { district: 'North Goa', office: 'Border Town B.O', state: 'Goa' };
+  assert.equal(placeLine(place, false), 'District: North Goa. Post office: Border Town B.O.');
+  assert.equal(placeLine(place, true), 'Goa. District: North Goa. Post office: Border Town B.O.');
 });

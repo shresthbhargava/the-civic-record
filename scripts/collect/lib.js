@@ -16,7 +16,8 @@ const ALLOWED_HOSTS = ['pgportal.gov.in', 'sansad.in', 'api.data.gov.in', 'lgdir
 // Found on two official-looking sites that had been taken over (5 December 2026)
 const SPAM = /\b(casino|slot ?gacor|gacor|judi|togel|sbobet|situs slot|maxwin|rtp slot|online betting)\b/i;
 
-export async function fetchOfficial(url, { fetchImpl = fetch, timeoutMs = 30000 } = {}) {
+// spamCheck: off for structured data, where a real place name ("Judi") could match a spam word
+export async function fetchOfficial(url, { fetchImpl = fetch, timeoutMs = 30000, spamCheck = true } = {}) {
   const { hostname } = new URL(url);
   if (!ALLOWED_HOSTS.some((h) => hostname === h || hostname.endsWith(`.${h}`))) {
     throw new Error(`${hostname} is not allowed as a source`);
@@ -27,7 +28,7 @@ export async function fetchOfficial(url, { fetchImpl = fetch, timeoutMs = 30000 
   });
   if (!response.ok) throw new Error(`${url} answered ${response.status}`);
   const body = await response.text();
-  if (SPAM.test(body)) throw new Error(`${url} shows spam words; the site may have been taken over`);
+  if (spamCheck && SPAM.test(body)) throw new Error(`${url} shows spam words; the site may have been taken over`);
   return body;
 }
 
@@ -38,6 +39,7 @@ const ALIASES = {
   'andaman and nicobar': 'Andaman and Nicobar Islands',
   pondicherry: 'Puducherry',
   orissa: 'Odisha',
+  keralam: 'Kerala',
 };
 const BY_LOWER = Object.fromEntries(SITE_STATES.map((s) => [s.toLowerCase(), s]));
 
@@ -59,7 +61,8 @@ export function isTitleLike(name, post) {
   return words.every((w) => NOT_A_NAME.test(w));
 }
 
-export const hasContactDetail = (text) => /@/.test(text) || /\d{8,}/.test(String(text).replace(/[\s-]/g, ''));
+// An email, or a run of 5+ digits once spacing and punctuation are removed (phones, pincodes)
+export const hasContactDetail = (text) => /@/.test(text) || /\d{5,}/.test(String(text).replace(/[\s.\-()/]/g, ''));
 
 export function guardRemovals(oldKeys, newKeys) {
   if (newKeys.length === 0) return { ok: false, reason: 'the source returned nothing' };
@@ -73,11 +76,11 @@ export function guardRemovals(oldKeys, newKeys) {
 
 export const readJson = (path) => (existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : null);
 
-export function writeJsonIfChanged(path, next, compareKey = 'rows') {
+export function writeJsonIfChanged(path, next, compareKey = 'rows', { compact = false } = {}) {
   const current = readJson(path);
   if (current && JSON.stringify(current[compareKey]) === JSON.stringify(next[compareKey])) return false;
   mkdirSync(dirname(path), { recursive: true });
-  writeFileSync(path, `${JSON.stringify(next, null, 2)}\n`);
+  writeFileSync(path, `${JSON.stringify(next, null, compact ? 0 : 2)}\n`);
   return true;
 }
 

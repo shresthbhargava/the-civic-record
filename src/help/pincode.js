@@ -32,6 +32,9 @@ export async function lookupPincode(pin, load) {
  */
 export const shownAfterRebuild = (last, state) => (last?.result?.states?.includes(state) ? last : null);
 
+export const placeLine = (place, manyStates) =>
+  `${manyStates ? `${place.state}. ` : ''}District: ${place.district}. Post office: ${place.office}.`;
+
 /** Fetches one of this site's own pincode files; anything else is refused. */
 export async function loadPincodeFile(path) {
   if (!/^\/data\/pincodes\/[a-z-]+\.json$/.test(path)) throw new Error('not a pincode file');

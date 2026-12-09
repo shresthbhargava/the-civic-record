@@ -1,6 +1,6 @@
 // Sitting Lok Sabha members, from the Parliament of India's member list. Name, party, state and
 // constituency only: the source also carries addresses, phone numbers and birth dates, never copied.
-import { fetchOfficial, siteStateName, guardRemovals, readJson, writeJsonIfChanged, longDate } from './lib.js';
+import { SITE_STATES, fetchOfficial, siteStateName, guardRemovals, readJson, writeJsonIfChanged, longDate } from './lib.js';
 
 export const MPS_URL = 'https://sansad.in/api_ls/member?loksabha=18&page=1&size=600';
 
@@ -29,9 +29,11 @@ export async function collectMps({ fetchImpl = fetch, today = new Date(), path =
     const rows = parseMembers(JSON.parse(await fetchOfficial(MPS_URL, { fetchImpl })));
     const guard = guardRemovals((before?.rows ?? []).map(seatKey), rows.map(seatKey));
     if (!guard.ok) return { changed: false, failed: `MP list not updated: ${guard.reason}`, flagged: [], before, after: before };
+    const unknown = [...new Set(rows.map((r) => r.state).filter((s) => !SITE_STATES.includes(s)))];
+    const flagged = unknown.map((s) => `${s}: MP state name the site does not know, kept as printed`);
     const after = { meta: { source: 'https://sansad.in/ls/members', collectedOn: longDate(today) }, rows };
     const changed = writeJsonIfChanged(path, after);
-    return { changed, flagged: [], before, after: changed ? after : before };
+    return { changed, flagged, before, after: changed ? after : before };
   } catch (error) {
     return { changed: false, failed: `MP list not updated: ${error.message}`, flagged: [], before, after: before };
   }

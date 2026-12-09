@@ -11,6 +11,8 @@ const HEADERS = [
   'Phone No/Fax/Email',
 ];
 const OVERRIDES = new URL('./overrides.json', import.meta.url);
+// Words that mean an address has slipped into the name-and-post cell
+const ADDRESS_WORDS = /\b(room|floor|bhawan|bhavan|block|sector|marg|road|building|nagar|lane)\b/i;
 
 const decode = (s) => s.replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
   .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
@@ -26,7 +28,7 @@ export function parseOfficersPage(html) {
   const pageUpdated = dated ? longDate(new Date(`${dated[3]}-${dated[2]}-${dated[1]}T12:00:00+05:30`)) : null;
 
   const rows = [];
-  const flagged = [];
+  const flagged = pageUpdated ? [] : ['The page no longer prints its "Updated On" date'];
   for (const [, tr] of html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
     const cells = [...tr.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((m) => m[1]);
     if (cells.length === 0) continue;
@@ -38,7 +40,7 @@ export function parseOfficersPage(html) {
     const [nameHtml, ...postHtml] = cells[2].split(/<br\s*\/?>/i);
     let name = text(nameHtml) || null;
     const post = text(postHtml.join(' ')) || null;
-    if (!post || hasContactDetail(`${name} ${post}`)) {
+    if (!post || hasContactDetail(`${name} ${post}`) || ADDRESS_WORDS.test(`${name} ${post}`)) {
       flagged.push(`${state}: the name or post cell is empty or holds contact details, so this row was left out`);
       continue;
     }

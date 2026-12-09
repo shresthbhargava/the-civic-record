@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { normalisePincode, lookupPincode, loadPincodeFile, shownAfterRebuild } from './pincode.js';
+import { normalisePincode, lookupPincode, loadPincodeFile, shownAfterRebuild, placeLine } from './pincode.js';
 
 const SOURCE_URL = 'https://www.data.gov.in/catalog/all-india-pincode-directory-through-webservice';
 const external = { target: '_blank', rel: 'noopener noreferrer' };
@@ -53,9 +53,10 @@ export default function PincodeLookup({ state, onState }) {
       {result && (
         <div role="status">
           <ul className="dh-places">
-            {result.places.map((p) => <li key={`${p.state}|${p.office}`}>District: {p.district}. Post office: {p.office}.</li>)}
+            {result.places.map((p) => <li key={`${p.state}|${p.district}|${p.office}`}>{placeLine(p, result.states.length > 1)}</li>)}
           </ul>
           {result.states.length > 1 && <p className="dh-note">This pincode covers more than one state. Choose yours above.</p>}
+          <p className="dh-note">We could not look up the local body (municipality or panchayat) for this pincode: no official list links pincodes to local bodies yet.</p>
           <p className="dh-note">Source: <a href={SOURCE_URL} {...external}>India Post directory</a>, updated here {result.collectedOn}.</p>
         </div>
       )}

@@ -15,19 +15,27 @@ const clean = (value) => String(value ?? '').replace(/\s+/g, ' ').trim();
 
 export async function fetchPincodeRecords({ apiKey, fetchImpl = fetch, pauseMs = 1000 } = {}) {
   if (!apiKey) throw new Error('DATA_GOV_IN_API_KEY is not set');
+  const hide = (text) => text.replaceAll(apiKey, '***').replaceAll(encodeURIComponent(apiKey), '***');
   const all = [];
-  for (let offset = 0; ; offset += PAGE) {
-    const url = `${RESOURCE}?api-key=${encodeURIComponent(apiKey)}&format=json&limit=${PAGE}&offset=${offset}`;
-    const page = JSON.parse(await fetchOfficial(url, { fetchImpl, timeoutMs: 60000 }).catch((error) => {
-      throw new Error(error.message.replace(apiKey, '***'));
+  let total;
+  // The next offset is what has arrived so far, so a source that caps its pages is still read in full
+  for (;;) {
+    const url = `${RESOURCE}?api-key=${encodeURIComponent(apiKey)}&format=json&limit=${PAGE}&offset=${all.length}`;
+    const page = JSON.parse(await fetchOfficial(url, { fetchImpl, timeoutMs: 60000, spamCheck: false }).catch((error) => {
+      throw new Error(hide(error.message));
     }));
     if (!Array.isArray(page.records) || page.total == null || !Number.isFinite(Number(page.total))) {
       throw new Error('The pincode data layout has changed');
     }
+    total = Number(page.total);
     all.push(...page.records);
-    if (page.records.length < PAGE || all.length >= Number(page.total)) return all;
+    if (page.records.length === 0 || all.length >= total) break;
     await new Promise((resolve) => setTimeout(resolve, pauseMs));
   }
+  if (all.length < total) throw new Error(`The pincode directory says it has ${total} records but returned ${all.length}`);
+  const named = all.filter((r) => clean(r.officename) && clean(r.district ?? r.districtname)).length;
+  if (named < all.length / 2) throw new Error('The pincode data layout has changed: most records have no office or district name');
+  return all;
 }
 
 export function buildPincodeFiles(records) {
@@ -79,8 +87,10 @@ export async function collectPincodes({ fetchRecords, today = new Date(), dir = 
     }
     const meta = { source: PINCODE_SOURCE, collectedOn: longDate(today) };
     let changed = false;
-    for (const [slug, rows] of Object.entries(after)) changed = writeJsonIfChanged(join(dir, `${slug}.json`), { meta, rows }) || changed;
-    changed = writeJsonIfChanged(join(dir, 'index.json'), { meta, rows: indexOf(after) }) || changed;
+    // Compact, because the largest states have tens of thousands of offices and phones download these
+    const compact = { compact: true };
+    for (const [slug, rows] of Object.entries(after)) changed = writeJsonIfChanged(join(dir, `${slug}.json`), { meta, rows }, 'rows', compact) || changed;
+    changed = writeJsonIfChanged(join(dir, 'index.json'), { meta, rows: indexOf(after) }, 'rows', compact) || changed;
     return { changed, flagged, before, after };
   } catch (error) {
     return { changed: false, failed: `Pincode directory not updated: ${error.message}`, flagged: [], before, after: before };

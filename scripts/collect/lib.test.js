@@ -80,3 +80,24 @@ test('a file that differs only in its dates is not rewritten', () => {
   assert.equal(writeJsonIfChanged(path, { meta: { collectedOn: '9 December 2026' }, rows: { A: 2 } }), true);
   assert.equal(JSON.parse(readFileSync(path, 'utf8')).rows.A, 2);
 });
+
+test('dotted phone numbers and pincodes count as contact details', () => {
+  assert.equal(hasContactDetail('0771.222.1234'), true);
+  assert.equal(hasContactDetail('Mahanadi Bhawan, Raipur-492002'), true);
+  assert.equal(hasContactDetail('Deputy Secretary (PG-2)'), false);
+});
+
+test('Keralam is the site\'s Kerala', () => {
+  assert.equal(siteStateName('Keralam'), 'Kerala');
+});
+
+test('the spam check can be skipped for structured data', async () => {
+  const body = '{"officename":"Judi B.O"}';
+  assert.equal(await fetchOfficial('https://api.data.gov.in/x', { fetchImpl: answer(body), spamCheck: false }), body);
+});
+
+test('a file can be written without indentation', () => {
+  const path = join(mkdtempSync(join(tmpdir(), 'collect-')), 'data.json');
+  writeJsonIfChanged(path, { meta: {}, rows: { A: [1] } }, 'rows', { compact: true });
+  assert.equal(readFileSync(path, 'utf8'), '{"meta":{},"rows":{"A":[1]}}\n');
+});

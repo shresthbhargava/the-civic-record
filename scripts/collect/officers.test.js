@@ -102,3 +102,16 @@ test('a real change is saved with its dates and allowed fields only', async () =
   assert.deepEqual(saved.rows.Karnataka, { name: 'New Karnataka', post: 'New Post' });
   assert.equal(result.before.rows.Karnataka.name, 'Old Karnataka');
 });
+
+test('an address printed under the post is dropped and flagged', () => {
+  const page = fixture.replace('Ravi Kumar<br>Under Secretary', 'Ravi Kumar<br>Under Secretary<br>Room 12, Mahanadi Bhawan');
+  const { rows, flagged } = parseOfficersPage(page);
+  assert.ok(!rows.some((r) => r.state === 'Chhattisgarh'));
+  assert.ok(flagged.some((f) => f.includes('Chhattisgarh')));
+});
+
+test('a page without its date is flagged, not shown blank', () => {
+  const { pageUpdated, flagged } = parseOfficersPage(fixture.replace(/Updated On: [\d-]+/, ''));
+  assert.equal(pageUpdated, null);
+  assert.ok(flagged.some((f) => f.includes('date')));
+});

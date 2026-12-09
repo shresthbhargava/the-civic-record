@@ -64,3 +64,12 @@ test('a first collection is saved with its date', async () => {
   assert.equal(saved.meta.collectedOn, '9 December 2026');
   assert.equal(saved.rows.length, 2);
 });
+
+test('a state name the site does not know is kept as printed and flagged', async () => {
+  const odd = structuredClone(fixture);
+  odd.membersDtoList[0].stateName = 'Dadra and Nagar Haveli and Daman and Diu';
+  const path = join(mkdtempSync(join(tmpdir(), 'mps-')), 'mps.json');
+  const result = await collectMps({ fetchImpl: answer(odd), today, path });
+  assert.ok(result.flagged.some((f) => f.includes('Dadra and Nagar Haveli and Daman and Diu')));
+  assert.ok(JSON.parse(readFileSync(path, 'utf8')).rows.some((r) => r.state === 'Dadra and Nagar Haveli and Daman and Diu'));
+});

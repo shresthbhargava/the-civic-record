@@ -11,7 +11,7 @@ test('the directory is read page by page until the total is reached', async () =
     const offset = Number(new URL(url).searchParams.get('offset'));
     offsets.push(offset);
     const n = offset === 0 ? 1000 : 5;
-    return new Response(JSON.stringify({ total: 1005, records: Array.from({ length: n }, () => ({})) }));
+    return new Response(JSON.stringify({ total: 1005, records: Array.from({ length: n }, () => ({ officename: 'O', district: 'D' })) }));
   };
   const all = await fetchPincodeRecords({ apiKey: 'k', fetchImpl, pauseMs: 0 });
   assert.equal(all.length, 1005);
@@ -104,4 +104,37 @@ test('the summary counts changes per state and caps examples at 20', () => {
   const text = summarisePincodes(before, after);
   assert.match(text, /Karnataka: 30 changed, 3 added, 0 removed/);
   assert.equal((text.match(/^ {2}- /gm) ?? []).length, 20);
+});
+
+test('paging continues when the source returns smaller pages than asked', async () => {
+  const fetchImpl = async (url) => {
+    const offset = Number(new URL(url).searchParams.get('offset'));
+    const n = Math.max(0, Math.min(500, 1200 - offset));
+    return new Response(JSON.stringify({ total: 1200, records: Array.from({ length: n }, () => ({ officename: 'O', district: 'D' })) }));
+  };
+  assert.equal((await fetchPincodeRecords({ apiKey: 'k', fetchImpl, pauseMs: 0 })).length, 1200);
+});
+
+test('fewer records than the stated total is an error', async () => {
+  const fetchImpl = async (url) => {
+    const offset = Number(new URL(url).searchParams.get('offset'));
+    return new Response(JSON.stringify({ total: 5000, records: offset === 0 ? Array.from({ length: 10 }, () => ({ officename: 'O', district: 'D' })) : [] }));
+  };
+  await assert.rejects(fetchPincodeRecords({ apiKey: 'k', fetchImpl, pauseMs: 0 }), /5000/);
+});
+
+test('records without district or office names are a layout change', async () => {
+  const fetchImpl = async () => new Response(JSON.stringify({ total: 2, records: [{ pincode: '110001', statename: 'DELHI' }, { pincode: '110002', statename: 'DELHI' }] }));
+  await assert.rejects(fetchPincodeRecords({ apiKey: 'k', fetchImpl, pauseMs: 0 }), /layout/);
+});
+
+test('an office name that looks like a spam word does not stop the job', async () => {
+  const fetchImpl = async () => new Response(JSON.stringify({ total: 1, records: [{ officename: 'Judi B.O', district: 'D', pincode: '560001', statename: 'KARNATAKA' }] }));
+  assert.equal((await fetchPincodeRecords({ apiKey: 'k', fetchImpl, pauseMs: 0 })).length, 1);
+});
+
+test('pincode files are written without indentation', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'pins-'));
+  await collectPincodes({ fetchRecords: async () => fixture.records, today, dir });
+  assert.ok(!readFileSync(join(dir, 'delhi.json'), 'utf8').includes('\n  '));
 });
