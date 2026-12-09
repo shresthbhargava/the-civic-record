@@ -1,17 +1,17 @@
 {
   "meta": {
     "source": "https://pgportal.gov.in/Home/NodalPgOfficersState",
-    "pageUpdated": "30 November 2026",
-    "collectedOn": "5 December 2026"
+    "pageUpdated": "7 December 2026",
+    "collectedOn": "9 December 2026"
   },
   "rows": {
     "Andaman and Nicobar Islands": {
       "name": "Smti. B Ganga Ratnam",
-      "post": "Assistant Secretary, A.R. Wing and Public Grievances"
+      "post": "Assistant Secretary of A.R. Wing and Public Grievances"
     },
     "Andhra Pradesh": {
       "name": "Chinna Rao",
-      "post": "CGO-CMO, Public Grievance Redressal Cell"
+      "post": "CGO-CMO"
     },
     "Arunachal Pradesh": {
       "name": "Shri Mari Angu",
@@ -23,35 +23,35 @@
     },
     "Bihar": {
       "name": "Miss Vineeta",
-      "post": "DS, General Administration Department"
+      "post": "DS"
     },
     "Chandigarh": {
       "name": "Ms. Radhika Singh",
       "post": "Joint Secretary Home"
     },
     "Chhattisgarh": {
-      "name": "Shri Hemant Kumar Pandey",
-      "post": "Under Secretary, Public Grievance Redressal Department"
+      "name": "Shri HEMANT KUMAR PANDEY",
+      "post": "UNDER SECRETARY"
     },
     "Dadra and Nagar Haveli": {
       "name": "Ms. Mahima Tomar",
-      "post": "Deputy Director-cum-Deputy Secretary, Public Grievances"
+      "post": "Deputy Director-cum-Deputy Secretary"
     },
     "Daman and Diu": {
       "name": "Ms. Mahima Tomar",
-      "post": "Deputy Director-cum-Deputy Secretary, Public Grievances"
+      "post": "Deputy Director-cum-Deputy Secretary"
     },
     "Delhi": {
       "name": "Sh. Upender",
-      "post": "Section Officer, Public Grievances Commission"
+      "post": "Section Officer"
     },
     "Goa": {
-      "name": "Diksha N Tari",
+      "name": "DIksha N Tari",
       "post": "Under Secretary PG"
     },
     "Gujarat": {
       "name": "Shri Hareet Shukla",
-      "post": "Principal Secretary, General Administration Department"
+      "post": "Principal Secretary"
     },
     "Haryana": {
       "name": "Dr. Priyanka Soni IAS",
@@ -59,7 +59,7 @@
     },
     "Himachal Pradesh": {
       "name": "Shainamol A",
-      "post": "Secretary, Administrative Reforms and Redressal of Public Grievances"
+      "post": "Secretary - AR RPG Training and FA Ayush"
     },
     "Jammu and Kashmir": {
       "name": "Azeeta Qureshi",
@@ -75,23 +75,23 @@
     },
     "Kerala": {
       "name": "Sajid M",
-      "post": "Under Secretary, Chief Minister's Computer Cell"
+      "post": "Under Secretary"
     },
     "Ladakh": {
       "name": "Dorjay Gailson JKAS",
-      "post": "Nodal Officer for CPGRAMS"
+      "post": "Nodal Officer for CPGRMS"
     },
     "Lakshadweep": {
       "name": "Mukund Vallabh Joshi DANICS",
-      "post": "Director, Planning, Statistics and Taxation"
+      "post": "Director"
     },
     "Madhya Pradesh": {
       "name": "Sandeep Asthana",
-      "post": "Director, CM Helpline"
+      "post": "Director CM Helpline"
     },
     "Maharashtra": {
       "name": "Mr. Ghansham J Jadhav",
-      "post": "Deputy Secretary, General Administration Department"
+      "post": "Deputy Secretary"
     },
     "Manipur": {
       "name": "K.H. Leiyaphy Rita",
@@ -99,11 +99,11 @@
     },
     "Meghalaya": {
       "name": "Shri Cyril Diengdoh IAS",
-      "post": "Commissioner and Secretary, Personnel and A.R."
+      "post": "Commissioner and Secretary Personnel and A.R."
     },
     "Mizoram": {
       "name": "Isaac C. Lalrempuia",
-      "post": "Nodal Officer, Good Governance Cell"
+      "post": "Nodal Officer Deptt. of Personnel and Administrative Reforms Good Governance Cell"
     },
     "Nagaland": {
       "name": "Shri. Imliakum Sanglir",
@@ -111,15 +111,15 @@
     },
     "Odisha": {
       "name": null,
-      "post": "Deputy Secretary to Government, General Administration and Public Grievance Department"
+      "post": "Deputy Secretary to Government"
     },
     "Puducherry": {
       "name": "Arjun Ramakrishnan",
-      "post": "Deputy Secretary to Government, AR Wing"
+      "post": "Deputy Secretary to Govt. AR Wing"
     },
     "Punjab": {
       "name": null,
-      "post": "Additional Chief Secretary, Removal of Grievances"
+      "post": "Additional Chief Secretary"
     },
     "Rajasthan": {
       "name": "Mr Jagdish Lal Meena",
@@ -127,23 +127,23 @@
     },
     "Sikkim": {
       "name": "Shri. Santosh Pradhan",
-      "post": "Joint Secretary, Department of Personnel"
+      "post": "Joint Secretary"
     },
     "Tamil Nadu": {
-      "name": "T. Jeya Sheela",
-      "post": "Special Officer, Chief Minister's Special Cell"
+      "name": "T. Jeya Sheela B.E MBA",
+      "post": "Special Officer"
     },
     "Telangana": {
-      "name": "J. Arun Kumar",
+      "name": "J.ARUN KUMAR",
       "post": "Additional Secretary to GAD"
     },
     "Tripura": {
-      "name": "Smt. Debjani Deb",
-      "post": "Joint Secretary, GAAR Department"
+      "name": "Smt. Debjani Deb TCS Gr-I",
+      "post": "Joint Secretary to the Govt. of Tripura"
     },
     "Uttar Pradesh": {
       "name": "Shri Bhaskar Chandra Kandpal",
-      "post": "Joint Secretary, Chief Minister Secretariat"
+      "post": "Joint Secretary"
     },
     "Uttarakhand": {
       "name": "Shri Ramji Sharan Sharma",
@@ -151,7 +151,7 @@
     },
     "West Bengal": {
       "name": "Shri Ajay Kumar Pal",
-      "post": "Special Secretary"
+      "post": "Special Secreta"
     }
   }
 }

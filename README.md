@@ -10,11 +10,32 @@ Searching and finding who is accountable need no sign-up. Only tracking your own
 
 | File | Contents | Source |
 |------|----------|--------|
-| `src/help/states.js` | Public grievance officer (name and post) for each state | [CPGRAMS nodal officer list](https://pgportal.gov.in/Home/NodalPgOfficersState) |
+| `src/data/state-officers.json` | Public grievance officer (name and post) for each state. **Collected automatically**, see below | [CPGRAMS nodal officer list](https://pgportal.gov.in/Home/NodalPgOfficersState) |
+| `public/data/mps.json` | Sitting Lok Sabha members: name, party, state, constituency. **Collected automatically** | [Lok Sabha members](https://sansad.in/ls/members) |
 | `src/help/channels.js` | Official helplines and portals by state, each with the page it was read on | State and utility sites |
 | `src/help/data.js` | Detailed Delhi channels | Delhi agency sites |
+| `src/help/heads.js` | Heads of the responsible departments | Department sites |
 
-All were read on 5 December 2026. **No number has been phoned.** Re-check them regularly and update the dates; government sites change, and two official-looking sites were found serving gambling pages.
+The hand-checked files were read on 5 and 6 December 2026. **No number has been phoned.** Re-check them regularly and update the dates; government sites change, and two official-looking sites were found serving gambling pages.
+
+## Keeping the data current
+
+`.github/workflows/collect-weekly.yml` runs every Monday at 09:00 India time, and on demand from the repository's **Actions** tab ("Collect officers and MPs" → "Run workflow"). It runs `scripts/collect/weekly.js`, which:
+
+- reads only the official sites listed above, and refuses a page that shows gambling spam;
+- keeps names and posts only, and throws phone numbers, emails and addresses away before saving;
+- withholds a name when the list prints a job title or a service tag (such as "IAS") in its place;
+- keeps the last good data when a source fails, comes back empty, or would lose more than a quarter of its rows.
+
+**Nothing goes live on its own.** When something changed, the job opens (or updates) one pull request, "Data update: officers and MPs", describing every change in plain words, with anything doubtful under "Check these". Read it, compare anything surprising with the official page, and merge it to publish. If nothing changed, no pull request is opened.
+
+A failed run (GitHub emails you) means a source changed its layout or could not be reached from GitHub's servers, which are outside India. The site keeps showing the last good data.
+
+**One-time setting:** in the repository's **Settings → Actions → General**, tick "Allow GitHub Actions to create and approve pull requests", or the job cannot open its pull request.
+
+Hand-kept judgements go in `scripts/collect/overrides.json`, as `{ "State": { "name": null, "reason": "why" } }`; each pull request lists every override applied.
+
+To run the collection yourself: `node scripts/collect/weekly.js` (it writes the files and `.collect/pr-body.md`).
 
 ## Run locally
 

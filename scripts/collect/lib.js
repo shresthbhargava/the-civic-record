@@ -50,8 +50,14 @@ export function siteStateName(raw) {
 
 const TITLE_WORDS = /\b(secretary|officer|director|commissioner|nodal|deputy|under|joint|additional|principal|section)\b/i;
 
-export const isTitleLike = (name, post) =>
-  TITLE_WORDS.test(name) || name.trim().toLowerCase() === String(post).trim().toLowerCase();
+// Honorifics and service tags, which on their own are not a name
+const NOT_A_NAME = /^(shri|smt|smti|sh|sri|mr|mrs|ms|miss|dr|ias|ips|ifs|irs|pcs|jkas|danics|tcs|gr|i)$/i;
+
+export function isTitleLike(name, post) {
+  if (TITLE_WORDS.test(name) || name.trim().toLowerCase() === String(post).trim().toLowerCase()) return true;
+  const words = name.split(/[\s.,()-]+/).filter(Boolean);
+  return words.every((w) => NOT_A_NAME.test(w));
+}
 
 export const hasContactDetail = (text) => /@/.test(text) || /\d{8,}/.test(String(text).replace(/[\s-]/g, ''));
 

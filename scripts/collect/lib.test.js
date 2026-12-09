@@ -50,6 +50,12 @@ test('a job title printed where a name belongs is recognised', () => {
   assert.equal(isTitleLike('Suma.S', 'Under Secretary'), false);
 });
 
+test('a service tag or honorific on its own is not a name', () => {
+  assert.equal(isTitleLike('IAS', 'Additional Chief Secretary'), true);
+  assert.equal(isTitleLike('Shri.', 'Joint Secretary'), true);
+  assert.equal(isTitleLike('Dr. Priyanka Soni IAS', 'Nodal Officer CPGRAMS'), false);
+});
+
 test('emails and phone numbers are recognised as contact details', () => {
   assert.equal(hasContactDetail('pg@gov.in'), true);
   assert.equal(hasContactDetail('011-2309 2345'), true);

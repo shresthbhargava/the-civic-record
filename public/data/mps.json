@@ -1,0 +1,3781 @@
+{
+  "meta": {
+    "source": "https://sansad.in/ls/members",
+    "collectedOn": "9 December 2026"
+  },
+  "rows": [
+    {
+      "name": "Bishnu Pada Ray",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Andaman and Nicobar Islands",
+      "constituency": "Andaman and Nicobar Islands"
+    },
+    {
+      "name": "G M Harish Balayogi",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Amalapuram"
+    },
+    {
+      "name": "C M Ramesh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Andhra Pradesh",
+      "constituency": "Anakapalle"
+    },
+    {
+      "name": "G Lakshminarayana",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Anantapur"
+    },
+    {
+      "name": "Gumma Thanuja Rani",
+      "party": "Yuvajana Sramika Rythu Congress Party",
+      "partyShort": "YSR Congress Party",
+      "state": "Andhra Pradesh",
+      "constituency": "Araku"
+    },
+    {
+      "name": "Krishna Prasad Tenneti",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Bapatla"
+    },
+    {
+      "name": "Daggumalla Prasada Rao",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Chittoor"
+    },
+    {
+      "name": "Putta Mahesh Kumar",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Eluru"
+    },
+    {
+      "name": "Chandra Sekhar Pemmasani",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Guntur"
+    },
+    {
+      "name": "B K Parthasarathi",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Hindupur"
+    },
+    {
+      "name": "Y S Avinash Reddy",
+      "party": "Yuvajana Sramika Rythu Congress Party",
+      "partyShort": "YSR Congress Party",
+      "state": "Andhra Pradesh",
+      "constituency": "Kadapa"
+    },
+    {
+      "name": "Tangella Uday Srinivas",
+      "party": "Janasena Party",
+      "partyShort": "JSP",
+      "state": "Andhra Pradesh",
+      "constituency": "Kakinada"
+    },
+    {
+      "name": "Bastipati Nagaraju",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Kurnool"
+    },
+    {
+      "name": "Balashowry Vallabhaneni",
+      "party": "Janasena Party",
+      "partyShort": "JSP",
+      "state": "Andhra Pradesh",
+      "constituency": "Machilipatnam"
+    },
+    {
+      "name": "Byreddy Shabari",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Nandyal"
+    },
+    {
+      "name": "Lavu Sri Krishna Devarayalu",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Narasaraopet"
+    },
+    {
+      "name": "Srinivasa Varma B J P Varma Bhupathiraju",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Andhra Pradesh",
+      "constituency": "Narsapuram"
+    },
+    {
+      "name": "Prabhakar Reddy Vemireddy",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Nellore"
+    },
+    {
+      "name": "Magunta Sreenivasulu Reddy",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Ongole"
+    },
+    {
+      "name": "D. Purandeswari",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Andhra Pradesh",
+      "constituency": "Rajahmundry"
+    },
+    {
+      "name": "P V Midhun Reddy",
+      "party": "Yuvajana Sramika Rythu Congress Party",
+      "partyShort": "YSR Congress Party",
+      "state": "Andhra Pradesh",
+      "constituency": "Rajampet"
+    },
+    {
+      "name": "Kinjarapu Rammohan Naidu",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Srikakulam"
+    },
+    {
+      "name": "Maddila Gurumoorthy",
+      "party": "Yuvajana Sramika Rythu Congress Party",
+      "partyShort": "YSR Congress Party",
+      "state": "Andhra Pradesh",
+      "constituency": "Tirupati"
+    },
+    {
+      "name": "Kesineni Sivanath",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Vijayawada"
+    },
+    {
+      "name": "Sribharat Mathukumilli",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Visakhapatnam"
+    },
+    {
+      "name": "Appalanaidu Kalisetti",
+      "party": "Telugu Desam Party",
+      "partyShort": "TDP",
+      "state": "Andhra Pradesh",
+      "constituency": "Vizianagaram"
+    },
+    {
+      "name": "Tapir Gao",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Arunachal Pradesh",
+      "constituency": "Arunachal East"
+    },
+    {
+      "name": "Kiren Rijiju",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Arunachal Pradesh",
+      "constituency": "Arunachal West"
+    },
+    {
+      "name": "Phani Bhusan Choudhury",
+      "party": "Asom Gana Parishad",
+      "partyShort": "AGP",
+      "state": "Assam",
+      "constituency": "Barpeta"
+    },
+    {
+      "name": "Dilip Saikia",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Assam",
+      "constituency": "Darrang Udalguri"
+    },
+    {
+      "name": "Rakibul Hussain",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Assam",
+      "constituency": "Dhubri"
+    },
+    {
+      "name": "Sarbananda Sonowal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Assam",
+      "constituency": "Dibrugarh"
+    },
+    {
+      "name": "Amarsing Tisso",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Assam",
+      "constituency": "Diphu"
+    },
+    {
+      "name": "Bijuli Kalita Medhi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Assam",
+      "constituency": "Guwahati"
+    },
+    {
+      "name": "Gaurav Gogoi",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Assam",
+      "constituency": "Jorhat"
+    },
+    {
+      "name": "Kripanath Mallah",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Assam",
+      "constituency": "Karimganj"
+    },
+    {
+      "name": "Kamakhya Prasad Tasa",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Assam",
+      "constituency": "Kaziranga"
+    },
+    {
+      "name": "Joyanta Basumatary",
+      "party": "United Peoples Party, Liberal",
+      "partyShort": "UPPL",
+      "state": "Assam",
+      "constituency": "Kokrajhar"
+    },
+    {
+      "name": "Pradan Baruah",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Assam",
+      "constituency": "Lakhimpur"
+    },
+    {
+      "name": "Devasish Sharma",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Assam",
+      "constituency": "Nagaon"
+    },
+    {
+      "name": "Parimal Suklabaidya",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Assam",
+      "constituency": "Silchar"
+    },
+    {
+      "name": "Ranjit Dutta",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Assam",
+      "constituency": "Sonitpur"
+    },
+    {
+      "name": "Pradeep Kumar Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Araria"
+    },
+    {
+      "name": "Sudama Prasad",
+      "party": "Communist Party of India (Marxist-Leninist) Liberation",
+      "partyShort": "CPI(ML)(L)",
+      "state": "Bihar",
+      "constituency": "Arrah"
+    },
+    {
+      "name": "Abhay Kumar Sinha",
+      "party": "Rashtriya Janata Dal",
+      "partyShort": "RJD",
+      "state": "Bihar",
+      "constituency": "Aurangabad"
+    },
+    {
+      "name": "Giridhari Yadav",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Banka"
+    },
+    {
+      "name": "Giriraj Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Begusarai"
+    },
+    {
+      "name": "Ajay Kumar Mandal",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Bhagalpur"
+    },
+    {
+      "name": "Sudhakar Singh",
+      "party": "Rashtriya Janata Dal",
+      "partyShort": "RJD",
+      "state": "Bihar",
+      "constituency": "Buxar"
+    },
+    {
+      "name": "Gopal Jee Thakur",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Darbhanga"
+    },
+    {
+      "name": "Jitan Ram Manjhi",
+      "party": "Hindustani Awam Morcha (Secular)",
+      "partyShort": "HAM (S)",
+      "state": "Bihar",
+      "constituency": "Gaya"
+    },
+    {
+      "name": "Alok Kumar Suman",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Gopalganj"
+    },
+    {
+      "name": "Chirag Paswan",
+      "party": "Lok Jan Shakti Party (Ram Vilas)",
+      "partyShort": "LJSP(RV)",
+      "state": "Bihar",
+      "constituency": "Hajipur"
+    },
+    {
+      "name": "Surendra Prasad Yadav",
+      "party": "Rashtriya Janata Dal",
+      "partyShort": "RJD",
+      "state": "Bihar",
+      "constituency": "Jahanabad"
+    },
+    {
+      "name": "Arun Bharti",
+      "party": "Lok Jan Shakti Party (Ram Vilas)",
+      "partyShort": "LJSP(RV)",
+      "state": "Bihar",
+      "constituency": "Jamui"
+    },
+    {
+      "name": "Ramprit Mandal",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Jhanjharpur"
+    },
+    {
+      "name": "Raja Ram Singh",
+      "party": "Communist Party of India (Marxist-Leninist) Liberation",
+      "partyShort": "CPI(ML)(L)",
+      "state": "Bihar",
+      "constituency": "Karakat"
+    },
+    {
+      "name": "Tariq Anwar",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Bihar",
+      "constituency": "Katihar"
+    },
+    {
+      "name": "Rajesh Verma",
+      "party": "Lok Jan Shakti Party (Ram Vilas)",
+      "partyShort": "LJSP(RV)",
+      "state": "Bihar",
+      "constituency": "Khagaria"
+    },
+    {
+      "name": "Mohammad Jawed",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Bihar",
+      "constituency": "Kishanganj"
+    },
+    {
+      "name": "Dinesh Chandra Yadav",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Madhepura"
+    },
+    {
+      "name": "Ashok Kumar Yadav",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Madhubani"
+    },
+    {
+      "name": "Janardan Singh Sigriwal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Maharajganj"
+    },
+    {
+      "name": "Rajiv Ranjan Singh",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Munger"
+    },
+    {
+      "name": "Raj Bhushan Choudhary",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Muzaffarpur"
+    },
+    {
+      "name": "Kaushalendra Kumar",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Nalanda"
+    },
+    {
+      "name": "Vivek Thakur",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Nawada"
+    },
+    {
+      "name": "Sanjay Jaiswal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Paschim Champaran"
+    },
+    {
+      "name": "Misha Bharti",
+      "party": "Rashtriya Janata Dal",
+      "partyShort": "RJD",
+      "state": "Bihar",
+      "constituency": "Pataliputra"
+    },
+    {
+      "name": "Ravi Shankar Prasad",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Patna Sahib"
+    },
+    {
+      "name": "Rajesh Ranjan",
+      "party": "Independent",
+      "partyShort": "Ind.",
+      "state": "Bihar",
+      "constituency": "Purnia"
+    },
+    {
+      "name": "Radha Mohan Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Purvi Champaran"
+    },
+    {
+      "name": "Shambhavi",
+      "party": "Lok Jan Shakti Party (Ram Vilas)",
+      "partyShort": "LJSP(RV)",
+      "state": "Bihar",
+      "constituency": "Samastipur"
+    },
+    {
+      "name": "Rajiv Pratap Rudy",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Saran"
+    },
+    {
+      "name": "Manoj Kumar",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Bihar",
+      "constituency": "Sasaram"
+    },
+    {
+      "name": "Lovely Anand",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Sheohar"
+    },
+    {
+      "name": "Devesh Chandra Thakur",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Sitamarhi"
+    },
+    {
+      "name": "Vijaylakshmi Devi",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Siwan"
+    },
+    {
+      "name": "Dileshwar Kamait",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Supaul"
+    },
+    {
+      "name": "Nityanand Rai",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Bihar",
+      "constituency": "Ujiarpur"
+    },
+    {
+      "name": "Veena Devi",
+      "party": "Lok Jan Shakti Party (Ram Vilas)",
+      "partyShort": "LJSP(RV)",
+      "state": "Bihar",
+      "constituency": "Vaishali"
+    },
+    {
+      "name": "Sunil Kumar",
+      "party": "Janata Dal (United)",
+      "partyShort": "JD(U)",
+      "state": "Bihar",
+      "constituency": "Valmiki Nagar"
+    },
+    {
+      "name": "Manish Tewari",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Chandigarh",
+      "constituency": "Chandigarh"
+    },
+    {
+      "name": "Mahesh Kashyap",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Chhattisgarh",
+      "constituency": "Bastar"
+    },
+    {
+      "name": "Tokhan Sahu",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Chhattisgarh",
+      "constituency": "Bilaspur"
+    },
+    {
+      "name": "Vijay Baghel",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Chhattisgarh",
+      "constituency": "Durg"
+    },
+    {
+      "name": "Kamlesh Jangde",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Chhattisgarh",
+      "constituency": "Janjgir-Champa"
+    },
+    {
+      "name": "Bhojraj Nag",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Chhattisgarh",
+      "constituency": "Kanker"
+    },
+    {
+      "name": "Jyotsna Charandas Mahant",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Chhattisgarh",
+      "constituency": "Korba"
+    },
+    {
+      "name": "Roopkumari Choudhary",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Chhattisgarh",
+      "constituency": "Mahasamund"
+    },
+    {
+      "name": "Radheshyam Rathiya",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Chhattisgarh",
+      "constituency": "Raigarh"
+    },
+    {
+      "name": "Brijmohan Agrawal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Chhattisgarh",
+      "constituency": "Raipur"
+    },
+    {
+      "name": "Santosh Pandey",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Chhattisgarh",
+      "constituency": "Rajnandgaon"
+    },
+    {
+      "name": "Chintamani Maharaj",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Chhattisgarh",
+      "constituency": "Surguja"
+    },
+    {
+      "name": "Delkar Kalaben Mohanbhai",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "constituency": "Dadra and Nagar Haveli"
+    },
+    {
+      "name": "Patel Umeshbhai Babubhai",
+      "party": "Independent",
+      "partyShort": "Ind.",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "constituency": "Daman and Diu"
+    },
+    {
+      "name": "Praveen Khandelwal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Delhi",
+      "constituency": "Chandni Chowk"
+    },
+    {
+      "name": "Harsh Malhotra",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Delhi",
+      "constituency": "East Delhi"
+    },
+    {
+      "name": "Bansuri Swaraj",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Delhi",
+      "constituency": "New Delhi"
+    },
+    {
+      "name": "Manoj Tiwari",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Delhi",
+      "constituency": "North East Delhi"
+    },
+    {
+      "name": "Yogender Chandolia",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Delhi",
+      "constituency": "North West Delhi"
+    },
+    {
+      "name": "Ramvir Singh Bidhuri",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Delhi",
+      "constituency": "South Delhi"
+    },
+    {
+      "name": "Kamaljeet Sehrawat",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Delhi",
+      "constituency": "West Delhi"
+    },
+    {
+      "name": "Shripad Yesso Naik",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Goa",
+      "constituency": "North Goa"
+    },
+    {
+      "name": "Captain Viriato Fernandes",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Goa",
+      "constituency": "South Goa"
+    },
+    {
+      "name": "Hasmukhbhai Somabhai Patel",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Ahmedabad East"
+    },
+    {
+      "name": "Dineshbhai Makwana",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Ahmedabad West"
+    },
+    {
+      "name": "Bharatbhai Manubhai Sutariya",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Amreli"
+    },
+    {
+      "name": "Miteshbhai Rameshbhai Patel",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Anand"
+    },
+    {
+      "name": "Geniben Nagaji Thakor",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Gujarat",
+      "constituency": "Banaskantha"
+    },
+    {
+      "name": "Parbhubhai Nagarbhai Vasava",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Bardoli"
+    },
+    {
+      "name": "Mansukhbhai Dhanjibhai Vasava",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Bharuch"
+    },
+    {
+      "name": "Nimuben Jayantibhai Bambhaniya",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Bhavnagar"
+    },
+    {
+      "name": "Jashubhai Bhilubhai Rathva",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Chhota Udaipur"
+    },
+    {
+      "name": "Jaswantsinh Sumanbhai Bhabhor",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Dahod"
+    },
+    {
+      "name": "Amit Shah",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Gandhinagar"
+    },
+    {
+      "name": "Poonamben Hematbhai Maadam",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Jamnagar"
+    },
+    {
+      "name": "Rajesh Naranbhai Chudasama",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Junagadh"
+    },
+    {
+      "name": "Chavda Vinod Lakhamshi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Kachchh"
+    },
+    {
+      "name": "Devusinh Chauhan",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Kheda"
+    },
+    {
+      "name": "Haribhai Patel",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Mahesana"
+    },
+    {
+      "name": "Chandrakant Raghunath Patil",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Navsari"
+    },
+    {
+      "name": "Rajpalsinh Mahendrasinh Jadav",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Panchmahal"
+    },
+    {
+      "name": "Bharatsinhji Shankarji Dabhi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Patan"
+    },
+    {
+      "name": "Mansukh Mandaviya",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Porbandar"
+    },
+    {
+      "name": "Parshottambhai Rupala",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Rajkot"
+    },
+    {
+      "name": "Shobhanaben Mahendrasinh Baraiya",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Sabarkantha"
+    },
+    {
+      "name": "Mukeshkumar Chandrakaant Dalal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Surat"
+    },
+    {
+      "name": "Chandubhai Chhaganbhai Shihora",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Surendranagar"
+    },
+    {
+      "name": "Hemang Joshi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Vadodara"
+    },
+    {
+      "name": "Dhaval Laxmanbhai Patel",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Gujarat",
+      "constituency": "Valsad"
+    },
+    {
+      "name": "Varun Chaudhry",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Haryana",
+      "constituency": "Ambala"
+    },
+    {
+      "name": "Dharambir Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Haryana",
+      "constituency": "Bhiwani-Mahendragarh"
+    },
+    {
+      "name": "Krishan Pal Gurjar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Haryana",
+      "constituency": "Faridabad"
+    },
+    {
+      "name": "Rao Inderjit Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Haryana",
+      "constituency": "Gurgaon"
+    },
+    {
+      "name": "Jai Parkash",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Haryana",
+      "constituency": "Hisar"
+    },
+    {
+      "name": "Manohar Lal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Haryana",
+      "constituency": "Karnal"
+    },
+    {
+      "name": "Naveen Jindal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Haryana",
+      "constituency": "Kurukshetra"
+    },
+    {
+      "name": "Deepender Singh Hooda",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Haryana",
+      "constituency": "Rohtak"
+    },
+    {
+      "name": "Kumari Selja",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Haryana",
+      "constituency": "Sirsa"
+    },
+    {
+      "name": "Satpal Brahamchari",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Haryana",
+      "constituency": "Sonipat"
+    },
+    {
+      "name": "Anurag Singh Thakur",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Himachal Pradesh",
+      "constituency": "Hamirpur"
+    },
+    {
+      "name": "Rajeev Bharadwaj",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Himachal Pradesh",
+      "constituency": "Kangra"
+    },
+    {
+      "name": "Kangna Ranaut",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Himachal Pradesh",
+      "constituency": "Mandi"
+    },
+    {
+      "name": "Suresh Kumar Kashyap",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Himachal Pradesh",
+      "constituency": "Shimla"
+    },
+    {
+      "name": "Mian Altaf Ahmad",
+      "party": "Jammu and Kashmir National Conference",
+      "partyShort": "J&KNC",
+      "state": "Jammu and Kashmir",
+      "constituency": "Anantnag-Rajouri"
+    },
+    {
+      "name": "Abdul Rashid Sheikh",
+      "party": "Independent",
+      "partyShort": "Ind.",
+      "state": "Jammu and Kashmir",
+      "constituency": "Baramulla"
+    },
+    {
+      "name": "Jugal Kishore",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Jammu and Kashmir",
+      "constituency": "Jammu"
+    },
+    {
+      "name": "Jitendra Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Jammu and Kashmir",
+      "constituency": "Udhampur"
+    },
+    {
+      "name": "Kali Charan Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Jharkhand",
+      "constituency": "Chatra"
+    },
+    {
+      "name": "Dulu Mahato",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Jharkhand",
+      "constituency": "Dhanbad"
+    },
+    {
+      "name": "Nalin Soren",
+      "party": "Jharkhand Mukti Morcha",
+      "partyShort": "JMM",
+      "state": "Jharkhand",
+      "constituency": "Dumka"
+    },
+    {
+      "name": "Chandra Prakash Choudhary",
+      "party": "AJSU Party",
+      "partyShort": "AJSU",
+      "state": "Jharkhand",
+      "constituency": "Giridih"
+    },
+    {
+      "name": "Nishikant Dubey",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Jharkhand",
+      "constituency": "Godda"
+    },
+    {
+      "name": "Manish Jaiswal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Jharkhand",
+      "constituency": "Hazaribagh"
+    },
+    {
+      "name": "Bidyut Baran Mahato",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Jharkhand",
+      "constituency": "Jamshedpur"
+    },
+    {
+      "name": "Kali Charan Munda",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Jharkhand",
+      "constituency": "Khunti"
+    },
+    {
+      "name": "Annpurna Devi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Jharkhand",
+      "constituency": "Kodarma"
+    },
+    {
+      "name": "Sukhdeo Bhagat",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Jharkhand",
+      "constituency": "Lohardaga"
+    },
+    {
+      "name": "Vishnu Dayal Ram",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Jharkhand",
+      "constituency": "Palamu"
+    },
+    {
+      "name": "Vijay Kumar Hansdak",
+      "party": "Jharkhand Mukti Morcha",
+      "partyShort": "JMM",
+      "state": "Jharkhand",
+      "constituency": "Rajmahal"
+    },
+    {
+      "name": "Sanjay Seth",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Jharkhand",
+      "constituency": "Ranchi"
+    },
+    {
+      "name": "Joba Majhi",
+      "party": "Jharkhand Mukti Morcha",
+      "partyShort": "JMM",
+      "state": "Jharkhand",
+      "constituency": "Singhbhum"
+    },
+    {
+      "name": "Gaddigoudar Parvatagouda Chandanagouda",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Bagalkot"
+    },
+    {
+      "name": "P C Mohan",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Bangalore Central"
+    },
+    {
+      "name": "Shobha Karandlaje",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Bangalore North"
+    },
+    {
+      "name": "C N Manjunath",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Bangalore Rural"
+    },
+    {
+      "name": "Tejasvi Surya",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Bangalore South"
+    },
+    {
+      "name": "Jagadish Shettar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Belgaum"
+    },
+    {
+      "name": "E Tukaram",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Karnataka",
+      "constituency": "Bellary"
+    },
+    {
+      "name": "Sagar Eshwar Khandre",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Karnataka",
+      "constituency": "Bidar"
+    },
+    {
+      "name": "Ramesh Chandappa Jigajinagi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Bijapur"
+    },
+    {
+      "name": "Sunil Bose",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Karnataka",
+      "constituency": "Chamarajanagar"
+    },
+    {
+      "name": "K Sudhakar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Chikkballapur"
+    },
+    {
+      "name": "Priyanka Satish Jarkiholi",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Karnataka",
+      "constituency": "Chikkodi"
+    },
+    {
+      "name": "Govind Makthappa Karjol",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Chitradurga"
+    },
+    {
+      "name": "Captain Brijesh Chowta",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Dakshina Kannada"
+    },
+    {
+      "name": "Prabha Mallikarjun",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Karnataka",
+      "constituency": "Davanagere"
+    },
+    {
+      "name": "Pralhad Joshi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Dharwad"
+    },
+    {
+      "name": "Radhakrishna",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Karnataka",
+      "constituency": "Gulbarga"
+    },
+    {
+      "name": "Shreyas M Patel",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Karnataka",
+      "constituency": "Hassan"
+    },
+    {
+      "name": "Basavaraj Bommai",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Haveri"
+    },
+    {
+      "name": "M Mallesh Babu",
+      "party": "Janata Dal (Secular)",
+      "partyShort": "JD(S)",
+      "state": "Karnataka",
+      "constituency": "Kolar"
+    },
+    {
+      "name": "K Rajashekar Basavaraj Hitnal",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Karnataka",
+      "constituency": "Koppal"
+    },
+    {
+      "name": "H D Kumaraswamy",
+      "party": "Janata Dal (Secular)",
+      "partyShort": "JD(S)",
+      "state": "Karnataka",
+      "constituency": "Mandya"
+    },
+    {
+      "name": "Yaduveer Wadiyar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Mysore"
+    },
+    {
+      "name": "G Kumar Naik",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Karnataka",
+      "constituency": "Raichur"
+    },
+    {
+      "name": "B Y Raghavendra",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Shimoga"
+    },
+    {
+      "name": "V Somanna",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Tumkur"
+    },
+    {
+      "name": "Kota Srinivasa Poojary",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Udupi Chikmagalur"
+    },
+    {
+      "name": "Vishweshwar Hegde Kageri",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Karnataka",
+      "constituency": "Uttara Kannada"
+    },
+    {
+      "name": "K C Venugopal",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Alappuzha"
+    },
+    {
+      "name": "K Radhakrishnan",
+      "party": "Communist Party of India (Marxist)",
+      "partyShort": "CPI(M)",
+      "state": "Keralam",
+      "constituency": "Alathur"
+    },
+    {
+      "name": "Adoor Prakash",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Attingal"
+    },
+    {
+      "name": "Benny Behanan",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Chalakudy"
+    },
+    {
+      "name": "Hibi Eden",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Ernakulam"
+    },
+    {
+      "name": "Dean Kuriakose",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Idukki"
+    },
+    {
+      "name": "K Sudhakaran",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Kannur"
+    },
+    {
+      "name": "Rajmohan Unnithan",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Kasaragod"
+    },
+    {
+      "name": "N K Premachandran",
+      "party": "Revolutionary Socialist Party",
+      "partyShort": "RSP",
+      "state": "Keralam",
+      "constituency": "Kollam"
+    },
+    {
+      "name": "K. Francis George",
+      "party": "Kerala Congress",
+      "partyShort": "KEC",
+      "state": "Keralam",
+      "constituency": "Kottayam"
+    },
+    {
+      "name": "M K Raghavan",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Kozhikode"
+    },
+    {
+      "name": "E T Mohammed Basheer",
+      "party": "Indian Union Muslim League",
+      "partyShort": "IUML",
+      "state": "Keralam",
+      "constituency": "Malappuram"
+    },
+    {
+      "name": "Kodikunnil Suresh",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Mavelikkara"
+    },
+    {
+      "name": "V K Sreekandan",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Palakkad"
+    },
+    {
+      "name": "Anto Antony",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Pathanamthitta"
+    },
+    {
+      "name": "M P Abdussamad Samadani",
+      "party": "Indian Union Muslim League",
+      "partyShort": "IUML",
+      "state": "Keralam",
+      "constituency": "Ponnani"
+    },
+    {
+      "name": "Shashi Tharoor",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Thiruvananthapuram"
+    },
+    {
+      "name": "Suresh Gopi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Keralam",
+      "constituency": "Thrissur"
+    },
+    {
+      "name": "Shafi Parambil",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Vadakara"
+    },
+    {
+      "name": "Priyanka Gandhi Vadra",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Keralam",
+      "constituency": "Wayanad"
+    },
+    {
+      "name": "Mohmad Haneefa",
+      "party": "Independent",
+      "partyShort": "Ind.",
+      "state": "Ladakh",
+      "constituency": "Ladakh"
+    },
+    {
+      "name": "Muhammed Hamdullah Sayeed",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Lakshadweep",
+      "constituency": "Lakshadweep"
+    },
+    {
+      "name": "Bharti Pardhi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Balaghat"
+    },
+    {
+      "name": "Durgadas D D Uikey",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Betul"
+    },
+    {
+      "name": "Sandhya Ray",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Bhind"
+    },
+    {
+      "name": "Alok Sharma",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Bhopal"
+    },
+    {
+      "name": "Bunty Vivek Sahu",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Chhindwara"
+    },
+    {
+      "name": "Rahul Singh Lodhi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Damoh"
+    },
+    {
+      "name": "Mahendra Singh Solanky",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Dewas"
+    },
+    {
+      "name": "Savitri Thakur",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Dhar"
+    },
+    {
+      "name": "Jyotiraditya M Scindia",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Guna"
+    },
+    {
+      "name": "Bharat Singh Kushwah",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Gwalior"
+    },
+    {
+      "name": "Darshan Singh Choudhary",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Hoshangabad"
+    },
+    {
+      "name": "Shankar Lalwani",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Indore"
+    },
+    {
+      "name": "Ashish Dubey",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Jabalpur"
+    },
+    {
+      "name": "Vishnu Datt Sharma",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Khajuraho"
+    },
+    {
+      "name": "Gyaneshwar Patil",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Khandwa"
+    },
+    {
+      "name": "Gajendra  Singh Patel",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Khargone"
+    },
+    {
+      "name": "Faggan Singh Kulaste",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Mandla"
+    },
+    {
+      "name": "Sudheer Gupta",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Mandsour"
+    },
+    {
+      "name": "Shivmangal Singh Tomar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Morena"
+    },
+    {
+      "name": "Rodmal Nagar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Rajgarh"
+    },
+    {
+      "name": "Anita Nagarsingh Chouhan",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Ratlam"
+    },
+    {
+      "name": "Janardan Mishra",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Rewa"
+    },
+    {
+      "name": "Lata Wankhede",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Sagar"
+    },
+    {
+      "name": "Ganesh Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Satna"
+    },
+    {
+      "name": "Himadri Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Shahdol"
+    },
+    {
+      "name": "Rajesh Mishra",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Sidhi"
+    },
+    {
+      "name": "Virendra Kumar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Tikamgarh"
+    },
+    {
+      "name": "Anil Firojiya",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Ujjain"
+    },
+    {
+      "name": "Shivraj Singh Chouhan",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Madhya Pradesh",
+      "constituency": "Vidisha"
+    },
+    {
+      "name": "Nilesh Dnyandev Lanke",
+      "party": "Nationalist Congress Party - Sharadchandra Pawar",
+      "partyShort": "NCPSP",
+      "state": "Maharashtra",
+      "constituency": "Ahmednagar"
+    },
+    {
+      "name": "Anup Sanjay Dhotre",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Maharashtra",
+      "constituency": "Akola"
+    },
+    {
+      "name": "Balwant Baswant Wankhade",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Amravati"
+    },
+    {
+      "name": "Bhumare Sandipanrao Asaram",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Aurangabad"
+    },
+    {
+      "name": "Supriya Sule",
+      "party": "Nationalist Congress Party - Sharadchandra Pawar",
+      "partyShort": "NCPSP",
+      "state": "Maharashtra",
+      "constituency": "Baramati"
+    },
+    {
+      "name": "Bajrang Manohar Sonwane",
+      "party": "Nationalist Congress Party - Sharadchandra Pawar",
+      "partyShort": "NCPSP",
+      "state": "Maharashtra",
+      "constituency": "Beed"
+    },
+    {
+      "name": "Prashant Yadaorao Padole",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Bhandara-Gondiya"
+    },
+    {
+      "name": "Balya Mama Suresh Gopinath Mhatre",
+      "party": "Nationalist Congress Party - Sharadchandra Pawar",
+      "partyShort": "NCPSP",
+      "state": "Maharashtra",
+      "constituency": "Bhiwandi"
+    },
+    {
+      "name": "Prataprao Ganpatrao Jadhav",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Buldhana"
+    },
+    {
+      "name": "Dhanorkar Pratibha Suresh",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Chandrapur"
+    },
+    {
+      "name": "Bachhav Shobha Dinesh",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Dhule"
+    },
+    {
+      "name": "Bhaskar Murlidhar Bhagare",
+      "party": "Nationalist Congress Party - Sharadchandra Pawar",
+      "partyShort": "NCPSP",
+      "state": "Maharashtra",
+      "constituency": "Dindori"
+    },
+    {
+      "name": "Kirsan Namdeo",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Gadchiroli-Chimur"
+    },
+    {
+      "name": "Dhairyasheel Sambhajirao Mane",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Hatkanangle"
+    },
+    {
+      "name": "Aashtikar Patil Nagesh Bapurao",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Hingoli"
+    },
+    {
+      "name": "Smita Uday Wagh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Maharashtra",
+      "constituency": "Jalgaon"
+    },
+    {
+      "name": "Kalyan Vaijinathrao Kale",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Jalna"
+    },
+    {
+      "name": "Shrikant Eknath Shinde",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Kalyan"
+    },
+    {
+      "name": "Shahu Shahaji Chhatrapati",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Kolhapur"
+    },
+    {
+      "name": "Shivaji Bandappa Kalge",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Latur"
+    },
+    {
+      "name": "Mohite Patil Dhairyasheel Rajsinh",
+      "party": "Nationalist Congress Party - Sharadchandra Pawar",
+      "partyShort": "NCPSP",
+      "state": "Maharashtra",
+      "constituency": "Madha"
+    },
+    {
+      "name": "Shrirang Appa Chandu Barne",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Maval"
+    },
+    {
+      "name": "Piyush Vedprakash Goyal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Maharashtra",
+      "constituency": "Mumbai North"
+    },
+    {
+      "name": "Varsha Eknath Gaikwad",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Mumbai North Central"
+    },
+    {
+      "name": "Sanjay Dina Patil",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Mumbai North East"
+    },
+    {
+      "name": "Ravindra Dattaram Waikar",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Mumbai North West"
+    },
+    {
+      "name": "Arvind Ganpat Sawant",
+      "party": "Shiv Sena (Uddhav Balasaheb Thackrey)",
+      "partyShort": "SHSUBT",
+      "state": "Maharashtra",
+      "constituency": "Mumbai South"
+    },
+    {
+      "name": "Anil Yeshwant Desai",
+      "party": "Shiv Sena (Uddhav Balasaheb Thackrey)",
+      "partyShort": "SHSUBT",
+      "state": "Maharashtra",
+      "constituency": "Mumbai South Central"
+    },
+    {
+      "name": "Nitin Jairam Gadkari",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Maharashtra",
+      "constituency": "Nagpur"
+    },
+    {
+      "name": "Chavan Ravindra Vasantrao",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Nanded"
+    },
+    {
+      "name": "Gowaal Kagada Padavi",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Nandurbar"
+    },
+    {
+      "name": "Rajabhau Parag Prakash Waje",
+      "party": "Shiv Sena (Uddhav Balasaheb Thackrey)",
+      "partyShort": "SHSUBT",
+      "state": "Maharashtra",
+      "constituency": "Nashik"
+    },
+    {
+      "name": "Omprakash Bhupalsinh Alias Pavan Rajenimbalkar",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Osmanabad"
+    },
+    {
+      "name": "Hemant Vishnu Savara",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Maharashtra",
+      "constituency": "Palghar"
+    },
+    {
+      "name": "Sanjay Haribhau Jadhav",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Parbhani"
+    },
+    {
+      "name": "Murlidhar Mohol",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Maharashtra",
+      "constituency": "Pune"
+    },
+    {
+      "name": "Tatkare Sunil Dattatrey",
+      "party": "Nationalist Congress Party",
+      "partyShort": "NCP",
+      "state": "Maharashtra",
+      "constituency": "Raigad"
+    },
+    {
+      "name": "Shyamkumar Daulat Barve",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Ramtek"
+    },
+    {
+      "name": "Narayan Tatu Rane",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Maharashtra",
+      "constituency": "Ratnagiri-Sindhudurg"
+    },
+    {
+      "name": "Raksha Nikhil Khadse",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Maharashtra",
+      "constituency": "Raver"
+    },
+    {
+      "name": "Vishaldada Prakashbapu Patil",
+      "party": "Independent",
+      "partyShort": "Ind.",
+      "state": "Maharashtra",
+      "constituency": "Sangli"
+    },
+    {
+      "name": "Udayanraje Pratapsinha Maharaj Bhonsle",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Maharashtra",
+      "constituency": "Satara"
+    },
+    {
+      "name": "Bhausaheb Rajaram Wakchaure",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Shirdi"
+    },
+    {
+      "name": "Amol Ramsing Kolhe",
+      "party": "Nationalist Congress Party - Sharadchandra Pawar",
+      "partyShort": "NCPSP",
+      "state": "Maharashtra",
+      "constituency": "Shirur"
+    },
+    {
+      "name": "Praniti Sushilkumar Shinde",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Maharashtra",
+      "constituency": "Solapur"
+    },
+    {
+      "name": "Naresh Ganpat Mhaske",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Thane"
+    },
+    {
+      "name": "Amar Sharadrao Kale",
+      "party": "Nationalist Congress Party - Sharadchandra Pawar",
+      "partyShort": "NCPSP",
+      "state": "Maharashtra",
+      "constituency": "Wardha"
+    },
+    {
+      "name": "Sanjay Uttamrao Deshmukh",
+      "party": "Shiv Sena",
+      "partyShort": "SS",
+      "state": "Maharashtra",
+      "constituency": "Yavatmal-Washim"
+    },
+    {
+      "name": "Angomcha Bimol Akoijam",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Manipur",
+      "constituency": "Inner Manipur"
+    },
+    {
+      "name": "Alfred Kanngam S Arthur",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Manipur",
+      "constituency": "Outer Manipur"
+    },
+    {
+      "name": "Saleng A Sangma",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Meghalaya",
+      "constituency": "Tura"
+    },
+    {
+      "name": "Richard Vanlalhmangaiha",
+      "party": "Zoram Peoples Movement",
+      "partyShort": "ZPM",
+      "state": "Mizoram",
+      "constituency": "Mizoram"
+    },
+    {
+      "name": "S Supongmeren Jamir",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Nagaland",
+      "constituency": "Nagaland"
+    },
+    {
+      "name": "Anita Subhadarshini",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Aska"
+    },
+    {
+      "name": "Pratap Chandra Sarangi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Balasore"
+    },
+    {
+      "name": "Pradeep Purohit",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Bargarh"
+    },
+    {
+      "name": "Pradeep Kumar Panigrahy",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Berhampur"
+    },
+    {
+      "name": "Avimanyu Sethi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Bhadrak"
+    },
+    {
+      "name": "Aparajita Sarangi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Bhubaneswar"
+    },
+    {
+      "name": "Sangeeta Kumari Singh Deo",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Bolangir"
+    },
+    {
+      "name": "Bhartruhari Mahtab",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Cuttack"
+    },
+    {
+      "name": "Rudra Narayan Pany",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Dhenkanal"
+    },
+    {
+      "name": "Bibhu Prasad Tarai",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Jagatsinghpur"
+    },
+    {
+      "name": "Rabindra Narayan Behera",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Jajpur"
+    },
+    {
+      "name": "Malvika Devi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Kalahandi"
+    },
+    {
+      "name": "Sukanta Kumar Panigrahi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Kandhamal"
+    },
+    {
+      "name": "Baijayant Panda",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Kendrapara"
+    },
+    {
+      "name": "Ananta Nayak",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Keonjhar"
+    },
+    {
+      "name": "Saptagiri Sankar Ulaka",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Odisha",
+      "constituency": "Koraput"
+    },
+    {
+      "name": "Naba Charan Majhi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Mayurbhanj"
+    },
+    {
+      "name": "Balabhadra Majhi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Nabarangpur"
+    },
+    {
+      "name": "Sambit Patra",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Puri"
+    },
+    {
+      "name": "Dharmendra Pradhan",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Sambalpur"
+    },
+    {
+      "name": "Jual Oram",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Odisha",
+      "constituency": "Sundargarh"
+    },
+    {
+      "name": "Ve Vaithilingam",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Puducherry",
+      "constituency": "Puducherry"
+    },
+    {
+      "name": "Gurjeet Singh Aujla",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Punjab",
+      "constituency": "Amritsar"
+    },
+    {
+      "name": "Malvinder Singh Kang",
+      "party": "Aam Aadmi Party",
+      "partyShort": "AAP",
+      "state": "Punjab",
+      "constituency": "Anandpur Sahib"
+    },
+    {
+      "name": "Harsimrat Kaur Badal",
+      "party": "Shiromani Akali Dal",
+      "partyShort": "SAD",
+      "state": "Punjab",
+      "constituency": "Bathinda"
+    },
+    {
+      "name": "Sarabjeet Singh Khalsa",
+      "party": "Independent",
+      "partyShort": "Ind.",
+      "state": "Punjab",
+      "constituency": "Faridkot"
+    },
+    {
+      "name": "Amar Singh",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Punjab",
+      "constituency": "Fatehgarh Sahib"
+    },
+    {
+      "name": "Sher Singh Ghubaya",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Punjab",
+      "constituency": "Firozpur"
+    },
+    {
+      "name": "Sukhjinder Singh Randhawa",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Punjab",
+      "constituency": "Gurdaspur"
+    },
+    {
+      "name": "Raj Kumar Chabbewal",
+      "party": "Aam Aadmi Party",
+      "partyShort": "AAP",
+      "state": "Punjab",
+      "constituency": "Hoshiarpur"
+    },
+    {
+      "name": "Charanjit Singh Channi",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Punjab",
+      "constituency": "Jalandhar"
+    },
+    {
+      "name": "Amritpal Singh",
+      "party": "Independent",
+      "partyShort": "Ind.",
+      "state": "Punjab",
+      "constituency": "Khadoor Sahib"
+    },
+    {
+      "name": "Amrinder Singh Raja Warring",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Punjab",
+      "constituency": "Ludhiana"
+    },
+    {
+      "name": "Dharamvira Gandhi",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Punjab",
+      "constituency": "Patiala"
+    },
+    {
+      "name": "Gurmeet Singh Meet Hayer",
+      "party": "Aam Aadmi Party",
+      "partyShort": "AAP",
+      "state": "Punjab",
+      "constituency": "Sangrur"
+    },
+    {
+      "name": "Bhagirath Choudhary",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Ajmer"
+    },
+    {
+      "name": "Bhupender Yadav",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Alwar"
+    },
+    {
+      "name": "Rajkumar Roat",
+      "party": "Bharat Adivasi Party",
+      "partyShort": "BAP",
+      "state": "Rajasthan",
+      "constituency": "Banswara"
+    },
+    {
+      "name": "Ummeda Ram Beniwal",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Rajasthan",
+      "constituency": "Barmer"
+    },
+    {
+      "name": "Sanjna Jatav",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Rajasthan",
+      "constituency": "Bharatpur"
+    },
+    {
+      "name": "Damodar Agrawal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Bhilwara"
+    },
+    {
+      "name": "Arjun Ram Meghwal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Bikaner"
+    },
+    {
+      "name": "Chandra Prakash Joshi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Chittorgarh"
+    },
+    {
+      "name": "Rahul Kaswan",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Rajasthan",
+      "constituency": "Churu"
+    },
+    {
+      "name": "Murari Lal Meena",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Rajasthan",
+      "constituency": "Dausa"
+    },
+    {
+      "name": "Kuldeep Indora",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Rajasthan",
+      "constituency": "Ganganagar"
+    },
+    {
+      "name": "Manju Sharma",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Jaipur"
+    },
+    {
+      "name": "Rao Rajendra Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Jaipur Rural"
+    },
+    {
+      "name": "Lumbaram Choudhary",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Jalore"
+    },
+    {
+      "name": "Dushyant Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Jhalawar-Baran"
+    },
+    {
+      "name": "Brijendra Singh Ola",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Rajasthan",
+      "constituency": "Jhunjhunu"
+    },
+    {
+      "name": "Gajendra Singh Shekhawat",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Jodhpur"
+    },
+    {
+      "name": "Bhajan Lal Jatav",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Rajasthan",
+      "constituency": "Karauli-Dholpur"
+    },
+    {
+      "name": "Om Birla",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Kota"
+    },
+    {
+      "name": "Hanuman Beniwal",
+      "party": "Rashtriya Loktantrik Party",
+      "partyShort": "RLP",
+      "state": "Rajasthan",
+      "constituency": "Nagaur"
+    },
+    {
+      "name": "P P Chaudhary",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Pali"
+    },
+    {
+      "name": "Mahima Kumari Mewar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Rajsamand"
+    },
+    {
+      "name": "Amra Ram",
+      "party": "Communist Party of India (Marxist)",
+      "partyShort": "CPI(M)",
+      "state": "Rajasthan",
+      "constituency": "Sikar"
+    },
+    {
+      "name": "Harish Chandra Meena",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Rajasthan",
+      "constituency": "Tonk-Sawai Madhopur"
+    },
+    {
+      "name": "Manna Lal Rawat",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Rajasthan",
+      "constituency": "Udaipur"
+    },
+    {
+      "name": "Indra Hang Subba",
+      "party": "Sikkim Krantikari Morcha",
+      "partyShort": "SKM",
+      "state": "Sikkim",
+      "constituency": "Sikkim"
+    },
+    {
+      "name": "Dr. S Jagathratchakan",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Arakkonam"
+    },
+    {
+      "name": "Tharaniventhan M S",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Arani"
+    },
+    {
+      "name": "Dayanidhi Maran",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Chennai Central"
+    },
+    {
+      "name": "Kalanidhi Veeraswamy",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Chennai North"
+    },
+    {
+      "name": "T Sumathy Alias Thamizhachi Thangapandian",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Chennai South"
+    },
+    {
+      "name": "Thirumaavalavan Tholkappiyan",
+      "party": "Viduthalai Chiruthaigal Katchi",
+      "partyShort": "VCK",
+      "state": "Tamil Nadu",
+      "constituency": "Chidambaram"
+    },
+    {
+      "name": "Ganapathy Rajkumar P",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Coimbatore"
+    },
+    {
+      "name": "M K Vishnu Prasad",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Tamil Nadu",
+      "constituency": "Cuddalore"
+    },
+    {
+      "name": "Mani A",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Dharmapuri"
+    },
+    {
+      "name": "Sachithanantham R",
+      "party": "Communist Party of India (Marxist)",
+      "partyShort": "CPI(M)",
+      "state": "Tamil Nadu",
+      "constituency": "Dindigul"
+    },
+    {
+      "name": "K E Prakash",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Erode"
+    },
+    {
+      "name": "Malaiyarasan D",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Kallakurichi"
+    },
+    {
+      "name": "Selvam G",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Kancheepuram"
+    },
+    {
+      "name": "Vijayakumar Alias Vijay Vasanth",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Tamil Nadu",
+      "constituency": "Kanniyakumari"
+    },
+    {
+      "name": "S Jothimani",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Tamil Nadu",
+      "constituency": "Karur"
+    },
+    {
+      "name": "K Gopinath",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Tamil Nadu",
+      "constituency": "Krishnagiri"
+    },
+    {
+      "name": "S Venkatesan",
+      "party": "Communist Party of India (Marxist)",
+      "partyShort": "CPI(M)",
+      "state": "Tamil Nadu",
+      "constituency": "Madurai"
+    },
+    {
+      "name": "Sudha R",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Tamil Nadu",
+      "constituency": "Mayiladuthurai"
+    },
+    {
+      "name": "Selvaraj V",
+      "party": "Communist Party of India",
+      "partyShort": "CPI",
+      "state": "Tamil Nadu",
+      "constituency": "Nagapattinam"
+    },
+    {
+      "name": "Matheswaran V S",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Namakkal"
+    },
+    {
+      "name": "Raja A",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Nilgiris"
+    },
+    {
+      "name": "Arun Nehru",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Perambalur"
+    },
+    {
+      "name": "Eswarasamy K",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Pollachi"
+    },
+    {
+      "name": "Navaskani K",
+      "party": "Indian Union Muslim League",
+      "partyShort": "IUML",
+      "state": "Tamil Nadu",
+      "constituency": "Ramanathapuram"
+    },
+    {
+      "name": "Selvaganapathi T.M.",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Salem"
+    },
+    {
+      "name": "Karti P Chidambaram",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Tamil Nadu",
+      "constituency": "Sivaganga"
+    },
+    {
+      "name": "T R Baalu",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Sriperumbudur"
+    },
+    {
+      "name": "Rani Srikumar",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Tenkasi"
+    },
+    {
+      "name": "Murasoli S",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Thanjavur"
+    },
+    {
+      "name": "Thanga Tamilselvan",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Theni"
+    },
+    {
+      "name": "Kanimozhi Rajathi Karunanidhi",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Thoothukkudi"
+    },
+    {
+      "name": "Durai Vaiko",
+      "party": "Marumalarchi Dravida Munnetra Kazhagam",
+      "partyShort": "MDMK",
+      "state": "Tamil Nadu",
+      "constituency": "Tiruchirappalli"
+    },
+    {
+      "name": "Robert Bruce C",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Tamil Nadu",
+      "constituency": "Tirunelveli"
+    },
+    {
+      "name": "Subbarayan K",
+      "party": "Communist Party of India",
+      "partyShort": "CPI",
+      "state": "Tamil Nadu",
+      "constituency": "Tiruppur"
+    },
+    {
+      "name": "Sasikanth Senthil",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Tamil Nadu",
+      "constituency": "Tiruvallur"
+    },
+    {
+      "name": "C N Annadurai",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Tiruvannamalai"
+    },
+    {
+      "name": "D M Kathir Anand",
+      "party": "Dravida Munnetra Kazhagam",
+      "partyShort": "DMK",
+      "state": "Tamil Nadu",
+      "constituency": "Vellore"
+    },
+    {
+      "name": "D Ravi Kumar",
+      "party": "Viduthalai Chiruthaigal Katchi",
+      "partyShort": "VCK",
+      "state": "Tamil Nadu",
+      "constituency": "Viluppuram"
+    },
+    {
+      "name": "Manickam Tagore B",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Tamil Nadu",
+      "constituency": "Virudhunagar"
+    },
+    {
+      "name": "Godam Nagesh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Telangana",
+      "constituency": "Adilabad"
+    },
+    {
+      "name": "Chamala Kiran Kumar Reddy",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Telangana",
+      "constituency": "Bhongir"
+    },
+    {
+      "name": "Konda Vishweshwar Reddy",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Telangana",
+      "constituency": "Chevella"
+    },
+    {
+      "name": "Asaduddin Owaisi",
+      "party": "All India Majlis-E-Ittehadul Muslimeen",
+      "partyShort": "AIMIM",
+      "state": "Telangana",
+      "constituency": "Hyderabad"
+    },
+    {
+      "name": "Bandi Sanjay Kumar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Telangana",
+      "constituency": "Karimnagar"
+    },
+    {
+      "name": "Ramasahayam Raghuram Reddy",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Telangana",
+      "constituency": "Khammam"
+    },
+    {
+      "name": "Balram Naik Porika",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Telangana",
+      "constituency": "Mahabubabad"
+    },
+    {
+      "name": "D K Aruna",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Telangana",
+      "constituency": "Mahbubnagar"
+    },
+    {
+      "name": "Eatala Rajender",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Telangana",
+      "constituency": "Malkajgiri"
+    },
+    {
+      "name": "Madhavaneni Raghunandan Rao",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Telangana",
+      "constituency": "Medak"
+    },
+    {
+      "name": "Mallu Ravi",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Telangana",
+      "constituency": "Nagarkurnool"
+    },
+    {
+      "name": "Kunduru Raghuveer",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Telangana",
+      "constituency": "Nalgonda"
+    },
+    {
+      "name": "Arvind Dharmapuri",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Telangana",
+      "constituency": "Nizamabad"
+    },
+    {
+      "name": "Vamsi Krishna Gaddam",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Telangana",
+      "constituency": "Peddapalle"
+    },
+    {
+      "name": "G Kishan Reddy",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Telangana",
+      "constituency": "Secunderabad"
+    },
+    {
+      "name": "Kadiyam Kavya",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Telangana",
+      "constituency": "Warangal"
+    },
+    {
+      "name": "Suresh Kumar Shetkar",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Telangana",
+      "constituency": "Zahirabad"
+    },
+    {
+      "name": "Kriti Devi Debbarman",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Tripura",
+      "constituency": "Tripura East"
+    },
+    {
+      "name": "Biplab Kumar Deb",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Tripura",
+      "constituency": "Tripura West"
+    },
+    {
+      "name": "S  P Singh Baghel",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Agra"
+    },
+    {
+      "name": "Devendra Singh Alias Bhole Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Akbarpur"
+    },
+    {
+      "name": "Satish Kumar Gautam",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Aligarh"
+    },
+    {
+      "name": "Ujjwal Raman Singh",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Uttar Pradesh",
+      "constituency": "Allahabad"
+    },
+    {
+      "name": "Lalji Verma",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Ambedkar Nagar"
+    },
+    {
+      "name": "Kishori Lal",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Uttar Pradesh",
+      "constituency": "Amethi"
+    },
+    {
+      "name": "Kanwar Singh Tanwar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Amroha"
+    },
+    {
+      "name": "Neeraj Maurya",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Aonla"
+    },
+    {
+      "name": "Dharmendra Yadav",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Azamgarh"
+    },
+    {
+      "name": "Aditya Yadav",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Badaun"
+    },
+    {
+      "name": "Rajkumar Sangwan",
+      "party": "Rashtriya Lok Dal",
+      "partyShort": "RLD",
+      "state": "Uttar Pradesh",
+      "constituency": "Baghpat"
+    },
+    {
+      "name": "Anand Kumar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Bahraich"
+    },
+    {
+      "name": "Sanatan Pandey",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Ballia"
+    },
+    {
+      "name": "Krishna Devi Shivshankar Patel",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Banda"
+    },
+    {
+      "name": "Kamlesh Paswan",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Bansgaon"
+    },
+    {
+      "name": "Tanuj Punia",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Uttar Pradesh",
+      "constituency": "Barabanki"
+    },
+    {
+      "name": "Chhatrapal Singh Gangwar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Bareilly"
+    },
+    {
+      "name": "Ram Prasad Chaudhary",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Basti"
+    },
+    {
+      "name": "Vinod Kumar Bind",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Bhadohi"
+    },
+    {
+      "name": "Chandan Chauhan",
+      "party": "Rashtriya Lok Dal",
+      "partyShort": "RLD",
+      "state": "Uttar Pradesh",
+      "constituency": "Bijnor"
+    },
+    {
+      "name": "Bhola Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Bulandshahr"
+    },
+    {
+      "name": "Virendra Singh",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Chandauli"
+    },
+    {
+      "name": "Shashank Mani",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Deoria"
+    },
+    {
+      "name": "Anand Bhadauria",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Dhaurahra"
+    },
+    {
+      "name": "Jagdambika Pal",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Domariyaganj"
+    },
+    {
+      "name": "Devesh Shakya",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Etah"
+    },
+    {
+      "name": "Jitendra Kumar Dohare",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Etawah"
+    },
+    {
+      "name": "Awadhesh Prasad",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Faizabad"
+    },
+    {
+      "name": "Mukesh Rajput",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Farrukhabad"
+    },
+    {
+      "name": "Naresh Chandra Uttam Patel",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Fatehpur"
+    },
+    {
+      "name": "Rajkumar Chahar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Fatehpur Sikri"
+    },
+    {
+      "name": "Akshay Yadav",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Firozabad"
+    },
+    {
+      "name": "Mahesh Sharma",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Gautam Buddha Nagar"
+    },
+    {
+      "name": "Atul Garg",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Ghaziabad"
+    },
+    {
+      "name": "Afzal Ansari",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Ghazipur"
+    },
+    {
+      "name": "Rajeev Rai",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Ghosi"
+    },
+    {
+      "name": "Kirti Vardhan Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Gonda"
+    },
+    {
+      "name": "Ravindra Shukla Alias Ravi Kishan",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Gorakhpur"
+    },
+    {
+      "name": "Ajendra Singh Lodhi",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Hamirpur"
+    },
+    {
+      "name": "Jai Prakash",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Hardoi"
+    },
+    {
+      "name": "Anoop Pradhan Valmiki",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Hathras"
+    },
+    {
+      "name": "Narayandas Ahirwar",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Jalaun"
+    },
+    {
+      "name": "Babu Singh Kushwaha",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Jaunpur"
+    },
+    {
+      "name": "Anurag Sharma",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Jhansi"
+    },
+    {
+      "name": "Iqra Choudhary",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Kairana"
+    },
+    {
+      "name": "Karan Bhushan Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Kaiserganj"
+    },
+    {
+      "name": "Akhilesh Yadav",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Kannauj"
+    },
+    {
+      "name": "Ramesh Awasthi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Kanpur"
+    },
+    {
+      "name": "Pushpendra Saroj",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Kaushambi"
+    },
+    {
+      "name": "Utkarsh Verma Madhur",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Kheri"
+    },
+    {
+      "name": "Vijay Kumar Dubey",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Kushi Nagar"
+    },
+    {
+      "name": "Daroga Prasad Saroj",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Lalganj"
+    },
+    {
+      "name": "Rajnath Singh",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Lucknow"
+    },
+    {
+      "name": "Priya Saroj",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Machhlishahr"
+    },
+    {
+      "name": "Pankaj Choudhary",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Maharajganj"
+    },
+    {
+      "name": "Dimple Yadav",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Mainpuri"
+    },
+    {
+      "name": "Hema Malini",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Mathura"
+    },
+    {
+      "name": "Arun Govil",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Meerut"
+    },
+    {
+      "name": "Anupriya Patel",
+      "party": "Apna Dal (Soneylal)",
+      "partyShort": "Apna Dal (S)",
+      "state": "Uttar Pradesh",
+      "constituency": "Mirzapur"
+    },
+    {
+      "name": "Ashok Kumar Rawat",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Misrikh"
+    },
+    {
+      "name": "R K Chaudhary",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Mohanlalganj"
+    },
+    {
+      "name": "Ruchi Vira",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Moradabad"
+    },
+    {
+      "name": "Harendra Singh Malik",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Muzaffarnagar"
+    },
+    {
+      "name": "Chandra Shekhar",
+      "party": "Azad Samaj Party (Kanshi Ram)",
+      "partyShort": "ASP (KR)",
+      "state": "Uttar Pradesh",
+      "constituency": "Nagina"
+    },
+    {
+      "name": "Praveen Patel",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Phulpur"
+    },
+    {
+      "name": "Jitin Prasada",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Pilibhit"
+    },
+    {
+      "name": "Shiv Pal Singh Patel",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Pratapgarh"
+    },
+    {
+      "name": "Rahul Gandhi",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Uttar Pradesh",
+      "constituency": "Rae Bareli"
+    },
+    {
+      "name": "Mohibbullah",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Rampur"
+    },
+    {
+      "name": "Chhotelal",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Robertsganj"
+    },
+    {
+      "name": "Imran Masood",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Uttar Pradesh",
+      "constituency": "Saharanpur"
+    },
+    {
+      "name": "Ramashankar  Vidharthi Rajbhar",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Salempur"
+    },
+    {
+      "name": "Zia Ur Rehman",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Sambhal"
+    },
+    {
+      "name": "Laxmikant Pappu Nishad",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Sant Kabir Nagar"
+    },
+    {
+      "name": "Arun Kumar Sagar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Shahjahanpur"
+    },
+    {
+      "name": "Ram Shiromani Verma",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Shrawasti"
+    },
+    {
+      "name": "Rakesh Rathor",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "Uttar Pradesh",
+      "constituency": "Sitapur"
+    },
+    {
+      "name": "Rambhual Nishad",
+      "party": "Samajwadi Party",
+      "partyShort": "SP",
+      "state": "Uttar Pradesh",
+      "constituency": "Sultanpur"
+    },
+    {
+      "name": "Swami Sachidanand Hari Sakshi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Unnao"
+    },
+    {
+      "name": "Narendra Modi",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttar Pradesh",
+      "constituency": "Varanasi"
+    },
+    {
+      "name": "Ajay Tamta",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttarakhand",
+      "constituency": "Almora"
+    },
+    {
+      "name": "Anil Baluni",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttarakhand",
+      "constituency": "Garhwal"
+    },
+    {
+      "name": "Trivendra Singh Rawat",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttarakhand",
+      "constituency": "Hardwar"
+    },
+    {
+      "name": "Ajay Bhatt",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttarakhand",
+      "constituency": "Nainital-Udhamsingh Nagar"
+    },
+    {
+      "name": "Mala Rajya Laxmi Shah",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "Uttarakhand",
+      "constituency": "Tehri Garhwal"
+    },
+    {
+      "name": "Manoj Tigga",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Alipurduars"
+    },
+    {
+      "name": "Bag Mitali",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Arambag"
+    },
+    {
+      "name": "Shatrughan Prasad Sinha",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Asansol"
+    },
+    {
+      "name": "Pathan Yusuf",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Baharampur"
+    },
+    {
+      "name": "Sukanta Majumdar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Balurghat"
+    },
+    {
+      "name": "Shantanu Thakur",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Bangaon"
+    },
+    {
+      "name": "Arup Chakraborty",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Bankura"
+    },
+    {
+      "name": "Kakoli Ghosh Dastidar",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Barasat"
+    },
+    {
+      "name": "Sharmila Sarkar",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Bardhaman Purba"
+    },
+    {
+      "name": "Azad Kirti Jha",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Bardhaman-Durgapur"
+    },
+    {
+      "name": "Partha Bhowmick",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Barrackpur"
+    },
+    {
+      "name": "Satabdi Roy",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Birbhum"
+    },
+    {
+      "name": "Saumitra Khan",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Bishnupur"
+    },
+    {
+      "name": "Asit Kumar Mal",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Bolpur"
+    },
+    {
+      "name": "Jagadish Chandra Barma Basunia",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Coochbehar"
+    },
+    {
+      "name": "Raju Bista",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Darjeeling"
+    },
+    {
+      "name": "Abhishek Banerjee",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Diamond Harbour"
+    },
+    {
+      "name": "Sougata Ray",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Dum Dum"
+    },
+    {
+      "name": "Adhikari Deepak Dev",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Ghatal"
+    },
+    {
+      "name": "Rachna Banerjee",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Hooghly"
+    },
+    {
+      "name": "Prasun Banerjee",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Howrah"
+    },
+    {
+      "name": "Sayani Ghosh",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Jadavpur"
+    },
+    {
+      "name": "Jayanta Kumar Roy",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Jalpaiguri"
+    },
+    {
+      "name": "Khalilur Rahaman",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Jangipur"
+    },
+    {
+      "name": "Pratima Mondal",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Jaynagar"
+    },
+    {
+      "name": "Kalipada Saren Kherwal",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Jhargram"
+    },
+    {
+      "name": "Adhikari Soumendu",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Kanthi"
+    },
+    {
+      "name": "Mala Roy",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Kolkata Dakshin"
+    },
+    {
+      "name": "Sudip Bandyopadhyay",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Kolkata Uttar"
+    },
+    {
+      "name": "Mahua Moitra",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Krishnanagar"
+    },
+    {
+      "name": "Isha Khan Choudhury",
+      "party": "Indian National Congress",
+      "partyShort": "INC",
+      "state": "West Bengal",
+      "constituency": "Maldaha Dakshin"
+    },
+    {
+      "name": "Khagen Murmu",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Maldaha Uttar"
+    },
+    {
+      "name": "Bapi Haldar",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Mathurapur"
+    },
+    {
+      "name": "June Maliah",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Medinipur"
+    },
+    {
+      "name": "Abu Taher Khan",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Murshidabad"
+    },
+    {
+      "name": "Jyotirmay Singh Mahato",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Purulia"
+    },
+    {
+      "name": "Kartick Chandra Paul",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Raiganj"
+    },
+    {
+      "name": "Jagannath Sarkar",
+      "party": "Bharatiya Janata Party",
+      "partyShort": "BJP",
+      "state": "West Bengal",
+      "constituency": "Ranaghat"
+    },
+    {
+      "name": "Kalyan Banerjee",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Sreerampur"
+    },
+    {
+      "name": "Sajda Ahmed",
+      "party": "All India Trinamool Congress",
+      "partyShort": "AITC",
+      "state": "West Bengal",
+      "constituency": "Uluberia"
+    }
+  ]
+}
