@@ -1,0 +1,24 @@
+{
+  "metaDatasDto": { "currentPageNumber": 1, "perPageSize": 600, "totalElements": 3, "totalPages": 1 },
+  "membersDtoList": [
+    {
+      "mpsno": 1, "initial": "Shri", "firstName": "Asha", "lastName": "Example", "mpLastFirstName": "Example, Shri Asha",
+      "mpFirstLastName": "Shri Asha Example", "gender": "Female", "partyFname": "Sample Party", "partySname": "SP",
+      "stateName": "Karnataka", "constName": "Sampleur", "presentFaddr": "1 Fake Road", "presentLaddr": "New Delhi",
+      "delhiPhone": "011-00000001", "permanentFaddr": "2 Made-up Street", "personalPhone": "9000000001",
+      "email": "asha.example@example.invalid", "phone": "080-00000001", "status": "Sitting", "dob": "01/01/1970",
+      "imageUrl": "https://sansad.in/fake.jpg"
+    },
+    {
+      "mpsno": 2, "initial": "Dr.", "firstName": "Bala", "lastName": "Specimen", "mpLastFirstName": "Specimen, Dr. Bala",
+      "mpFirstLastName": "Dr. Bala Specimen", "gender": "Male", "partyFname": "Other Party", "partySname": "OP",
+      "stateName": "Andhra Pradesh", "constName": "Testapuram (SC)", "presentFaddr": "3 Fake Road",
+      "personalPhone": "9000000002", "email": "bala@example.invalid", "status": "Sitting"
+    },
+    {
+      "mpsno": 3, "initial": "Shri", "firstName": "Chand", "lastName": "Former", "mpFirstLastName": "Shri Chand Former",
+      "partyFname": "Sample Party", "partySname": "SP", "stateName": "Karnataka", "constName": "Oldtown",
+      "personalPhone": "9000000003", "status": "Former"
+    }
+  ]
+}
