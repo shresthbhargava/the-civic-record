@@ -1,0 +1,64 @@
+import { useEffect, useState } from 'react';
+import { normalisePincode, lookupPincode, loadPincodeFile, shownAfterRebuild } from './pincode.js';
+
+const SOURCE_URL = 'https://www.data.gov.in/catalog/all-india-pincode-directory-through-webservice';
+const external = { target: '_blank', rel: 'noopener noreferrer' };
+
+// Kept outside the component, because choosing a state rebuilds the help desk
+let indexFound = false;
+let lastLookup = null;
+
+// Hidden until the site has pincode files to look in
+export default function PincodeLookup({ state, onState }) {
+  const kept = shownAfterRebuild(lastLookup, state);
+  const [ready, setReady] = useState(indexFound);
+  const [text, setText] = useState(kept?.text ?? '');
+  const [note, setNote] = useState('');
+  const [result, setResult] = useState(kept?.result ?? null);
+
+  useEffect(() => {
+    if (indexFound) return undefined;
+    let live = true;
+    loadPincodeFile('/data/pincodes/index.json')
+      .then((index) => { indexFound = Boolean(index?.rows); if (live) setReady(indexFound); })
+      .catch(() => {});
+    return () => { live = false; };
+  }, []);
+
+  if (!ready) return null;
+
+  const submit = async (e) => {
+    e.preventDefault();
+    setResult(null);
+    lastLookup = null;
+    const pin = normalisePincode(text);
+    if (!pin) { setNote('Enter the 6-digit pincode.'); return; }
+    const found = await lookupPincode(pin, loadPincodeFile);
+    if (found.status === 'unknown') { setNote("We don't have this pincode yet. Choose your state above."); return; }
+    if (found.status === 'unavailable') { setNote('Pincode data could not be loaded. Choose your state above.'); return; }
+    setNote('');
+    setResult(found);
+    lastLookup = { text, result: found };
+    if (found.states.length === 1) onState?.(found.states[0]);
+  };
+
+  return (
+    <form className="dh-pincode" onSubmit={submit}>
+      <label>
+        Or enter your pincode
+        <input value={text} onChange={(e) => setText(e.target.value)} inputMode="numeric" maxLength={7} placeholder="for example 110001" />
+      </label>
+      <button type="submit" className="dh-button">Find my district</button>
+      {note && <p className="dh-note" role="status">{note}</p>}
+      {result && (
+        <div role="status">
+          <ul className="dh-places">
+            {result.places.map((p) => <li key={`${p.state}|${p.office}`}>District: {p.district}. Post office: {p.office}.</li>)}
+          </ul>
+          {result.states.length > 1 && <p className="dh-note">This pincode covers more than one state. Choose yours above.</p>}
+          <p className="dh-note">Source: <a href={SOURCE_URL} {...external}>India Post directory</a>, updated here {result.collectedOn}.</p>
+        </div>
+      )}
+    </form>
+  );
+}

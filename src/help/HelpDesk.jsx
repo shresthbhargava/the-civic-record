@@ -7,6 +7,7 @@ import { headFor } from './heads';
 import Tracking from './Tracking';
 import CopyBox from './CopyBox';
 import IfIgnored from './IfIgnored';
+import PincodeLookup from './PincodeLookup';
 import './HelpDesk.css';
 
 const external = { target: '_blank', rel: 'noopener noreferrer' };
@@ -171,6 +172,7 @@ export default function HelpDesk({ activeState, onRegionChange }) {
           {Object.keys(STATE_OFFICERS).map((name) => <option key={name} value={name}>{name}</option>)}
         </select>
       </label>
+      <PincodeLookup state={state} onState={choose} />
 
       <form className="dh-describe" onSubmit={describe}>
         <label>
