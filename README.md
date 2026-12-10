@@ -11,6 +11,7 @@ Searching and finding who is accountable need no sign-up. Only tracking your own
 | File | Contents | Source |
 |------|----------|--------|
 | `src/data/state-officers.json` | Public grievance officer (name and post) for each state. **Collected automatically**, see below | [CPGRAMS nodal officer list](https://pgportal.gov.in/Home/NodalPgOfficersState) |
+| `public/data/delhi-mcd.json` | Delhi: each MCD colony (3,831) with its zone, and each of the 12 zones' Deputy Commissioner (post always, name where the zone page prints one). **Collected automatically** | MCD's own ["Know Your Zone" list and zone pages](https://mcdonline.nic.in/portal/zones) |
 | `public/data/districts.json` | Head of each district's administration (Collector / District Magistrate / Deputy Commissioner): post, and name where the district's site prints one. All 789 districts are listed, about 560 with a name. **Collected automatically** | Districts from the [government website directory](https://igod.gov.in/sg/district/states); names from each district's official "Who's Who" page |
 | `public/data/mps.json` | Sitting Lok Sabha members: name, party, state, constituency. **Collected automatically** | [Lok Sabha members](https://sansad.in/ls/members) |
 | `src/help/channels.js` | Official helplines and portals by state, each with the page it was read on | State and utility sites |
@@ -41,6 +42,10 @@ Every card that names a person has a "Wrong name or post? Tell us" link. It open
 Hand-kept judgements go in `scripts/collect/overrides.json`, as `{ "State": { "name": null, "reason": "why" } }`; each pull request lists every override applied.
 
 To run the collection yourself: `node scripts/collect/weekly.js` (it writes the files and `.collect/pr-body.md`).
+
+### Delhi colonies and MCD zones
+
+MCD's portal labels every colony with its zone, and each zone has a Key Contacts page. The weekly run reads both (`scripts/collect/mcd.js`), keeping only names and posts. Pincodes are not mapped to zones: there is no official list for that, and one pincode spans several zones. MCD's ward lookup was not used because it still returns pre-2022 wards. Areas under NDMC or a Cantonment Board are not in MCD's list.
 
 ### District websites
 

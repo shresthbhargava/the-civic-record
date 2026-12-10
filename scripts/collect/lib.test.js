@@ -114,3 +114,11 @@ test('a file can be written without indentation', () => {
   writeJsonIfChanged(path, { meta: {}, rows: { A: [1] } }, 'rows', { compact: true });
   assert.equal(readFileSync(path, 'utf8'), '{"meta":{},"rows":{"A":[1]}}\n');
 });
+
+test('a file with several parts is rewritten when any listed part changes', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'parts-'));
+  const path = join(dir, 'x.json');
+  assert.equal(writeJsonIfChanged(path, { meta: { d: 1 }, rows: { a: 1 }, colonies: [['x', 'y']] }, ['rows', 'colonies']), true);
+  assert.equal(writeJsonIfChanged(path, { meta: { d: 2 }, rows: { a: 1 }, colonies: [['x', 'y']] }, ['rows', 'colonies']), false);
+  assert.equal(writeJsonIfChanged(path, { meta: { d: 2 }, rows: { a: 1 }, colonies: [['x', 'z']] }, ['rows', 'colonies']), true);
+});

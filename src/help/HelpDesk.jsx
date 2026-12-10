@@ -9,6 +9,7 @@ import CopyBox from './CopyBox';
 import IfIgnored from './IfIgnored';
 import PincodeLookup from './PincodeLookup';
 import DistrictCollector from './DistrictCollector';
+import DelhiZone from './DelhiZone';
 import { DateAge, StaleWarning, ReportWrong } from './CheckedNote';
 import './HelpDesk.css';
 
@@ -218,6 +219,7 @@ export default function HelpDesk({ activeState, onRegionChange }) {
           )}
 
           {option && <Answer key={`${state}-${option.id}`} state={state} problem={problem} option={option} />}
+          {state === 'Delhi' && <DelhiZone />}
           <DistrictCollector key={state} state={state} />
           <OfficerCard state={state} />
         </>

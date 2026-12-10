@@ -82,7 +82,9 @@ export const readJson = (path) => (existsSync(path) ? JSON.parse(readFileSync(pa
 
 export function writeJsonIfChanged(path, next, compareKey = 'rows', { compact = false } = {}) {
   const current = readJson(path);
-  if (current && JSON.stringify(current[compareKey]) === JSON.stringify(next[compareKey])) return false;
+  // compareKey may list several keys, for files with more than one part that matters
+  const parts = (data) => JSON.stringify([compareKey].flat().map((k) => data?.[k]));
+  if (current && parts(current) === parts(next)) return false;
   mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, `${JSON.stringify(next, null, compact ? 0 : 2)}\n`);
   return true;
