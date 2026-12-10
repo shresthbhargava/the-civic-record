@@ -25,3 +25,11 @@ test('a card without a name says so', () => {
   const body = new URL(reportLink({ ...card, name: null })).searchParams.get('body');
   assert.match(body, /no name shown/);
 });
+
+test('an officer can ask for their name to be corrected or removed, without giving contact details', async () => {
+  const { removalLink } = await import('./report.js');
+  const url = new URL(removalLink());
+  assert.equal(url.origin + url.pathname, 'https://github.com/shresthbhargava/the-civic-record/issues/new');
+  assert.equal(url.searchParams.get('title'), 'Officer request: correct or remove my name');
+  assert.match(url.searchParams.get('body'), /Do not include phone numbers, email addresses/);
+});

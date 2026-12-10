@@ -9,6 +9,7 @@ import CopyBox from './CopyBox';
 import IfIgnored from './IfIgnored';
 import PincodeLookup from './PincodeLookup';
 import DistrictCollector from './DistrictCollector';
+import AboutInfo from './AboutInfo';
 import DelhiZone from './DelhiZone';
 import { DateAge, StaleWarning, ReportWrong } from './CheckedNote';
 import './HelpDesk.css';
@@ -233,6 +234,7 @@ export default function HelpDesk({ activeState, onRegionChange }) {
         office={option && !option.general ? option.body : ''}
         limitHours={option?.time?.hours ?? null}
       />
+      <AboutInfo />
     </section>
   );
 }
