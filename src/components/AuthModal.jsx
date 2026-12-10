@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Modal from './Modal';
 import { useAuth } from '../auth/useAuth';
-import './Modal.css';
+import './RtiModal.css';
 
 export default function AuthModal({ onClose }) {
   const { register, login } = useAuth();

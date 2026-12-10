@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import India from '@svg-maps/india';
 
-export default function IndiaMap({ onStateSelect, activeState }) {
+export default function IndiaMap({ onStateSelect }) {
   const [hoveredState, setHoveredState] = useState(null);
 
   // Apply a 3D fold perspective wrapper
@@ -10,7 +10,7 @@ export default function IndiaMap({ onStateSelect, activeState }) {
       position: 'relative', 
       width: '100%', 
       maxWidth: '650px', 
-      margin: '8px auto',
+      margin: '40px auto',
       perspective: '1200px' // For the 3D map fold
     }}>
       <div style={{
@@ -44,7 +44,7 @@ export default function IndiaMap({ onStateSelect, activeState }) {
           style={{ position: 'relative', zIndex: 10 }}
         >
           {India.locations.map(location => {
-            const isHovered = hoveredState === location.name || activeState === location.name;
+            const isHovered = hoveredState === location.name;
 
             return (
               <path
@@ -70,14 +70,14 @@ export default function IndiaMap({ onStateSelect, activeState }) {
       </div>
       
       {/* Dynamic Label positioned absolutely below */}
-      <div style={{ textAlign: 'center', minHeight: '40px', marginTop: '20px' }}>
+      <div style={{ textAlign: 'center', minHeight: '40px', marginTop: '32px' }}>
         {hoveredState ? (
-          <h3 style={{ fontFamily: 'Playfair Display SC', fontSize: '1.6rem', color: 'var(--text-primary)' }}>
+          <h3 style={{ fontFamily: 'Playfair Display SC', fontSize: '2.5rem', color: 'var(--text-primary)' }}>
             {hoveredState}
           </h3>
         ) : (
           <p style={{ fontFamily: 'Lora', fontStyle: 'italic', color: 'var(--text-secondary)' }}>
-            {activeState ? `${activeState} is chosen. Click another region to change.` : 'Click your state or union territory.'}
+            Map of the Dominion of India. Click a region to view dispatches.
           </p>
         )}
       </div>
