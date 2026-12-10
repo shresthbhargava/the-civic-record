@@ -1,0 +1,5 @@
+{"IsSuccess":true,"StatusCode":200,"Data":{"TotalRecords":3,"Data":[
+ {"OfficerName":"Mr. Sample Divisional (IAS)","DesignationName":"DIVISIONAL  COMMISSIONER","MobileNo":"9000000001","Email":"x@example.invalid","DateOfBirth":"1980-01-01","HomeTown":"Faketown"},
+ {"OfficerName":"Mr. Ravi Example (IAS) ","DesignationName":"DISTRICT COLLECTOR","MobileNo":"9000000002","Email":"dm@example.invalid","DateOfBirth":"1985-02-02","HomeTown":"Testpur","Address":"Collectorate"},
+ {"OfficerName":"Ms. Addl Example","DesignationName":"ADDITIONAL DISTRICT COLLECTOR","MobileNo":"9000000003"}
+]}}

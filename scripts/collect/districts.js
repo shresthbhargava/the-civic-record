@@ -3,20 +3,13 @@
 // from each district's official website, from its "Who's Who" page, at an address kept in the reviewed
 // list district-sites.json: the weekly run never guesses a website. Only the name and the designation
 // are read; the email, address and phone columns never are.
-import {
-  SITE_STATES, fetchOfficial, siteStateName, isTitleLike, hasContactDetail, readJson, writeJsonIfChanged, longDate, htmlText,
-} from './lib.js';
+import { SITE_STATES, fetchOfficial, siteStateName, readJson, writeJsonIfChanged, longDate, htmlText } from './lib.js';
+import { isHead, tidyHead } from './heads.js';
+import { readStateLists, districtKey } from './state-lists.js';
 
 export const DIRECTORY_URL = 'https://igod.gov.in/sg/district/states';
 export const GENERIC_POST = 'District Collector / District Magistrate';
 const SITES = new URL('./district-sites.json', import.meta.url);
-
-// Designations that mean the district's head, and ones that only look like it
-// (\b after each, so the office "Collectorate" is not the Collector)
-const HEAD = /^(dm|district magistrate|collector|district collector|deputy commissioner|dc)\b/i;
-// Words that mean a name cell holds a post, misspellings included
-const POST_WORDS = /\b(district|collector|magistrate|majistrate|commissioner)\b/i;
-const NOT_HEAD =/(additional|addl|add'l|\badm\b|sub[- ]?divisional|joint|assistant)/i;
 
 export function parseDistrictList(html) {
   const total = Number(html.match(/(\d+)\s*Results/)?.[1] ?? NaN);
@@ -27,7 +20,6 @@ export function parseDistrictList(html) {
 export function parseWhosWho(html) {
   const title = htmlText(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? '');
   if (!/who['’]?s who/i.test(title)) throw new Error(`not a Who's Who page (title: "${title.slice(0, 60)}")`);
-  const isHead = (text) => HEAD.test(text) && !NOT_HEAD.test(text);
   for (const [, table] of html.matchAll(/<table[^>]*>([\s\S]*?)<\/table>/g)) {
     // Columns come from the table's own headings where it has them
     const headings = [...table.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => htmlText(m[1]).toLowerCase());
@@ -47,11 +39,7 @@ export function parseWhosWho(html) {
         if (k < 1) continue;
         [name, post] = [cells[k - 1], cells[k]];
       }
-      // Some sites repeat the post inside the name cell: keep only what comes before it
-      name = name.split(/,\s*(?=district|collector|deputy commissioner|dm\b)/i)[0].replace(/[\s,;]+$/, '');
-      if (hasContactDetail(`${name} ${post}`)) return null;
-      if (!name || isTitleLike(name, post) || HEAD.test(name) || POST_WORDS.test(name)) name = null;
-      return { name, post };
+      return tidyHead(name, post);
     }
   }
   return null;
@@ -102,6 +90,7 @@ export async function listDistricts(fetchImpl = fetch) {
 
 export async function collectDistricts({
   fetchImpl = fetch, today = new Date(), path = 'public/data/districts.json', sitesPath = SITES, concurrency = 8,
+  stateLists = readStateLists,
 } = {}) {
   const before = readJson(path);
   const old = before?.rows ?? {};
@@ -134,6 +123,21 @@ export async function collectDistricts({
       }
     };
     await Promise.all(Array.from({ length: concurrency }, work));
+
+    // States published together on one official list: those names take precedence over district pages
+    const lists = await stateLists({ fetchImpl });
+    for (const { state, error } of lists.failed) {
+      flagged.push(`${state}: the state-wide list could not be read (${error}); last good names kept`);
+      for (const key of Object.keys(rows)) if (rows[key].state === state && old[key]?.name) rows[key] = old[key];
+    }
+    for (const [state, heads] of Object.entries(lists.found)) {
+      for (const key of Object.keys(rows)) {
+        if (rows[key].state !== state) continue;
+        const head = heads[districtKey(rows[key].district)];
+        if (head) rows[key] = { ...rows[key], ...head };
+        else if (old[key]?.name) rows[key] = old[key]; // missing from this week's list: keep the last good name
+      }
+    }
     if (unreadable.length) flagged.push(`${unreadable.length} district site(s) could not be read; last good entries kept: ${unreadable.sort().join('; ')}`);
 
     const namedBefore = Object.values(old).filter((r) => r.name).length;

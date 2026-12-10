@@ -78,6 +78,8 @@ test('districts of the merged territory go to the site\'s two territories', () =
   assert.equal(siteStateForDistrict('Andaman And Nicobar Islands', 'South Andaman'), 'Andaman and Nicobar Islands');
 });
 
+const noLists = async () => ({ found: {}, failed: [] });
+
 // A pretend internet: the directory, and the district sites in the reviewed list
 function web(overrides = {}) {
   const pages = {
@@ -106,7 +108,7 @@ function setup(saved) {
 
 test('every district is listed, with a name where its site gives one', async () => {
   const { path, sitesPath } = setup();
-  const result = await collectDistricts({ fetchImpl: web(), today, path, sitesPath, concurrency: 2 });
+  const result = await collectDistricts({ fetchImpl: web(), today, path, sitesPath, concurrency: 2, stateLists: noLists });
   assert.equal(result.changed, true);
   const { rows, meta } = JSON.parse(readFileSync(path, 'utf8'));
   assert.equal(meta.collectedOn, '9 December 2026');
@@ -115,10 +117,39 @@ test('every district is listed, with a name where its site gives one', async () 
   assert.deepEqual(rows['Fakenagar, Uttar Pradesh'], { state: 'Uttar Pradesh', district: 'Fakenagar', post: GENERIC_POST, name: null, source: null });
 });
 
+test('names from a state-wide official list fill that state\'s districts', async () => {
+  const { path, sitesPath } = setup();
+  const stateLists = async () => ({
+    found: { 'Uttar Pradesh': { fakenagar: { name: 'Shri Listed Person', post: 'District Magistrate', source: 'https://up.gov.in/list' } } },
+    failed: [],
+  });
+  await collectDistricts({ fetchImpl: web(), today, path, sitesPath, stateLists });
+  assert.deepEqual(JSON.parse(readFileSync(path, 'utf8')).rows['Fakenagar, Uttar Pradesh'], {
+    state: 'Uttar Pradesh', district: 'Fakenagar', post: 'District Magistrate', name: 'Shri Listed Person', source: 'https://up.gov.in/list',
+  });
+});
+
+test('when a state-wide list cannot be read, that state keeps its last good names', async () => {
+  const kept = { state: 'Uttar Pradesh', district: 'Fakenagar', post: 'DM', name: 'Old Listed', source: 'https://up.gov.in/list' };
+  const { path, sitesPath } = setup({ meta: {}, rows: { 'Fakenagar, Uttar Pradesh': kept } });
+  const stateLists = async () => ({ found: {}, failed: [{ state: 'Uttar Pradesh', error: 'answered 503' }] });
+  const result = await collectDistricts({ fetchImpl: web(), today, path, sitesPath, stateLists });
+  assert.deepEqual(JSON.parse(readFileSync(path, 'utf8')).rows['Fakenagar, Uttar Pradesh'], kept);
+  assert.ok(result.flagged.some((f) => /Uttar Pradesh.*503/.test(f)));
+});
+
+test('a district missing from its state-wide list keeps its last good name', async () => {
+  const kept = { state: 'Uttar Pradesh', district: 'Fakenagar', post: 'DM', name: 'Old Listed', source: 'https://up.gov.in/list' };
+  const { path, sitesPath } = setup({ meta: {}, rows: { 'Fakenagar, Uttar Pradesh': kept } });
+  const stateLists = async () => ({ found: { 'Uttar Pradesh': { sampleganj: { name: 'X Y', post: 'DM', source: 's' } } }, failed: [] });
+  await collectDistricts({ fetchImpl: web(), today, path, sitesPath, stateLists });
+  assert.deepEqual(JSON.parse(readFileSync(path, 'utf8')).rows['Fakenagar, Uttar Pradesh'], kept);
+});
+
 test('a district site that cannot be read keeps its last good entry and is flagged', async () => {
   const kept = { state: 'Uttar Pradesh', district: 'Testpur', post: 'DM Testpur', name: 'Old Name', source: 'https://testpur.nic.in/whos-who/' };
   const { path, sitesPath } = setup({ meta: {}, rows: { 'Testpur, Uttar Pradesh': kept } });
-  const result = await collectDistricts({ fetchImpl: web({ 'https://testpur.nic.in/whos-who/': null }), today, path, sitesPath, concurrency: 2 });
+  const result = await collectDistricts({ fetchImpl: web({ 'https://testpur.nic.in/whos-who/': null }), today, path, sitesPath, concurrency: 2, stateLists: noLists });
   assert.deepEqual(JSON.parse(readFileSync(path, 'utf8')).rows['Testpur, Uttar Pradesh'], kept);
   assert.ok(result.flagged.some((f) => f.includes('Testpur')));
 });
@@ -126,7 +157,7 @@ test('a district site that cannot be read keeps its last good entry and is flagg
 test('an unreachable directory leaves the saved file untouched', async () => {
   const { path, sitesPath } = setup({ meta: {}, rows: { A: {} } });
   const before = readFileSync(path, 'utf8');
-  const result = await collectDistricts({ fetchImpl: web({ 'https://igod.gov.in/sg/district/states': null }), today, path, sitesPath });
+  const result = await collectDistricts({ fetchImpl: web({ 'https://igod.gov.in/sg/district/states': null }), today, path, sitesPath, stateLists: noLists });
   assert.match(result.failed, /404/);
   assert.equal(readFileSync(path, 'utf8'), before);
 });
@@ -137,7 +168,7 @@ test('losing most names at once is refused', async () => {
   const { path, sitesPath } = setup(saved);
   writeFileSync(sitesPath, '{}');
   const before = readFileSync(path, 'utf8');
-  const result = await collectDistricts({ fetchImpl: web(), today, path, sitesPath });
+  const result = await collectDistricts({ fetchImpl: web(), today, path, sitesPath, stateLists: noLists });
   assert.match(result.failed, /names/);
   assert.equal(readFileSync(path, 'utf8'), before);
 });

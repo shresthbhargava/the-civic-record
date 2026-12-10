@@ -11,7 +11,7 @@ Searching and finding who is accountable need no sign-up. Only tracking your own
 | File | Contents | Source |
 |------|----------|--------|
 | `src/data/state-officers.json` | Public grievance officer (name and post) for each state. **Collected automatically**, see below | [CPGRAMS nodal officer list](https://pgportal.gov.in/Home/NodalPgOfficersState) |
-| `public/data/districts.json` | Head of each district's administration (Collector / District Magistrate / Deputy Commissioner): post, and name where the district's site prints one. All 789 districts are listed, about 450 with a name. **Collected automatically** | Districts from the [government website directory](https://igod.gov.in/sg/district/states); names from each district's official "Who's Who" page |
+| `public/data/districts.json` | Head of each district's administration (Collector / District Magistrate / Deputy Commissioner): post, and name where the district's site prints one. All 789 districts are listed, about 560 with a name. **Collected automatically** | Districts from the [government website directory](https://igod.gov.in/sg/district/states); names from each district's official "Who's Who" page |
 | `public/data/mps.json` | Sitting Lok Sabha members: name, party, state, constituency. **Collected automatically** | [Lok Sabha members](https://sansad.in/ls/members) |
 | `src/help/channels.js` | Official helplines and portals by state, each with the page it was read on | State and utility sites |
 | `src/help/data.js` | Detailed Delhi channels | Delhi agency sites |
@@ -46,7 +46,7 @@ To run the collection yourself: `node scripts/collect/weekly.js` (it writes the 
 
 The weekly run reads only the district websites listed in `scripts/collect/district-sites.json`; it never guesses an address. To look for websites of districts not yet listed (new districts, or ones whose site moved), run `node scripts/collect/find-district-sites.js` from a computer in India. It tries the usual official address patterns and adds an address only when that page shows a Collector with a name. Check the additions with `git diff` before committing.
 
-Districts in Rajasthan, Odisha, Assam and Delhi have no names yet: their sites use a different page layout, which needs its own reader.
+Delhi, Odisha, Rajasthan and Assam publish their district heads together, so they are read from one official source each (`scripts/collect/state-lists.js`): the Delhi Revenue Department list, the Odisha state portal, the API behind Rajasthan's district websites (codes in `rajasthan-codes.json`) and the District Commissioner card on Assam's district home pages (addresses in `assam-sites.json`).
 
 ### Pincodes
 

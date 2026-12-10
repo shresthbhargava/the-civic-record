@@ -1,0 +1,162 @@
+{
+  "Ajmer": {
+    "site": "ajmer",
+    "code": 22
+  },
+  "Alwar": {
+    "site": "alwar",
+    "code": 23
+  },
+  "Balotra": {
+    "site": "balotra",
+    "code": 1274
+  },
+  "Banswara": {
+    "site": "banswara",
+    "code": 24
+  },
+  "Baran": {
+    "site": "baran",
+    "code": 25
+  },
+  "Barmer": {
+    "site": "barmer",
+    "code": 26
+  },
+  "Beawar": {
+    "site": "beawar",
+    "code": 1275
+  },
+  "Bharatpur": {
+    "site": "bharatpur",
+    "code": 27
+  },
+  "Bhilwara": {
+    "site": "bhilwara",
+    "code": 28
+  },
+  "Bikaner": {
+    "site": "bikaner",
+    "code": 29
+  },
+  "Bundi": {
+    "site": "bundi",
+    "code": 30
+  },
+  "Chittorgarh": {
+    "site": "chittorgarh",
+    "code": 31
+  },
+  "Churu": {
+    "site": "churu",
+    "code": 32
+  },
+  "Dausa": {
+    "site": "dausa",
+    "code": 33
+  },
+  "Deeg": {
+    "site": "deeg",
+    "code": 1276
+  },
+  "Dholpur": {
+    "site": "dholpur",
+    "code": 34
+  },
+  "Dungarpur": {
+    "site": "dungarpur",
+    "code": 35
+  },
+  "Ganganagar": {
+    "site": "sriganganagar",
+    "code": 51
+  },
+  "Hanumangarh": {
+    "site": "hanumangarh",
+    "code": 36
+  },
+  "Jaipur": {
+    "site": "jaipur",
+    "code": 37
+  },
+  "Jaisalmer": {
+    "site": "jaisalmer",
+    "code": 38
+  },
+  "Jalore": {
+    "site": "jalore",
+    "code": 39
+  },
+  "Jhalawar": {
+    "site": "jhalawar",
+    "code": 40
+  },
+  "Jhunjhunu": {
+    "site": "jhunjhunu",
+    "code": 41
+  },
+  "Jodhpur": {
+    "site": "jodhpur",
+    "code": 42
+  },
+  "Karauli": {
+    "site": "karauli",
+    "code": 43
+  },
+  "Khairthal-Tijara": {
+    "site": "khairthaltijara",
+    "code": 1283
+  },
+  "Kota": {
+    "site": "kota",
+    "code": 44
+  },
+  "Kotputli-Behror": {
+    "site": "kotputlibehror",
+    "code": 1282
+  },
+  "Nagaur": {
+    "site": "nagaur",
+    "code": 45
+  },
+  "Pali": {
+    "site": "pali",
+    "code": 46
+  },
+  "Phalodi": {
+    "site": "phalodi",
+    "code": 1285
+  },
+  "Pratapgarh": {
+    "site": "pratapgarh",
+    "code": 47
+  },
+  "Rajsamand": {
+    "site": "rajsamand",
+    "code": 48
+  },
+  "Salumbar": {
+    "site": "salumber",
+    "code": 1286
+  },
+  "Sawai Madhopur": {
+    "site": "sawaimadhopur",
+    "code": 52
+  },
+  "Sikar": {
+    "site": "sikar",
+    "code": 49
+  },
+  "Sirohi": {
+    "site": "sirohi",
+    "code": 50
+  },
+  "Tonk": {
+    "site": "tonk",
+    "code": 194
+  },
+  "Udaipur": {
+    "site": "udaipur",
+    "code": 54
+  }
+}

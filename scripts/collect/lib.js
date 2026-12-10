@@ -18,13 +18,16 @@ const ALLOWED_HOSTS = ['gov.in', 'nic.in', 'sansad.in'];
 const SPAM = /\b(casino|slot ?gacor|gacor|judi|togel|sbobet|situs slot|maxwin|rtp slot|online betting)\b/i;
 
 // spamCheck: off for structured data, where a real place name ("Judi") could match a spam word
-export async function fetchOfficial(url, { fetchImpl = fetch, timeoutMs = 30000, spamCheck = true } = {}) {
+// postJson: for official APIs that are asked with a JSON body
+export async function fetchOfficial(url, { fetchImpl = fetch, timeoutMs = 30000, spamCheck = true, postJson } = {}) {
   const { hostname } = new URL(url);
   if (!ALLOWED_HOSTS.some((h) => hostname === h || hostname.endsWith(`.${h}`))) {
     throw new Error(`${hostname} is not allowed as a source`);
   }
+  const headers = { 'User-Agent': 'TheCivicRecord-data-check (+https://the-civic-record.vercel.app)' };
   const response = await fetchImpl(url, {
-    headers: { 'User-Agent': 'TheCivicRecord-data-check (+https://the-civic-record.vercel.app)' },
+    headers: postJson ? { ...headers, 'Content-Type': 'application/json' } : headers,
+    ...(postJson && { method: 'POST', body: JSON.stringify(postJson) }),
     signal: AbortSignal.timeout(timeoutMs),
   });
   if (!response.ok) throw new Error(`${url} answered ${response.status}`);
