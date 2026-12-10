@@ -1,10 +1,5 @@
-import { lazy, Suspense, useState, useEffect, useRef } from 'react'
-import Ticker from './components/Ticker'
+import { lazy, Suspense, useState, useEffect } from 'react'
 import Hero from './components/Hero'
-import AccountabilitySearch from './components/AccountabilitySearch'
-import StateFinancialHealth from './components/StateFinancialHealth'
-import ProjectTracker from './components/ProjectTracker'
-import CivicFeed from './components/CivicFeed'
 import HelpDesk from './help/HelpDesk'
 import { useAuth } from './auth/useAuth'
 import { API_BASE } from './config'
@@ -19,21 +14,12 @@ function App() {
   const [activeState, setActiveState] = useState(null);
   const [lang, setLang] = useState('en');
   const [pageTurn, setPageTurn] = useState(false);
-  const [searchEvent, setSearchEvent] = useState(null);
-  const [backendSlow, setBackendSlow] = useState(false);
   const [showAuth, setShowAuth] = useState(false);
   const { user, logout } = useAuth();
-  const accountabilityRef = useRef(null);
 
-  // A sleeping server can take a while. The page shows at once and says so if it is slow.
+  // Only tracking needs the server. Waking the free server now means it is ready when someone signs in.
   useEffect(() => {
-    const timer = setTimeout(() => setBackendSlow(true), 3000);
-    const done = () => {
-      clearTimeout(timer);
-      setBackendSlow(false);
-    };
-    fetch(`${API_BASE}/api/v1/status`).then(done).catch(done);
-    return () => clearTimeout(timer);
+    fetch(`${API_BASE}/api/v1/status`).catch(() => {});
   }, []);
 
   // Ink trail: at most one dot per frame, however fast the mouse reports
@@ -99,76 +85,32 @@ function App() {
 
   return (
     <div className="app-container">
-      {/* Top Utility Strip */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', padding: '8px 24px', borderBottom: '2px solid var(--border-color)', fontSize: '0.85rem', fontFamily: 'Lora', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
-        <div className="lang-switcher">
-          <button onClick={() => setLang('en')} className="ink-bleed-hover" style={{ fontWeight: lang === 'en' ? 'bold' : 'normal', background: 'none', border: 'none', marginRight: '12px', cursor: 'var(--cursor-stamp)' }}>English</button>
-          <button onClick={() => setLang('hi')} className="hindi-text ink-bleed-hover" style={{ fontWeight: lang === 'hi' ? 'bold' : 'normal', background: 'none', border: 'none', marginRight: '12px', cursor: 'var(--cursor-stamp)' }}>हिंदी</button>
-          <button onClick={() => setLang('mr')} className="hindi-text ink-bleed-hover" style={{ fontWeight: lang === 'mr' ? 'bold' : 'normal', background: 'none', border: 'none', marginRight: '12px', cursor: 'var(--cursor-stamp)' }}>मराठी</button>
-          <button onClick={() => setLang('bn')} className="hindi-text ink-bleed-hover" style={{ fontWeight: lang === 'bn' ? 'bold' : 'normal', background: 'none', border: 'none', marginRight: '12px', cursor: 'var(--cursor-stamp)' }}>বাংলা</button>
-          <button onClick={() => setLang('ta')} className="hindi-text ink-bleed-hover" style={{ fontWeight: lang === 'ta' ? 'bold' : 'normal', background: 'none', border: 'none', cursor: 'var(--cursor-stamp)' }}>தமிழ்</button>
-        </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '16px', fontFamily: 'Playfair Display SC', fontWeight: 'bold' }}>
-          <button 
-            className="ink-bleed-hover"
-            style={{ 
-              background: 'transparent', 
-              border: '1px solid var(--text-primary)', 
-              color: 'var(--text-primary)',
-              fontFamily: 'Playfair Display SC',
-              textTransform: 'uppercase',
-              fontSize: '0.75rem',
-              padding: '4px 12px',
-              cursor: 'var(--cursor-stamp)'
-            }}
-            onClick={user ? logout : () => setShowAuth(true)}
-          >
-            {user ? 'Sign out' : 'Sign in'}
-          </button>
-          <span>Vol. 1 &bull; 1947 Edition</span>
-        </div>
+      {/* Top utility strip */}
+      <div style={{ display: 'flex', justifyContent: 'flex-end', padding: '8px 24px', borderBottom: '2px solid var(--border-color)' }}>
+        <button
+          className="ink-bleed-hover"
+          style={{
+            background: 'transparent',
+            border: '1px solid var(--text-primary)',
+            color: 'var(--text-primary)',
+            fontFamily: 'Playfair Display SC',
+            textTransform: 'uppercase',
+            fontSize: '0.75rem',
+            padding: '4px 12px',
+            cursor: 'var(--cursor-stamp)'
+          }}
+          onClick={user ? logout : () => setShowAuth(true)}
+        >
+          {user ? 'Sign out' : 'Sign in'}
+        </button>
       </div>
-
-      {backendSlow && (
-        <p role="status" style={{ textAlign: 'center', padding: '8px', fontStyle: 'italic' }}>
-          The server is waking up. Records will appear in a moment.
-        </p>
-      )}
-
-      <Ticker />
 
       {/* Page Turn Wrapper */}
       <div className={`page-container ${pageTurn ? 'page-turn-exit' : 'page-turn-enter'}`}>
         <div className="container" style={{ paddingTop: '24px' }}>
-          <Hero
-            activeState={activeState}
-            onStateSelect={handleStateSelect}
-            lang={lang}
-            onSearch={(query) => {
-              setSearchEvent({ query, timestamp: Date.now() });
-              setTimeout(() => {
-                accountabilityRef.current?.scrollIntoView({ behavior: 'smooth' });
-              }, 100);
-            }}
-          >
+          <Hero activeState={activeState} onStateSelect={handleStateSelect} lang={lang}>
             <HelpDesk key={activeState ?? 'none'} activeState={activeState} onRegionChange={handleRegionName} />
           </Hero>
-
-          <div ref={accountabilityRef} style={{ borderTop: '4px solid var(--border-color)', marginTop: '48px', paddingTop: '48px' }}>
-            <AccountabilitySearch activeState={activeState} lang={lang} searchEvent={searchEvent} />
-          </div>
-
-          <div style={{ borderTop: '1px solid var(--border-color)', marginTop: '48px', paddingTop: '48px' }}>
-            <StateFinancialHealth activeState={activeState} lang={lang} />
-          </div>
-
-          <div style={{ borderTop: '2px solid var(--border-color)', marginTop: '48px', paddingTop: '48px' }}>
-            <ProjectTracker activeState={activeState} lang={lang} />
-          </div>
-
-          <div style={{ borderTop: '4px solid var(--border-color)', marginTop: '48px', paddingTop: '48px' }}>
-            <CivicFeed activeState={activeState} lang={lang} />
-          </div>
         </div>
 
         <footer style={{

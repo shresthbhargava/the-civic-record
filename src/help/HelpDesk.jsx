@@ -181,7 +181,7 @@ export default function HelpDesk({ activeState, onRegionChange }) {
       <label className="dh-state">
         Your state or union territory
         <select value={state} onChange={(e) => choose(e.target.value)}>
-          <option value="">Choose, or click the map below</option>
+          <option value="">Choose, or click the map</option>
           {Object.keys(STATE_OFFICERS).map((name) => <option key={name} value={name}>{name}</option>)}
         </select>
       </label>
