@@ -22,6 +22,7 @@
 .dh-steps { padding-left: 20px; }
 .dh-tracked li { border-left: 4px solid var(--border-color); padding: 6px 10px; margin: 10px 0; }
 .dh-tracked li.dh-overdue { border-color: var(--accent-red); }
+.dh-tracked li.dh-resolved { border-color: var(--accent-green, #2e7d32); }
 .dh-error { color: var(--accent-red); width: 100%; }
 .dh-link { background: none; border: none; text-decoration: underline; font: inherit; font-size: 0.85rem; color: var(--text-primary); }
 .dh-source { font-size: 0.8rem; }

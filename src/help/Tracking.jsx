@@ -4,6 +4,7 @@ import { useAuth } from '../auth/useAuth';
 import { followUp, rtiText } from './logic';
 import CopyBox from './CopyBox';
 import IfIgnored from './IfIgnored';
+import { outcomeText } from './outcomes';
 import SmallSignUp from './SmallSignUp';
 
 const today = () => new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD in local time
@@ -23,6 +24,8 @@ export default function Tracking({ state, problem, office, limitHours }) {
   const setError = (message) => setProblemSeen({ token, message });
   // Never show one account's list to the next
   const complaints = loaded.token === token ? loaded.list : [];
+  const [outcome, setOutcome] = useState({ state: null, totals: null });
+  const totals = outcome.state === state ? outcome.totals : null;
 
   const fail = (err) => {
     if (err.status === 401) logout();
@@ -43,6 +46,16 @@ export default function Tracking({ state, problem, office, limitHours }) {
       current = false;
     };
   }, [token]);
+
+  // Totals need no account; a backend that is asleep or down just means no line
+  useEffect(() => {
+    if (!state) return undefined;
+    const controller = new AbortController();
+    apiFetch(`/api/v1/outcomes?state=${encodeURIComponent(state)}`, { signal: controller.signal })
+      .then((data) => setOutcome({ state, totals: data }))
+      .catch(() => {});
+    return () => controller.abort();
+  }, [state]);
 
   const save = async (e) => {
     e.preventDefault();
@@ -73,12 +86,28 @@ export default function Tracking({ state, problem, office, limitHours }) {
     }
   };
 
+  const markResolved = async (id, resolvedOn) => {
+    setError('');
+    try {
+      const saved = await apiFetch(`${PATH}/${id}`, { method: 'PATCH', token, body: { resolvedOn } });
+      setLoaded({ token, list: complaints.map((c) => (c.id === id ? saved : c)) });
+    } catch (err) {
+      fail(err);
+    }
+  };
+
   const now = today();
   const ready = state && problem;
 
   return (
     <div className="dh-tracked">
       <h3>Track a complaint you have made</h3>
+      {totals && (
+        <p className="dh-note">
+          {outcomeText(totals)} Counted from complaints people track on this site and mark resolved
+          themselves: not official figures, and not about any one officer.
+        </p>
+      )}
       {!token && (
         <>
           <p className="dh-note">Only tracking needs an account: an email and a password.</p>
@@ -99,7 +128,9 @@ export default function Tracking({ state, problem, office, limitHours }) {
 
       <ul>
         {complaints.map((complaint) => {
-          const status = followUp({ filedOn: complaint.filedOn, hours: complaint.limitHours }, now);
+          const status = complaint.resolvedOn
+            ? { state: 'resolved' }
+            : followUp({ filedOn: complaint.filedOn, hours: complaint.limitHours }, now);
           return (
             <li key={complaint.id} className={`dh-${status.state}`}>
               <strong>{complaint.problem}</strong>, {complaint.body} ({complaint.state}), ref {complaint.reference}, {complaint.filedOn}
@@ -107,9 +138,15 @@ export default function Tracking({ state, problem, office, limitHours }) {
                 {status.state === 'overdue' && `Overdue: the limit ended on ${status.due}. Escalate now.`}
                 {status.state === 'waiting' && `Within the limit until ${status.due}.`}
                 {status.state === 'no-limit' && `${status.days} day(s) so far. No published limit.`}
+                {status.state === 'resolved' && `Resolved on ${complaint.resolvedOn}.`}
               </div>
-              <CopyBox label="RTI application draft" text={rtiText(complaint)} />
-              {status.state !== 'waiting' && <IfIgnored state={complaint.state} />}
+              {status.state !== 'resolved' && <CopyBox label="RTI application draft" text={rtiText(complaint)} />}
+              {status.state !== 'waiting' && status.state !== 'resolved' && <IfIgnored state={complaint.state} />}
+              {status.state === 'resolved' ? (
+                <button type="button" className="dh-button" onClick={() => markResolved(complaint.id, null)}>Reopen</button>
+              ) : (
+                <button type="button" className="dh-button" onClick={() => markResolved(complaint.id, now)}>Mark resolved today</button>
+              )}{' '}
               <button type="button" className="dh-button" onClick={() => remove(complaint.id)}>Remove</button>
             </li>
           );
