@@ -9,10 +9,10 @@ test('totals read as plain counts with the median when there is one', () => {
   );
 });
 
-test('the median is left out when too few are resolved', () => {
+test('only the tracked count shows until enough different people have marked one resolved', () => {
   assert.equal(
-    outcomeText({ state: 'Goa', tracked: 6, resolved: 1, minimum: 5 }),
-    'Goa: 6 complaints tracked here, 1 marked resolved.',
+    outcomeText({ state: 'Goa', tracked: 6, minimum: 5 }),
+    'Goa: 6 complaints tracked here.',
   );
 });
 
@@ -26,7 +26,7 @@ test('one complaint and one day read in the singular', () => {
 test('below the minimum it says so instead of showing numbers', () => {
   assert.equal(
     outcomeText({ state: 'Sikkim', minimum: 5 }),
-    'Sikkim: fewer than 5 complaints tracked here so far, so no totals yet.',
+    'Sikkim: fewer than 5 people have tracked a complaint here so far, so no totals yet.',
   );
 });
 

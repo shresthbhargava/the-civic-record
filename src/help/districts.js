@@ -8,6 +8,10 @@ export const districtsIn = (data, state) => Object.values(data?.rows ?? {})
 let loading = null;
 /** The site's own district file, loaded once when a state is chosen */
 export function loadDistricts() {
-  loading ??= fetch('/data/districts.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  loading ??= fetch('/data/districts.json').then((r) => (r.ok ? r.json() : null)).catch(() => null)
+    .then((data) => {
+      if (!data) loading = null; // a failed download is tried again next time
+      return data;
+    });
   return loading;
 }

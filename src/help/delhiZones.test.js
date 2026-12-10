@@ -38,3 +38,19 @@ test('a zone without a saved head still has its post', () => {
   assert.equal(zoneHead(data, 'Karol Bagh').name, 'Ms. Sample');
   assert.deepEqual(zoneHead(data, 'West'), { zone: 'West', post: 'Deputy Commissioner, West Zone', name: null });
 });
+
+test('a failed MCD download is tried again next time instead of being remembered', async () => {
+  const { loadMcd } = await import('./delhiZones.js');
+  const real = globalThis.fetch;
+  let calls = 0;
+  globalThis.fetch = async () => {
+    calls += 1;
+    return calls === 1 ? { ok: false } : { ok: true, json: async () => ({ rows: {}, colonies: [] }) };
+  };
+  try {
+    assert.equal(await loadMcd(), null);
+    assert.deepEqual(await loadMcd(), { rows: {}, colonies: [] });
+  } finally {
+    globalThis.fetch = real;
+  }
+});

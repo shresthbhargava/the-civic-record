@@ -4,8 +4,8 @@ import { isTitleLike, hasContactDetail } from './lib.js';
 // (\b after each, so the office "Collectorate" is not the Collector)
 const HEAD = /^(dm|district magistrate|collector|district collector|deputy commissioner|district commissioner|dc)\b/i;
 const NOT_HEAD = /(additional|addl|add'l|\badm\b|sub[- ]?divisional|joint|assistant)/i;
-// Words that mean a name cell holds a post, misspellings included
-const POST_WORDS = /\b(district|collector|magistrate|majistrate|commissioner)\b/i;
+// Words that mean a name cell holds a post or an office, misspellings included
+const POST_WORDS = /\b(district|collector|magistrate|majistrate|commissioner|department|office|directorate|government|govt)\b/i;
 
 export const isHead = (text) => HEAD.test(text) && !NOT_HEAD.test(text);
 

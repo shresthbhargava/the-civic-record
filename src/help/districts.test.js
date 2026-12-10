@@ -16,3 +16,20 @@ test('a state with no districts in the file gives an empty list', () => {
   assert.deepEqual(districtsIn(data, 'Goa'), []);
   assert.deepEqual(districtsIn(null, 'Goa'), []);
 });
+
+test('a failed download is tried again next time instead of being remembered', async () => {
+  const { loadDistricts } = await import('./districts.js');
+  const real = globalThis.fetch;
+  let calls = 0;
+  globalThis.fetch = async () => {
+    calls += 1;
+    if (calls === 1) throw new Error('network blip');
+    return { ok: true, json: async () => ({ rows: { a: { district: 'A' } } }) };
+  };
+  try {
+    assert.equal(await loadDistricts(), null);
+    assert.deepEqual(await loadDistricts(), { rows: { a: { district: 'A' } } });
+  } finally {
+    globalThis.fetch = real;
+  }
+});

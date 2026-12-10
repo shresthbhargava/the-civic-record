@@ -1,7 +1,8 @@
 name: Uptime check
 
-# Every 14 minutes. Keeps the free backend awake, and when the site or the backend is down it opens
-# one issue (GitHub emails the repository owner), which it closes itself once everything answers again.
+# Every 14 minutes. Keeps the free backend awake, and when the site or the backend is down in two
+# checks in a row it opens one issue (GitHub emails the repository owner), which it closes itself
+# once everything answers again. Needing two failures in a row avoids alerts for a slow cold start.
 on:
   schedule:
     - cron: '*/14 * * * *'
@@ -9,6 +10,7 @@ on:
 
 permissions:
   issues: write
+  actions: read
 
 concurrency:
   group: uptime
@@ -16,17 +18,16 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - name: Check the website, its data and the backend
         run: |
           : > down.txt
           check() { # name, address, text the answer must contain
-            for attempt in 1 2 3; do
-              # A sleeping backend takes up to a minute to wake, so allow for that before calling it down
-              if curl -fsS --max-time 90 "$2" | grep -qF "$3"; then echo "$1: up"; return 0; fi
-              sleep 30
-            done
+            # A sleeping backend takes up to a minute to wake, so it gets two long tries
+            if curl -fsS --max-time 75 "$2" | grep -qF "$3"; then echo "$1: up"; return 0; fi
+            sleep 20
+            if curl -fsS --max-time 75 "$2" | grep -qF "$3"; then echo "$1: up"; return 0; fi
             echo "$1: DOWN"
             echo "- $1 ($2)" >> down.txt
           }
@@ -35,18 +36,24 @@ jobs:
           check "Backend" "https://civicos-r2sf.onrender.com/actuator/health" '"status":"UP"'
 
       - name: Open or close the alert issue
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
+          touch down.txt
           open=$(gh issue list --label uptime --state open --json number --jq '.[0].number // empty')
           now=$(date -u '+%d %b %Y, %H:%M UTC')
           if [ -s down.txt ]; then
-            if [ -z "$open" ]; then
+            # The last finished check before this one; it fails only when something was down
+            previous=$(gh run list --workflow uptime.yml --status completed --limit 5 --json databaseId,conclusion \
+              --jq "[.[] | select(.databaseId != ${GITHUB_RUN_ID})][0].conclusion // empty")
+            if [ -z "$open" ] && [ "$previous" = "failure" ]; then
               gh label create uptime --color B60205 --description "The site or backend is down" 2>/dev/null || true
-              printf 'The uptime check found these not answering at %s:\n\n%s\n\nThis issue closes itself when everything answers again.\n' "$now" "$(cat down.txt)" > body.md
+              printf 'Two uptime checks in a row found these not answering (latest at %s):\n\n%s\n\nThis issue closes itself when everything answers again.\n' "$now" "$(cat down.txt)" > body.md
               gh issue create --label uptime --title "Down: the site or backend is not answering" --body-file body.md
             fi
+            exit 1
           elif [ -n "$open" ]; then
             gh issue close "$open" --comment "Everything answers again ($now)."
           fi

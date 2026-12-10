@@ -88,3 +88,16 @@ test('a state whose source cannot be read is reported, the others still read', a
   assert.ok(found.Delhi);
   assert.deepEqual(failed.map((f) => f.state), ['Odisha']);
 });
+
+test('a district-by-district source that mostly fails is reported, so its old names are kept', async () => {
+  const fetchImpl = async (url) => (url.includes('delhi') ? new Response(fixture('delhi-dms.html')) : new Response('down', { status: 503 }));
+  const { found, failed } = await readStateLists({
+    fetchImpl, pauseMs: 0,
+    rajasthanCodes: { Ajmer: { site: 'ajmer', code: 22 }, Alwar: { site: 'alwar', code: 23 } },
+    assamSites: { Samplepur: 'samplepur.assam.gov.in', Downpur: 'downpur.assam.gov.in' },
+  });
+  assert.equal(found.Rajasthan, undefined);
+  assert.equal(found.Assam, undefined);
+  assert.deepEqual(failed.map((f) => f.state).sort(), ['Assam', 'Odisha', 'Rajasthan']);
+  assert.match(failed.find((f) => f.state === 'Assam').error, /0 of 2/);
+});

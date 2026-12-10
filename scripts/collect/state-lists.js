@@ -130,10 +130,16 @@ export async function readStateLists({
 } = {}) {
   const found = {};
   const failed = [];
+  // How many districts each source should give; a whole-state list should give at least one
+  const expected = { Rajasthan: Object.keys(rajasthanCodes).length, Assam: Object.keys(assamSites).length };
   for (const [state, read] of Object.entries(READERS)) {
     try {
       const heads = await read({ fetchImpl, rajasthanCodes, assamSites, pauseMs });
-      if (Object.keys(heads).length) found[state] = heads;
+      const got = Object.keys(heads).length;
+      const want = expected[state] ?? 1;
+      // A source that mostly failed is treated as down, so the last good names stay and it is flagged
+      if (want > 0 && got < Math.ceil(want / 2)) throw new Error(`read only ${got} of ${want} districts`);
+      if (got) found[state] = heads;
     } catch (error) {
       failed.push({ state, error: error.message });
     }

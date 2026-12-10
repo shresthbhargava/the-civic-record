@@ -103,3 +103,27 @@ test('an unreachable MCD site leaves the saved file untouched', async () => {
   assert.match(result.failed, /404/);
   assert.equal(readFileSync(path, 'utf8'), before);
 });
+
+test('a contacts page whose head cannot be read keeps the last name, and says so', async () => {
+  const kept = { zone: 'City SP', post: `${ZONE_POST}, City SP Zone`, name: 'Old City Name' };
+  const path = tempPath({ meta: {}, rows: { 'City SP': kept }, colonies: [] });
+  const result = await collectMcd({ fetchImpl: web(), today, path });
+  assert.deepEqual(JSON.parse(readFileSync(path, 'utf8')).rows['City SP'], kept);
+  assert.ok(result.flagged.some((f) => f.includes('City SP') && f.includes('last name kept')));
+});
+
+test('a zone that drops out of the zone menu keeps its saved row', async () => {
+  const kept = { zone: 'Narela', post: `${ZONE_POST}, Narela Zone`, name: 'Old Narela Name' };
+  const path = tempPath({ meta: {}, rows: { Narela: kept }, colonies: [] });
+  const result = await collectMcd({ fetchImpl: web(), today, path });
+  assert.deepEqual(JSON.parse(readFileSync(path, 'utf8')).rows.Narela, kept);
+  assert.ok(result.flagged.some((f) => f.includes('Narela')));
+});
+
+test('a zone menu that gives no zones is a failure, not an empty list', async () => {
+  const path = tempPath({ meta: {}, rows: { 'Karol Bagh': { zone: 'Karol Bagh', post: 'x', name: 'Kept' } }, colonies: [] });
+  const before = readFileSync(path, 'utf8');
+  const result = await collectMcd({ fetchImpl: web({ 'https://mcdonline.nic.in/portal/zones': '<html><body>Zones moved</body></html>' }), today, path });
+  assert.match(result.failed, /zone/i);
+  assert.equal(readFileSync(path, 'utf8'), before);
+});

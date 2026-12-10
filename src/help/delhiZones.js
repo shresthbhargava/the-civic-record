@@ -22,6 +22,10 @@ export const zoneHead = (data, zone) => data?.rows?.[zone] ?? { zone, post: `Dep
 
 let loading = null;
 export function loadMcd() {
-  loading ??= fetch('/data/delhi-mcd.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  loading ??= fetch('/data/delhi-mcd.json').then((r) => (r.ok ? r.json() : null)).catch(() => null)
+    .then((data) => {
+      if (!data) loading = null; // a failed download is tried again next time
+      return data;
+    });
   return loading;
 }

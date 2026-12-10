@@ -25,6 +25,9 @@ export default function Tracking({ state, problem, office, limitHours }) {
   // Never show one account's list to the next
   const complaints = loaded.token === token ? loaded.list : [];
   const [outcome, setOutcome] = useState({ state: null, totals: null });
+  // Bumped after the user's own change, so the totals line catches up
+  const [changes, setChanges] = useState(0);
+  const changed = () => setChanges((n) => n + 1);
   const totals = outcome.state === state ? outcome.totals : null;
 
   const fail = (err) => {
@@ -55,7 +58,7 @@ export default function Tracking({ state, problem, office, limitHours }) {
       .then((data) => setOutcome({ state, totals: data }))
       .catch(() => {});
     return () => controller.abort();
-  }, [state]);
+  }, [state, changes]);
 
   const save = async (e) => {
     e.preventDefault();
@@ -69,6 +72,7 @@ export default function Tracking({ state, problem, office, limitHours }) {
       });
       setLoaded({ token, list: [saved, ...complaints] });
       setReference('');
+      changed();
     } catch (err) {
       fail(err);
     } finally {
@@ -81,6 +85,7 @@ export default function Tracking({ state, problem, office, limitHours }) {
     try {
       await apiFetch(`${PATH}/${id}`, { method: 'DELETE', token });
       setLoaded({ token, list: complaints.filter((c) => c.id !== id) });
+      changed();
     } catch (err) {
       fail(err);
     }
@@ -91,6 +96,7 @@ export default function Tracking({ state, problem, office, limitHours }) {
     try {
       const saved = await apiFetch(`${PATH}/${id}`, { method: 'PATCH', token, body: { resolvedOn } });
       setLoaded({ token, list: complaints.map((c) => (c.id === id ? saved : c)) });
+      changed();
     } catch (err) {
       fail(err);
     }

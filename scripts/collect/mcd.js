@@ -72,19 +72,26 @@ export async function collectMcd({ fetchImpl = fetch, today = new Date(), path =
 
     const flagged = [];
     const rows = {};
-    for (const { guid, zone } of parseZoneMenu(await fetchOfficial(ZONES_URL, { fetchImpl }))) {
+    const zones = parseZoneMenu(await fetchOfficial(ZONES_URL, { fetchImpl }));
+    if (!zones.length) throw new Error("no zones found on MCD's zone page (has its layout changed?)");
+    const keep = (zone, why) => {
+      flagged.push(`${zone} zone: ${why}; last name kept`);
+      if (before?.rows?.[zone]) rows[zone] = before.rows[zone];
+    };
+    for (const { guid, zone } of zones) {
       rows[zone] = { zone, post: `${ZONE_POST}, ${zone} Zone`, name: null };
       try {
         const { found, head } = await readZoneHead(fetchImpl, guid);
         if (head) rows[zone].name = head.name;
         else if (!found) flagged.push(`${zone} zone: no Key Contacts page`);
+        else if (before?.rows?.[zone]?.name) keep(zone, 'the head could not be read from its Key Contacts page');
       } catch (error) {
-        flagged.push(`${zone} zone: contacts page could not be read (${error.message}); last name kept`);
-        if (before?.rows?.[zone]) rows[zone] = before.rows[zone];
+        keep(zone, `contacts page could not be read (${error.message})`);
       }
     }
     const missing = Object.values(ZONES).filter((z) => !rows[z]);
-    if (missing.length) flagged.push(`Zones missing from MCD's zone menu: ${missing.join(', ')}`);
+    if (missing.length) flagged.push(`Zones missing from MCD's zone menu: ${missing.join(', ')}; saved rows kept`);
+    for (const zone of missing) if (before?.rows?.[zone]) rows[zone] = before.rows[zone];
 
     const after = { meta: { source: ZONES_URL, collectedOn: longDate(today) }, rows, colonies };
     const changed = writeJsonIfChanged(path, after, ['rows', 'colonies'], { compact: true });
