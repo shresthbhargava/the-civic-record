@@ -1,0 +1,52 @@
+name: Uptime check
+
+# Every 14 minutes. Keeps the free backend awake, and when the site or the backend is down it opens
+# one issue (GitHub emails the repository owner), which it closes itself once everything answers again.
+on:
+  schedule:
+    - cron: '*/14 * * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+concurrency:
+  group: uptime
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check the website, its data and the backend
+        run: |
+          : > down.txt
+          check() { # name, address, text the answer must contain
+            for attempt in 1 2 3; do
+              # A sleeping backend takes up to a minute to wake, so allow for that before calling it down
+              if curl -fsS --max-time 90 "$2" | grep -qF "$3"; then echo "$1: up"; return 0; fi
+              sleep 30
+            done
+            echo "$1: DOWN"
+            echo "- $1 ($2)" >> down.txt
+          }
+          check "Website" "https://the-civic-record.vercel.app/" '<div id="root">'
+          check "District data" "https://the-civic-record.vercel.app/data/districts.json" '"rows"'
+          check "Backend" "https://civicos-r2sf.onrender.com/actuator/health" '"status":"UP"'
+
+      - name: Open or close the alert issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          open=$(gh issue list --label uptime --state open --json number --jq '.[0].number // empty')
+          now=$(date -u '+%d %b %Y, %H:%M UTC')
+          if [ -s down.txt ]; then
+            if [ -z "$open" ]; then
+              gh label create uptime --color B60205 --description "The site or backend is down" 2>/dev/null || true
+              printf 'The uptime check found these not answering at %s:\n\n%s\n\nThis issue closes itself when everything answers again.\n' "$now" "$(cat down.txt)" > body.md
+              gh issue create --label uptime --title "Down: the site or backend is not answering" --body-file body.md
+            fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "Everything answers again ($now)."
+          fi

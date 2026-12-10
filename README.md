@@ -88,7 +88,7 @@ A hosted deployment needs both of these, or the site cannot reach the backend:
 
 The backend README has the rest of the "After deploying" checklist.
 
-`.github/workflows/ping-backend.yml` pings a fixed backend address on a schedule to keep it awake; change it if the backend moves.
+`.github/workflows/uptime.yml` checks the website, its data and the backend's health every 14 minutes (which also keeps the free backend awake). When something is down it opens one issue labelled `uptime`, so GitHub emails you, and closes it when everything answers again. Change the addresses in it if the site or backend moves. GitHub pauses scheduled workflows in a repository with no commits for 60 days; the weekly data pull requests count as activity only once merged.
 
 ## Sign in
 
