@@ -2,7 +2,7 @@
 
 const describe = (row) => (row.constituency !== undefined
   ? [`${row.state}, ${row.constituency}`, `${row.name} (${row.partyShort})`]
-  : [null, `${row.name ?? 'name withheld: title printed instead'} (${row.post})`]);
+  : [null, `${row.name ?? 'no name shown'} (${row.post})`]);
 
 function entries(data) {
   const rows = data?.rows ?? {};

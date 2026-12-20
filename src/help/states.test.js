@@ -53,6 +53,11 @@ test('an electricity supply fault line is not offered for a streetlight', () => 
   assert.deepEqual(channelsFor(data, 'X', 'streetlights').map((c) => c.label), ['g']);
 });
 
+test('a power cut gets the electricity company lines, then the state service', () => {
+  const data = { X: [{ for: 'general', label: 'g' }, { for: 'electricity', label: 'e' }] };
+  assert.deepEqual(channelsFor(data, 'X', 'electricity').map((c) => c.label), ['e', 'g']);
+});
+
 test('a channel limited to one problem is not offered for another', () => {
   const data = { X: [
     { for: 'general', label: 'g' }, { for: 'municipal', label: 'rubbish', only: ['garbage'] },

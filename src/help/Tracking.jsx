@@ -6,12 +6,15 @@ import CopyBox from './CopyBox';
 import IfIgnored from './IfIgnored';
 import { outcomeText } from './outcomes';
 import SmallSignUp from './SmallSignUp';
+import { isPower } from './data';
+import { useHelpLanguage } from './translate.js';
 
 const today = () => new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD in local time
 const PATH = '/api/v1/my/complaints';
 
 /** The one part that needs an account: a private list of complaints and when they fall due. */
 export default function Tracking({ state, problem, office, limitHours }) {
+  const { t } = useHelpLanguage();
   const { token, logout } = useAuth();
   const [loaded, setLoaded] = useState({ token: null, list: [] });
   const [body, setBody] = useState(office);
@@ -107,27 +110,27 @@ export default function Tracking({ state, problem, office, limitHours }) {
 
   return (
     <div className="dh-tracked">
-      <h3>Track a complaint you have made</h3>
+      <h3>{t('Track a complaint you have made')}</h3>
       {totals && (
         <p className="dh-note">
-          {outcomeText(totals)} Counted from complaints people track on this site and mark resolved
-          themselves: not official figures, and not about any one officer.
+          {outcomeText(totals, t)}{' '}
+          {t('Counted from complaints people track on this site and mark resolved themselves: not official figures, and not about any one officer.')}
         </p>
       )}
       {!token && (
         <>
-          <p className="dh-note">Only tracking needs an account: an email and a password.</p>
+          <p className="dh-note">{t('Only tracking needs an account: an email and a password.')}</p>
           <SmallSignUp />
         </>
       )}
 
-      {token && !ready && <p className="dh-note">Choose your state and problem above to add one.</p>}
+      {token && !ready && <p className="dh-note">{t('Choose your state and problem above to add one.')}</p>}
       {token && ready && (
         <form className="dh-fields" onSubmit={save}>
-          <label>Office you complained to<input value={body} onChange={(e) => setBody(e.target.value)} maxLength={200} required /></label>
-          <label>Reference number they gave you<input value={reference} onChange={(e) => setReference(e.target.value)} maxLength={60} required /></label>
-          <label>Date you complained<input type="date" value={filedOn} max={now} onChange={(e) => setFiledOn(e.target.value)} required /></label>
-          <button type="submit" className="dh-button" disabled={busy}>Track this complaint</button>
+          <label>{t('Office you complained to')}<input value={body} onChange={(e) => setBody(e.target.value)} maxLength={200} required /></label>
+          <label>{t('Reference number they gave you')}<input value={reference} onChange={(e) => setReference(e.target.value)} maxLength={60} required /></label>
+          <label>{t('Date you complained')}<input type="date" value={filedOn} max={now} onChange={(e) => setFiledOn(e.target.value)} required /></label>
+          <button type="submit" className="dh-button" disabled={busy}>{t('Track this complaint')}</button>
         </form>
       )}
       {error && <p className="dh-error" role="alert">{error}</p>}
@@ -139,21 +142,24 @@ export default function Tracking({ state, problem, office, limitHours }) {
             : followUp({ filedOn: complaint.filedOn, hours: complaint.limitHours }, now);
           return (
             <li key={complaint.id} className={`dh-${status.state}`}>
-              <strong>{complaint.problem}</strong>, {complaint.body} ({complaint.state}), ref {complaint.reference}, {complaint.filedOn}
+              <strong>{t(complaint.problem)}</strong>, {t(complaint.body)} ({t(complaint.state)}), {t('ref {reference}', { reference: complaint.reference })}, {complaint.filedOn}
               <div>
-                {status.state === 'overdue' && `Overdue: the limit ended on ${status.due}. Escalate now.`}
-                {status.state === 'waiting' && `Within the limit until ${status.due}.`}
-                {status.state === 'no-limit' && `${status.days} day(s) so far. No published limit.`}
-                {status.state === 'resolved' && `Resolved on ${complaint.resolvedOn}.`}
+                {status.state === 'overdue' && t('Overdue: the limit ended on {date}. Escalate now.', { date: status.due })}
+                {status.state === 'waiting' && t('Within the limit until {date}.', { date: status.due })}
+                {status.state === 'no-limit' && t('{days} day(s) so far. No published limit.', { days: status.days })}
+                {status.state === 'resolved' && t('Resolved on {date}.', { date: complaint.resolvedOn })}
               </div>
-              {status.state !== 'resolved' && <CopyBox label="RTI application draft" text={rtiText(complaint)} />}
-              {status.state !== 'waiting' && status.state !== 'resolved' && <IfIgnored state={complaint.state} />}
+              {/* Electricity companies are often private, so their own forum comes before RTI */}
+              {status.state !== 'resolved' && !isPower(complaint.problem) && (
+                <CopyBox label={t('RTI application draft')} text={rtiText({ ...complaint, body: t(complaint.body), problem: t(complaint.problem) }, t)} />
+              )}
+              {status.state !== 'waiting' && status.state !== 'resolved' && <IfIgnored state={complaint.state} problem={complaint.problem} />}
               {status.state === 'resolved' ? (
-                <button type="button" className="dh-button" onClick={() => markResolved(complaint.id, null)}>Reopen</button>
+                <button type="button" className="dh-button" onClick={() => markResolved(complaint.id, null)}>{t('Reopen')}</button>
               ) : (
-                <button type="button" className="dh-button" onClick={() => markResolved(complaint.id, now)}>Mark resolved today</button>
+                <button type="button" className="dh-button" onClick={() => markResolved(complaint.id, now)}>{t('Mark resolved today')}</button>
               )}{' '}
-              <button type="button" className="dh-button" onClick={() => remove(complaint.id)}>Remove</button>
+              <button type="button" className="dh-button" onClick={() => remove(complaint.id)}>{t('Remove')}</button>
             </li>
           );
         })}

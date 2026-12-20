@@ -16,14 +16,14 @@ test('a changed officer is described as old to new', () => {
   assert.match(text, /Nothing here is live until this pull request is merged\./);
 });
 
-test('a name withheld because a title was printed says so', () => {
+test('a missing name says so, without guessing why', () => {
   const text = summarise([{
     label: 'State grievance officers',
     before: officers({ Punjab: { name: 'A Person', post: 'Secretary' } }),
     after: officers({ Punjab: { name: null, post: 'Secretary' } }),
     flagged: [],
   }]);
-  assert.match(text, /Punjab: A Person \(Secretary\) → name withheld: title printed instead \(Secretary\)/);
+  assert.match(text, /Punjab: A Person \(Secretary\) → no name shown \(Secretary\)/);
 });
 
 test('added and removed MPs are listed', () => {

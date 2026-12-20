@@ -6,8 +6,8 @@
   --border-color: #1A1A1A;
 
   /* Ink Colors */
-  --accent-gold: #B8860B; /* Medium debt */
-  --accent-saffron: #D05315; /* Subdued vintage saffron */
+  --accent-gold: #7D5A00; /* Medium debt */
+  --accent-saffron: #B0430C; /* Subdued vintage saffron */
   --accent-red: #8B0000; /* High debt / Stamps */
   --accent-green: #2D5A27; /* Low debt */
   --accent-blue: #002244; /* Secondary stamp ink */
@@ -273,4 +273,18 @@ a {
 @keyframes bg-pan {
   from { background-position: 0% 0%; background-size: 105%; }
   to { background-position: 100% 100%; background-size: 110%; }
+}
+
+/* Top strip */
+.utility-strip { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 16px; padding: 8px 24px; border-bottom: 2px solid var(--border-color); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.lang-switcher { display: flex; flex-wrap: wrap; }
+.lang-switcher button { font-size: inherit; color: inherit; background: none; border: none; padding: 8px; }
+.lang-switcher button:not(.hindi-text) { font-family: inherit; }
+.lang-switcher button[aria-pressed="true"] { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Keyboard users can always see where they are */
+:focus-visible { outline: 3px solid var(--accent-blue); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }

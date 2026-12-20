@@ -12,13 +12,21 @@ Searching and finding who is accountable need no sign-up. Only tracking your own
 |------|----------|--------|
 | `src/data/state-officers.json` | Public grievance officer (name and post) for each state. **Collected automatically**, see below | [CPGRAMS nodal officer list](https://pgportal.gov.in/Home/NodalPgOfficersState) |
 | `public/data/delhi-mcd.json` | Delhi: each MCD colony (3,831) with its zone, and each of the 12 zones' Deputy Commissioner (post always, name where the zone page prints one). **Collected automatically** | MCD's own ["Know Your Zone" list and zone pages](https://mcdonline.nic.in/portal/zones) |
-| `public/data/districts.json` | Head of each district's administration (Collector / District Magistrate / Deputy Commissioner): post, and name where the district's site prints one. All 789 districts are listed, about 560 with a name. **Collected automatically** | Districts from the [government website directory](https://igod.gov.in/sg/district/states); names from each district's official "Who's Who" page |
-| `public/data/mps.json` | Sitting Lok Sabha members: name, party, state, constituency. **Collected automatically** | [Lok Sabha members](https://sansad.in/ls/members) |
+| `public/data/districts.json` | Head of each district's administration (Collector / District Magistrate / Deputy Commissioner): post, and name where the district's site prints one. All 789 districts are listed, 558 with a name. **Collected automatically** | Districts from the [government website directory](https://igod.gov.in/sg/district/states); names from each district's official "Who's Who" page |
+| `public/data/mps.json` | Sitting Lok Sabha members: name, party, state, constituency. The site shows the name and constituency only. **Collected automatically** | [Lok Sabha members](https://sansad.in/ls/members) |
 | `src/help/channels.js` | Official helplines and portals by state, each with the page it was read on | State and utility sites |
 | `src/help/data.js` | Detailed Delhi channels | Delhi agency sites |
 | `src/help/heads.js` | Heads of the responsible departments | Department sites |
 
-The hand-checked files were read on 5 and 6 December 2026. **No number has been phoned.** Re-check them regularly and update the dates; government sites change, and two official-looking sites were found serving gambling pages.
+The hand-checked files were read on 5 and 6 December 2026; the Delhi electricity contacts on 20 December 2026. **No number has been phoned.** Re-check them regularly and update the dates; government sites change, and two official-looking sites were found serving gambling pages.
+
+## Language
+
+The help desk is in English and Hindi. Sentences are written in English where they are used, as `t('…')`, and `src/help/hindi.js` holds the Hindi for each. `npm test` fails when one is missing or its `{blanks}` differ. Names of people and services, and notes quoted from official pages, stay as printed. Marathi, Bengali and Tamil change only the headings of the other sections. A region never changes the help desk's language; only the reader does, and the choice is remembered in their browser.
+
+## Links to an answer
+
+The address holds the region, problem and language, for example `/?state=Delhi&problem=water&option=water-none&lang=hi`, so an answer can be shared or bookmarked (`src/help/link.js`). Nothing a visitor types goes into it.
 
 ## Keeping the data current
 

@@ -37,7 +37,10 @@ export default function IndiaMap({ onStateSelect }) {
           background: 'linear-gradient(to bottom, rgba(0,0,0,0.1), transparent)'
         }} />
 
-        <svg 
+        {/* Keyboard and screen reader users choose from the state list in the help desk */}
+        <svg
+          role="img"
+          aria-label="Map of India. Choose a state from the list above, or click it here."
           viewBox={India.viewBox} 
           width="100%" 
           height="100%" 

@@ -8,8 +8,9 @@ const PWD_SOURCE = { name: 'PWD Sewa', url: 'https://www.pwddelhi.gov.in/sewa' }
 const DJB_SOURCE = { name: 'Delhi Jal Board contact page', url: 'https://delhijalboard.delhi.gov.in/jalboard/contact-us' };
 const DJB_TIMES = 'https://delhijalboard.delhi.gov.in/jalboard/important-phone-numbers-complaints-redressal';
 
-const tel = (number) => ({ label: `Call ${number}`, href: `tel:${number.replace(/[^0-9]/g, '')}` });
-const whatsapp = (number) => ({ label: `WhatsApp ${number}`, href: `https://wa.me/91${number}` });
+// `label` is translated; {number} is filled in when it is shown
+const tel = (number) => ({ label: 'Call {number}', number, href: `tel:${number.replace(/[^0-9]/g, '')}` });
+const whatsapp = (number) => ({ label: 'WhatsApp {number}', number, href: `https://wa.me/91${number}` });
 const email = (address) => ({ label: address, href: `mailto:${address}` });
 
 const MCD = [tel('155305'), { label: 'MCD311 app (search your app store)', href: null }];
@@ -18,6 +19,10 @@ const PWD = [tel('1908'), whatsapp('8130188222'), email('complaint@pwddelhi.gov.
 const DJB = [tel('1916'), tel('1800117118'), whatsapp('8383068300')];
 
 const djbTime = (text, hours) => ({ text: `${text} (the board calls this tentative)`, hours, url: DJB_TIMES });
+
+// The limit differs by type of fault and we have not read the regulator's order, so no due date is worked out
+const POWER_TIME = { text: 'The electricity regulator sets limits by type of fault. We have not checked them yet.', hours: null };
+const POWER_READ_ON = '20 December 2026';
 
 export const PROBLEMS = [
   {
@@ -81,4 +86,31 @@ export const PROBLEMS = [
       { id: 'light-ndmc', label: 'New Delhi (NDMC) area', body: 'New Delhi Municipal Council (NDMC)', channels: NDMC, source: NDMC_SOURCE, time: null },
     ],
   },
+  {
+    id: 'electricity',
+    name: 'Power cut or electricity supply',
+    question: 'Which company is named on your electricity bill?',
+    options: [
+      { id: 'power-brpl', label: 'BSES Rajdhani (BRPL)', body: 'BSES Rajdhani Power (BRPL)', channels: [tel('19123'), whatsapp('8800919123')],
+        source: { name: 'BSES Rajdhani no-supply page', url: 'https://www.bsesdelhi.com/web/brpl/no-supply-complaint' }, time: POWER_TIME, readOn: POWER_READ_ON },
+      { id: 'power-bypl', label: 'BSES Yamuna (BYPL)', body: 'BSES Yamuna Power (BYPL)', channels: [tel('19122')],
+        source: { name: 'BSES Yamuna no-supply page', url: 'https://www.bsesdelhi.com/web/bypl/no-supply-complaint' }, time: POWER_TIME, readOn: POWER_READ_ON },
+      { id: 'power-tpddl', label: 'Tata Power-DDL', body: 'Tata Power Delhi Distribution (Tata Power-DDL)', channels: [tel('19124'), tel('1800-208-9124')],
+        source: { name: 'Tata Power-DDL customer care page', url: 'https://www.tatapower-ddl.com/contact-us/touchpoints/locate-us' }, time: POWER_TIME, readOn: POWER_READ_ON },
+      { id: 'power-ndmc', label: 'New Delhi (NDMC) area', body: 'New Delhi Municipal Council (NDMC)', channels: NDMC, source: NDMC_SOURCE, time: POWER_TIME, readOn: POWER_READ_ON },
+    ],
+  },
 ];
+
+/** Electricity has its own complaint forum and ombudsman, so the next steps differ. Saved complaints keep the name. */
+export const isPower = (problemName) => problemName === 'Power cut or electricity supply';
+
+// Outside Delhi we know the kind of body that is usually responsible, not which office
+export const USUALLY = {
+  roads: 'Your municipality or gram panchayat; the state PWD for main roads',
+  garbage: 'Your municipality or gram panchayat',
+  water: 'Your water supply board, municipality or gram panchayat',
+  drains: 'Your municipality or gram panchayat',
+  streetlights: 'Your municipality or gram panchayat',
+  electricity: 'The electricity company or department named on your bill',
+};

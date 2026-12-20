@@ -36,8 +36,10 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch, child
           <span className="edition">National Edition &bull; Vol. 1</span>
         </div>
 
-        <h1 className="masthead-title typewriter-text" onClick={() => onStateSelect(null)} style={{ cursor: 'var(--cursor-stamp)' }}>THE CIVIC RECORD</h1>
-        <h2 className="masthead-tagline hindi-text typewriter-text" style={{ animationDelay: '1s' }}>{getTranslation(lang, 'tagline')}</h2>
+        <h1 className="masthead-title typewriter-text">
+          <button type="button" className="masthead-home" title="Back to the national page" onClick={() => onStateSelect(null, null)}>THE CIVIC RECORD</button>
+        </h1>
+        <p className="masthead-tagline hindi-text typewriter-text" style={{ animationDelay: '1s' }}>{getTranslation(lang, 'tagline')}</p>
 
         <div className="masthead-bottom-strip border-top-thick">
           <span className="motto" style={{ fontFamily: 'Playfair Display', fontStyle: 'italic' }}>A demonstration project.</span>
@@ -60,23 +62,25 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch, child
                 onChange={e => setQuery(e.target.value)}
                 onKeyDown={e => e.key === 'Enter' && onSearch?.(query)}
                 placeholder={getTranslation(lang, 'searchPlaceholderNat')}
+                aria-label={getTranslation(lang, 'searchPlaceholderNat')}
               />
               <button className="search-btn" onClick={() => onSearch?.(query)}>{getTranslation(lang, 'searchBtn')}</button>
             </div>
 
             <div style={{ marginTop: '16px', display: 'flex', justifyContent: 'center', gap: '12px', flexWrap: 'wrap' }}>
               {tags.map(tag => (
-                <span 
-                  key={tag} 
+                <button
+                  type="button"
+                  className="topic-tag"
+                  key={tag}
                   onClick={() => {
                     const tagVal = tag.replace(/\[|\]/g, '');
                     setQuery(tagVal);
                     onSearch?.(tagVal);
                   }}
-                  style={{ fontFamily: 'monospace', fontSize: '0.9rem', color: 'var(--text-secondary)', cursor: 'var(--cursor-pointer)' }}
                 >
                   {tag}
-                </span>
+                </button>
               ))}
             </div>
           </div>
@@ -136,6 +140,7 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch, child
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => e.key === 'Enter' && onSearch?.(query)}
               placeholder={getTranslation(lang, 'searchPlaceholderState', { state: activeState })}
+              aria-label={getTranslation(lang, 'searchPlaceholderState', { state: activeState })}
             />
             <button className="search-btn" onClick={() => onSearch?.(query)}>
               {getTranslation(lang, 'searchBtn')}

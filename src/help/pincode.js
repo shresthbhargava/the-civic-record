@@ -32,8 +32,10 @@ export async function lookupPincode(pin, load) {
  */
 export const shownAfterRebuild = (last, state) => (last?.result?.states?.includes(state) ? last : null);
 
-export const placeLine = (place, manyStates) =>
-  `${manyStates ? `${place.state}. ` : ''}District: ${place.district}. Post office: ${place.office}.`;
+const plain = (text, params = {}) => text.replace(/\{(\w+)\}/g, (_, key) => params[key] ?? '');
+
+export const placeLine = (place, manyStates, say = plain) =>
+  (manyStates ? `${say(place.state)}. ` : '') + say('District: {district}. Post office: {office}.', { district: place.district, office: place.office });
 
 /** Fetches one of this site's own pincode files; anything else is refused. */
 export async function loadPincodeFile(path) {

@@ -10,15 +10,39 @@ import { useAuth } from './auth/useAuth'
 import { API_BASE } from './config'
 import { getTranslation, stateToLanguageMap } from './i18n'
 import { regionalImages } from './regionMap'
+import { readLink } from './help/link'
 
 // Loaded only when someone opens it
 const AuthModal = lazy(() => import('./components/AuthModal'))
 
+const LANGUAGES = [['en', 'English'], ['hi', 'हिंदी'], ['mr', 'मराठी'], ['bn', 'বাংলা'], ['ta', 'தமிழ்']]
+const LANGUAGE_KEY = 'civic-language'
+
+// Storage can be switched off in the browser; the choice then lasts for the visit
+const savedLanguage = () => {
+  try {
+    const saved = localStorage.getItem(LANGUAGE_KEY)
+    return LANGUAGES.some(([code]) => code === saved) ? saved : null
+  } catch {
+    return null
+  }
+}
+// The map data is already a separate download
+const regionId = async (name) => {
+  const { default: India } = await import('@svg-maps/india')
+  return India.locations.find((l) => l.name === name)?.id ?? null
+}
 
 function App() {
-  const [activeState, setActiveState] = useState(null);
-  const [lang, setLang] = useState('en');
-  const [pageTurn, setPageTurn] = useState(false);
+  // A shared link can open the page on a region and in a language
+  const [link] = useState(() => readLink(window.location.search));
+  const [activeState, setActiveState] = useState(link.state || null);
+  // The region suggests a language for the headings; one the reader picked always wins
+  const [regionLang, setRegionLang] = useState('en');
+  const [chosenLang, setChosenLang] = useState(() => link.lang || savedLanguage());
+  const lang = chosenLang ?? regionLang;
+  // A shared answer opens at once; otherwise the page turns in
+  const [pageTurn, setPageTurn] = useState(link.problem ? null : false);
   const [searchEvent, setSearchEvent] = useState(null);
   const [backendSlow, setBackendSlow] = useState(false);
   const [showAuth, setShowAuth] = useState(false);
@@ -35,6 +59,19 @@ function App() {
     fetch(`${API_BASE}/api/v1/status`).then(done).catch(done);
     return () => clearTimeout(timer);
   }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
+  const chooseLanguage = (code) => {
+    setChosenLang(code);
+    try {
+      localStorage.setItem(LANGUAGE_KEY, code);
+    } catch {
+      // kept for this visit only
+    }
+  };
 
   // Ink trail: at most one dot per frame, however fast the mouse reports
   useEffect(() => {
@@ -64,6 +101,15 @@ function App() {
     return () => window.removeEventListener('mousemove', handleMouseMove);
   }, []);
 
+  // The region's background picture and heading language
+  const dressPage = (stateId) => {
+    const id = stateId?.replace('in-', '').toUpperCase();
+    setRegionLang((id && (stateToLanguageMap[id] || stateToLanguageMap[stateId])) || 'en');
+    document.body.style.backgroundImage = id ? `url(${regionalImages[id] || regionalImages['DL']})` : 'none';
+    document.body.classList.toggle('state-view-active', Boolean(id));
+    document.body.classList.toggle('parallax-bg', Boolean(id));
+  };
+
   const handleStateSelect = (stateId, stateName) => {
     if (activeState === stateName) return; // Ignore if clicking same state
 
@@ -72,41 +118,29 @@ function App() {
 
     setTimeout(() => {
       setActiveState(stateName);
-      if (stateId) {
-        const idUpper = stateId.replace('in-', '').toUpperCase();
-        const newLang = stateToLanguageMap[idUpper] || stateToLanguageMap[stateId];
-        if (newLang) setLang(newLang);
-
-        // Update Background
-        const bgUrl = regionalImages[idUpper] || regionalImages['DL'];
-        document.body.style.backgroundImage = `url(${bgUrl})`;
-        document.body.classList.add('state-view-active', 'parallax-bg');
-      } else {
-        setLang('en');
-        document.body.style.backgroundImage = 'none';
-        document.body.classList.remove('state-view-active', 'parallax-bg');
-      }
+      dressPage(stateId);
       // Turn page in
       setPageTurn(false);
     }, 800); // Wait for exit animation
   };
 
-  // Choosing from the list does what clicking the map does. The map data is already a separate download.
-  const handleRegionName = async (name) => {
-    const { default: India } = await import('@svg-maps/india');
-    handleStateSelect(India.locations.find((l) => l.name === name)?.id ?? null, name);
-  };
+  useEffect(() => {
+    if (!link.state) return;
+    regionId(link.state).then(dressPage);
+  }, [link.state]);
+
+  // Choosing from the list does what clicking the map does
+  const handleRegionName = async (name) => handleStateSelect(await regionId(name), name);
 
   return (
     <div className="app-container">
       {/* Top Utility Strip */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', padding: '8px 24px', borderBottom: '2px solid var(--border-color)', fontSize: '0.85rem', fontFamily: 'Lora', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
-        <div className="lang-switcher">
-          <button onClick={() => setLang('en')} className="ink-bleed-hover" style={{ fontWeight: lang === 'en' ? 'bold' : 'normal', background: 'none', border: 'none', marginRight: '12px', cursor: 'var(--cursor-stamp)' }}>English</button>
-          <button onClick={() => setLang('hi')} className="hindi-text ink-bleed-hover" style={{ fontWeight: lang === 'hi' ? 'bold' : 'normal', background: 'none', border: 'none', marginRight: '12px', cursor: 'var(--cursor-stamp)' }}>हिंदी</button>
-          <button onClick={() => setLang('mr')} className="hindi-text ink-bleed-hover" style={{ fontWeight: lang === 'mr' ? 'bold' : 'normal', background: 'none', border: 'none', marginRight: '12px', cursor: 'var(--cursor-stamp)' }}>मराठी</button>
-          <button onClick={() => setLang('bn')} className="hindi-text ink-bleed-hover" style={{ fontWeight: lang === 'bn' ? 'bold' : 'normal', background: 'none', border: 'none', marginRight: '12px', cursor: 'var(--cursor-stamp)' }}>বাংলা</button>
-          <button onClick={() => setLang('ta')} className="hindi-text ink-bleed-hover" style={{ fontWeight: lang === 'ta' ? 'bold' : 'normal', background: 'none', border: 'none', cursor: 'var(--cursor-stamp)' }}>தமிழ்</button>
+      <div className="utility-strip">
+        <div className="lang-switcher" role="group" aria-label="Language">
+          {LANGUAGES.map(([code, name]) => (
+            <button key={code} type="button" lang={code} aria-pressed={lang === code} onClick={() => chooseLanguage(code)}
+              className={`ink-bleed-hover${code === 'en' ? '' : ' hindi-text'}`}>{name}</button>
+          ))}
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: '16px', fontFamily: 'Playfair Display SC', fontWeight: 'bold' }}>
           <button 
@@ -138,7 +172,7 @@ function App() {
       <Ticker />
 
       {/* Page Turn Wrapper */}
-      <div className={`page-container ${pageTurn ? 'page-turn-exit' : 'page-turn-enter'}`}>
+      <div className={`page-container ${pageTurn === null ? '' : pageTurn ? 'page-turn-exit' : 'page-turn-enter'}`}>
         <div className="container" style={{ paddingTop: '24px' }}>
           <Hero
             activeState={activeState}
@@ -151,7 +185,7 @@ function App() {
               }, 100);
             }}
           >
-            <HelpDesk key={activeState ?? 'none'} activeState={activeState} onRegionChange={handleRegionName} />
+            <HelpDesk key={activeState ?? 'none'} activeState={activeState} language={chosenLang ?? 'en'} onLanguage={chooseLanguage} onRegionChange={handleRegionName} />
           </Hero>
 
           <div ref={accountabilityRef} style={{ borderTop: '4px solid var(--border-color)', marginTop: '48px', paddingTop: '48px' }}>

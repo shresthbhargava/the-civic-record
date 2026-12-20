@@ -16,15 +16,18 @@ export function daysSince(text, now = new Date()) {
   return then === null ? null : todayNumber(now) - then;
 }
 
-export function ageInWords(text, now = new Date()) {
+// The collectors use this file without the site's packages, so the translator is passed in
+const plain = (text, { n } = {}) => text.replace('{n}', n);
+
+export function ageInWords(text, now = new Date(), say = plain) {
   const days = daysSince(text, now);
   if (days === null) return null;
-  if (days <= 0) return 'today';
-  if (days === 1) return 'yesterday';
-  if (days < 14) return `${days} days ago`;
-  if (days < 60) return `${Math.floor(days / 7)} weeks ago`;
-  if (days < 365) return `${Math.floor(days / 30)} months ago`;
-  return 'over a year ago';
+  if (days <= 0) return say('today');
+  if (days === 1) return say('yesterday');
+  if (days < 14) return say('{n} days ago', { n: days });
+  if (days < 60) return say('{n} weeks ago', { n: Math.floor(days / 7) });
+  if (days < 365) return say('{n} months ago', { n: Math.floor(days / 30) });
+  return say('over a year ago');
 }
 
 export const isStale = (text, now = new Date()) => (daysSince(text, now) ?? 0) > STALE_AFTER_DAYS;

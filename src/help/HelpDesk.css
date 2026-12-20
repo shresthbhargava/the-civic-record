@@ -44,3 +44,25 @@
 .dh-about summary { cursor: pointer; font-weight: 600; }
 .dh-about ul { margin: 8px 0 0 18px; }
 .dh-about li { margin: 4px 0; }
+
+.dh-language { text-align: right; }
+.dh-language .dh-link { font-size: 1rem; padding: 8px 0; }
+.dh-share { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0; }
+.dh-share a.dh-button { color: var(--text-primary); text-decoration: none; display: inline-flex; align-items: center; }
+.dh-button:hover { background: var(--text-primary); color: var(--bg-primary); }
+.dh-share a.dh-button:hover { color: var(--bg-primary); }
+
+/* Devanagari needs its own font, more line height, and no letter spacing, which splits its syllables */
+.help-desk:lang(hi) { font-family: 'Lora', 'Noto Sans Devanagari', sans-serif; line-height: 1.6; }
+.help-desk:lang(hi) :is(h2, h3) { font-family: 'Playfair Display SC', 'Noto Sans Devanagari', serif; line-height: 1.3; }
+.help-desk:lang(hi) .dh-eyebrow { letter-spacing: 0; font-size: 0.85rem; }
+.help-desk:lang(hi) .dh-button { font-family: 'Lora', 'Noto Sans Devanagari', sans-serif; font-size: 0.9rem; font-weight: 700; }
+
+/* A finger needs more room than a mouse */
+@media (pointer: coarse), (max-width: 640px) {
+  .dh-button, .dh-link, .help-desk select, .help-desk input:not([type="radio"]), .dh-options label, .dh-copy summary, .dh-about summary { min-height: 44px; }
+  .dh-options label { align-items: center; }
+  .dh-options input { width: 20px; height: 20px; flex: none; }
+  .help-desk { padding: 16px 12px; }
+  .help-desk input:not([type="radio"]), .help-desk select, .help-desk textarea { font-size: 16px; }
+}

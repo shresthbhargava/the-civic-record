@@ -5,8 +5,8 @@ import { complaintText, followUp, rtiText } from './logic.js';
 
 const options = PROBLEMS.flatMap((p) => p.options);
 
-test('covers the five problems', () => {
-  assert.deepEqual(PROBLEMS.map((p) => p.id), ['roads', 'garbage', 'water', 'drains', 'streetlights']);
+test('covers the six problems', () => {
+  assert.deepEqual(PROBLEMS.map((p) => p.id), ['roads', 'garbage', 'water', 'drains', 'streetlights', 'electricity']);
 });
 
 test('every answer names who, how to reach them, and an https source', () => {
@@ -61,4 +61,18 @@ test('an unclear or mixed sentence selects nothing', () => {
   assert.equal(matchProblem('hello'), null);
   assert.equal(matchProblem(''), null);
   assert.equal(matchProblem('road and garbage'), null);
+});
+
+test('a power cut is told apart from a dead streetlight', () => {
+  assert.equal(matchProblem('light nahi aa rahi subah se'), 'electricity');
+  assert.equal(matchProblem('bijli chali gayi'), 'electricity');
+  assert.equal(matchProblem('power cut in my area'), 'electricity');
+  assert.equal(matchProblem('बिजली नहीं है'), 'electricity');
+  assert.equal(matchProblem('street light nahi jal rahi'), 'streetlights');
+  assert.equal(matchProblem('gali ki light kharab hai'), 'streetlights');
+});
+
+test('a regulator limit that depends on the fault never becomes an invented due date', () => {
+  const power = PROBLEMS.find((p) => p.id === 'electricity');
+  for (const option of power.options) assert.equal(option.time?.hours ?? null, null, option.id);
 });
