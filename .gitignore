@@ -23,3 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 .collect/
+
+# Made by scripts/save-copies.js before each build
+public/data/saved/

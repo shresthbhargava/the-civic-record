@@ -1,17 +1,8 @@
-import { useState, useEffect } from 'react';
-import { apiFetch } from '../api';
+import { useSaved } from '../saved/useSaved';
 import { tickerItems } from './headlines';
 
 export default function Ticker() {
-    const [headlines, setHeadlines] = useState([]);
-
-    useEffect(() => {
-        apiFetch('/api/v1/news/latest')
-            .then(articles => {
-                setHeadlines(tickerItems(articles));
-            })
-            .catch(err => console.warn('Ticker fetch failed:', err));
-    }, []);
+    const headlines = tickerItems(useSaved('news').data);
 
     // With nothing recent to show (or while loading, or if the fetch fails), show
     // nothing - an empty ticker is honest, fake or stale news isn't.

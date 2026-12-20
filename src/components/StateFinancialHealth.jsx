@@ -1,31 +1,16 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import Modal from './Modal';
 import './StateFinancialHealth.css';
 import { getTranslation } from '../i18n';
-import { apiFetch } from '../api';
+import { useSaved } from '../saved/useSaved';
 
 export default function StateFinancialHealth({ activeState, lang }) {
-    const [fiscalData, setFiscalData] = useState([]);
-    const [loading, setLoading] = useState(true);
-    const [error, setError] = useState(null);
+    const { data: fiscalData, loading } = useSaved('fiscal');
     const [selectedState, setSelectedState] = useState(null);
 
-    useEffect(() => {
-        apiFetch('/api/v1/fiscal-health')
-            .then(records => {
-                if (records) {
-                    setFiscalData(records);
-                }
-            })
-            .catch(() => {
-                setError('Could not load fiscal records. The ledger office may be closed.');
-            })
-            .finally(() => setLoading(false));
-    }, []);
-
     const displayData = activeState
-        ? fiscalData.filter(d => d.stateName === activeState)
-        : fiscalData;
+        ? (fiscalData ?? []).filter(d => d.stateName === activeState)
+        : fiscalData ?? [];
 
     const sortedData = [...displayData].sort((a, b) => b.debtToGdpRatio - a.debtToGdpRatio);
 
@@ -63,12 +48,12 @@ export default function StateFinancialHealth({ activeState, lang }) {
         );
     }
 
-    if (error) {
+    if (!fiscalData) {
         return (
             <section className="editorial-story">
                 <div className="section-flag">{getTranslation(lang, 'fiscalHealth') || 'STATE FISCAL HEALTH BULLETIN'}</div>
                 <div style={{ padding: '24px', border: '2px solid #8B0000', color: '#8B0000', fontFamily: 'Lora' }}>
-                    &#9888; {error}
+                    &#9888; Could not load fiscal records. The ledger office may be closed.
                 </div>
             </section>
         );

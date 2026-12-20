@@ -1,22 +1,10 @@
-import { useState, useEffect } from 'react';
 import './CivicFeed.css';
 import { getTranslation } from '../i18n';
-import { apiFetch } from '../api';
+import { useSaved } from '../saved/useSaved';
 
 export default function CivicFeed({ lang }) {
-  const [newsItems, setNewsItems] = useState([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    apiFetch('/api/v1/news/latest')
-        .then(articles => {
-          if (articles) {
-            setNewsItems(articles);
-          }
-        })
-        .catch(err => console.warn('News fetch failed:', err))
-        .finally(() => setLoading(false));
-  }, []);
+  const { data, loading } = useSaved('news');
+  const newsItems = data ?? [];
 
   const formatDate = (dateStr) => {
     if (!dateStr) return '';

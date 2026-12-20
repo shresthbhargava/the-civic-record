@@ -1,7 +1,7 @@
-import { lazy, Suspense, useState, useEffect } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import './Hero.css';
 import { getTranslation } from '../i18n';
-import { apiFetch } from '../api';
+import { useSaved } from '../saved/useSaved';
 import { isRecent } from './headlines';
 
 // The map outlines are large, so the text above them is not made to wait
@@ -11,21 +11,11 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch, child
   const today = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
   const hindiDate = new Intl.DateTimeFormat('hi-IN-u-ca-indian', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
   const [query, setQuery] = useState('');
-  const [todaysEdition, setTodaysEdition] = useState(null);
-
-
+  const { data: edition } = useSaved('edition');
+  // An old edition, or one built from old stories, is not shown
+  const todaysEdition = edition && isRecent(edition.editionDate) && isRecent(edition.stories?.[0]?.publishedAt) ? edition : null;
 
   const tags = ["[Exam Leak]", "[Water Supply]", "[Road Projects]", "[State Debt]", "[Food Safety]"];
-  useEffect(() => {
-    apiFetch('/api/v1/news/edition/today')
-        .then(edition => {
-          // An old edition, or one built from old stories, is not shown
-          if (edition && isRecent(edition.editionDate) && isRecent(edition.stories?.[0]?.publishedAt)) {
-            setTodaysEdition(edition);
-          }
-        })
-        .catch(err => console.warn('Edition fetch failed:', err));
-  }, []);
 
   return (
     <header className="newspaper-hero">

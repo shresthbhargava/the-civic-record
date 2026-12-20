@@ -94,9 +94,19 @@ A hosted deployment needs both of these, or the site cannot reach the backend:
 - `VITE_API_BASE`: in `.env.production`; change it if the backend moves
 - `CIVICOS_CORS_ALLOWED_ORIGINS` on the backend, set to this site's address (exact scheme and host, no trailing slash)
 
+### Saved copies
+
+The free backend sleeps and can take two minutes to wake, so news, the front-page headline, projects and fiscal figures are shown from a copy first:
+
+1. `npm run build` first puts a copy of each in `public/data/saved/` (`scripts/save-copies.js`). If the backend does not answer, it carries over the copy on the live site; the build never fails because of it.
+2. `api/saved/[name].js` runs on Vercel, which keeps its answer, serves it at once and refreshes it in the background.
+3. The page shows the newest copy it has, and asks the backend itself only when that copy is over an hour old.
+
+`src/saved/pages.js` lists the sections and the backend address the first two use; change it there if the backend moves. `npm run dev` has no saved copies until you run a build once. Search, sign-in and complaint tracking always use the backend.
+
 The backend README has the rest of the "After deploying" checklist.
 
-`.github/workflows/uptime.yml` checks the website, its data and the backend's health every 14 minutes (which also keeps the free backend awake). When something is down in two checks in a row it opens one issue labelled `uptime`, so GitHub emails you, and closes it when everything answers again. Change the addresses in it if the site or backend moves. GitHub pauses scheduled workflows in a repository with no commits for 60 days; the weekly data pull requests count as activity only once merged.
+`.github/workflows/uptime.yml` checks the website, its data and the backend's health on a 14 minute schedule. GitHub often runs it hours late, so it does not keep the free backend awake. When something is down in two checks in a row it opens one issue labelled `uptime`, so GitHub emails you, and closes it when everything answers again. Change the addresses in it if the site or backend moves. GitHub pauses scheduled workflows in a repository with no commits for 60 days; the weekly data pull requests count as activity only once merged.
 
 ## Sign in
 

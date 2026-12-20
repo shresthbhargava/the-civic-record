@@ -1,29 +1,12 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import Modal from './Modal';
 import './ProjectTracker.css';
 import { getTranslation } from '../i18n';
-import { apiFetch } from '../api';
+import { useSaved } from '../saved/useSaved';
 
 export default function ProjectTracker({ activeState, lang }) {
-  const [projects, setProjects] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(null);
+  const { data: displayProjects, loading } = useSaved('projects');
   const [selectedProject, setSelectedProject] = useState(null);
-
-  useEffect(() => {
-    apiFetch('/api/v1/projects/active')
-        .then(list => {
-            if (Array.isArray(list)) {
-                setProjects(list);
-            }
-        })
-        .catch(() => {
-          setError('Could not load project records. The works department is unreachable.');
-        })
-        .finally(() => setLoading(false));
-  }, []);
-
-  const displayProjects = projects;
 
   const getStatusStamp = (status) => {
         switch (status) {
@@ -62,12 +45,12 @@ export default function ProjectTracker({ activeState, lang }) {
     );
   }
 
-  if (error) {
+  if (!displayProjects) {
     return (
         <section className="editorial-story">
           <div className="section-flag">{getTranslation(lang, 'projectTracker') || 'NATIONAL PROJECT TRACKER'}</div>
           <div style={{ padding: '24px', border: '2px solid #8B0000', color: '#8B0000', fontFamily: 'Lora' }}>
-            &#9888; {error}
+            &#9888; Could not load project records. The works department is unreachable.
           </div>
         </section>
     );
