@@ -39,7 +39,7 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch, child
         <h1 className="masthead-title typewriter-text">
           <button type="button" className="masthead-home" title="Back to the national page" onClick={() => onStateSelect(null, null)}>THE CIVIC RECORD</button>
         </h1>
-        <p className="masthead-tagline hindi-text typewriter-text" style={{ animationDelay: '1s' }}>{getTranslation(lang, 'tagline')}</p>
+        <p lang={lang} className="masthead-tagline hindi-text typewriter-text" style={{ animationDelay: '1s' }}>{getTranslation(lang, 'tagline')}</p>
 
         <div className="masthead-bottom-strip border-top-thick">
           <span className="motto" style={{ fontFamily: 'Playfair Display', fontStyle: 'italic' }}>A demonstration project.</span>
@@ -57,6 +57,7 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch, child
             <div className="search-input-wrapper">
               <input
                 type="text"
+                lang={lang}
                 className="newspaper-search"
                 value={query}
                 onChange={e => setQuery(e.target.value)}
@@ -64,7 +65,7 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch, child
                 placeholder={getTranslation(lang, 'searchPlaceholderNat')}
                 aria-label={getTranslation(lang, 'searchPlaceholderNat')}
               />
-              <button className="search-btn" onClick={() => onSearch?.(query)}>{getTranslation(lang, 'searchBtn')}</button>
+              <button lang={lang} className="search-btn" onClick={() => onSearch?.(query)}>{getTranslation(lang, 'searchBtn')}</button>
             </div>
 
             <div style={{ marginTop: '16px', display: 'flex', justifyContent: 'center', gap: '12px', flexWrap: 'wrap' }}>
@@ -135,14 +136,15 @@ export default function Hero({ activeState, onStateSelect, lang, onSearch, child
           <div className="search-input-wrapper typeset-column" style={{ animationDelay: '0.4s', marginTop: '24px' }}>
             <input
               type="text"
-              className="newspaper-search"
+              lang={lang}
+                className="newspaper-search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => e.key === 'Enter' && onSearch?.(query)}
               placeholder={getTranslation(lang, 'searchPlaceholderState', { state: activeState })}
               aria-label={getTranslation(lang, 'searchPlaceholderState', { state: activeState })}
             />
-            <button className="search-btn" onClick={() => onSearch?.(query)}>
+            <button lang={lang} className="search-btn" onClick={() => onSearch?.(query)}>
               {getTranslation(lang, 'searchBtn')}
             </button>
           </div>

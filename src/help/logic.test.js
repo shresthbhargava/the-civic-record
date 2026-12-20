@@ -76,3 +76,28 @@ test('a regulator limit that depends on the fault never becomes an invented due 
   const power = PROBLEMS.find((p) => p.id === 'electricity');
   for (const option of power.options) assert.equal(option.time?.hours ?? null, null, option.id);
 });
+
+test('a light on a street is a streetlight, in either script and in the plural', () => {
+  for (const text of ['street lights not working', 'street lights not working on main road', 'gali ki light nahi jal rahi',
+    'khambe ki light nahi jal rahi', 'there is no light on our street', 'स्ट्रीट लाइट नहीं जल रही', 'स्ट्रीट लाइट नहीं है',
+    'सड़क पर लाइट नहीं है', 'गली की बत्ती नहीं जल रही', 'streetlight off', 'lamp post broken']) {
+    assert.equal(matchProblem(text), 'streetlights', text);
+  }
+});
+
+test('a missing light with no street in the sentence is a power cut', () => {
+  for (const text of ['ghar mein light nahi hai', 'batti gul hai', 'लाइट नहीं है', 'no light since morning', 'light chali gayi']) {
+    assert.equal(matchProblem(text), 'electricity', text);
+  }
+});
+
+test('a light together with another problem asks the citizen to choose', () => {
+  for (const text of ['kachra pada hai aur light nahi hai', 'नाली खुली है लाइट नहीं है', 'street lights broken near the drain', 'pothole on road and light nahi hai']) {
+    assert.equal(matchProblem(text), null, text);
+  }
+});
+
+test('"jal rahi" means lit, not water', () => {
+  assert.equal(matchProblem('जल नहीं आ रहा'), 'water');
+  assert.equal(matchProblem('कूड़ा जल रहा है'), 'garbage');
+});

@@ -48,6 +48,7 @@ function App() {
   const [showAuth, setShowAuth] = useState(false);
   const { user, logout } = useAuth();
   const accountabilityRef = useRef(null);
+  const regionChanged = useRef(false);
 
   // A sleeping server can take a while. The page shows at once and says so if it is slow.
   useEffect(() => {
@@ -59,10 +60,6 @@ function App() {
     fetch(`${API_BASE}/api/v1/status`).then(done).catch(done);
     return () => clearTimeout(timer);
   }, []);
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-  }, [lang]);
 
   const chooseLanguage = (code) => {
     setChosenLang(code);
@@ -117,6 +114,7 @@ function App() {
     setPageTurn(true);
 
     setTimeout(() => {
+      regionChanged.current = true;
       setActiveState(stateName);
       dressPage(stateId);
       // Turn page in
@@ -126,7 +124,8 @@ function App() {
 
   useEffect(() => {
     if (!link.state) return;
-    regionId(link.state).then(dressPage);
+    // On a slow connection the visitor may have moved on before the map data arrives
+    regionId(link.state).then((id) => { if (!regionChanged.current) dressPage(id); });
   }, [link.state]);
 
   // Choosing from the list does what clicking the map does
@@ -214,7 +213,7 @@ function App() {
           backgroundColor: 'transparent'
         }}>
           <h2 style={{ fontSize: '3rem' }}>THE CIVIC RECORD</h2>
-          <p className="hindi-text" style={{ fontSize: '1.5rem', marginTop: '12px' }}>{getTranslation(lang, 'tagline')}</p>
+          <p lang={lang} className="hindi-text" style={{ fontSize: '1.5rem', marginTop: '12px' }}>{getTranslation(lang, 'tagline')}</p>
           <p style={{ fontStyle: 'italic', fontSize: '1rem', color: 'var(--text-secondary)', marginTop: '24px', fontFamily: 'Lora' }}>
             A demonstration project. Not a government service.
           </p>

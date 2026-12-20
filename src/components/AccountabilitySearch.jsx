@@ -101,7 +101,7 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
 
   return (
     <section className="editorial-story" style={{ position: 'relative' }}>
-      <div className="section-flag">{getTranslation(lang, 'deepDive')}</div>
+      <div lang={lang} className="section-flag">{getTranslation(lang, 'deepDive')}</div>
 
 
       {/* Error state */}
@@ -232,7 +232,7 @@ export default function AccountabilitySearch({ activeState, lang, searchEvent })
                       href={data.complaintPortalUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      style={{ display: 'block', width: '100%', textAlign: 'center', background: 'transparent', border: '1px solid #ff4757', color: '#ff4757', padding: '10px', fontSize: '0.8rem', borderRadius: '6px', textDecoration: 'none', fontWeight: 600, fontFamily: 'inherit' }}
+                      style={{ display: 'block', width: '100%', textAlign: 'center', background: 'transparent', border: '2px solid var(--accent-red)', color: 'var(--accent-red)', padding: '12px', fontSize: '0.9rem', textDecoration: 'none', fontWeight: 600, fontFamily: 'inherit' }}
                   >
                     FILE ON OFFICIAL PORTAL &#8599;
                   </a>

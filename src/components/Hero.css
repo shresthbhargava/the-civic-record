@@ -98,5 +98,7 @@
 
 /* The masthead goes back to the national page */
 .masthead-home { font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; text-shadow: inherit; background: none; border: none; padding: 0; }
+/* The typewriter effect clips anything outside the letters, so the focus ring sits inside */
+.masthead-home:focus-visible { outline-offset: -3px; }
 .topic-tag { font-family: monospace; font-size: 0.9rem; color: var(--text-secondary); background: none; border: none; padding: 8px 4px; }
 .search-input-wrapper:focus-within { outline: 3px solid var(--accent-blue); outline-offset: 2px; }

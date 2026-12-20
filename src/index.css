@@ -226,9 +226,11 @@ a {
 /* 4-Column Layout Utilities */
 .four-column-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  /* Four columns on a wide page, fewer as it narrows, one on a phone */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  align-items: start;
   gap: 24px;
-  text-align: justify;
+  overflow-wrap: break-word;
 }
 .pull-quote {
   font-family: 'Playfair Display', serif;
@@ -286,5 +288,5 @@ a {
 :focus-visible { outline: 3px solid var(--accent-blue); outline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }

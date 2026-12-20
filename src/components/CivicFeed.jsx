@@ -33,7 +33,7 @@ export default function CivicFeed({ lang }) {
 
   return (
       <section className="feed-section" style={{ breakInside: 'avoid' }}>
-        <div className="section-flag">{getTranslation(lang, 'latestDispatches')}</div>
+        <div lang={lang} className="section-flag">{getTranslation(lang, 'latestDispatches')}</div>
 
         <div className="dispatch-layout" style={{ display: 'grid', gridTemplateColumns: '2fr 1fr', gap: '32px' }}>
           <div className="primary-dispatches border-right-thin">

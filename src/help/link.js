@@ -2,7 +2,8 @@
 import { PROBLEMS } from './data.js';
 import { STATE_OFFICERS } from './states.js';
 
-const LANGS = ['en', 'hi', 'mr', 'bn', 'ta'];
+// The help desk's own languages
+const LANGS = ['en', 'hi'];
 
 /** Only values the site knows are accepted; anything else reads as not chosen. */
 export function readLink(search) {

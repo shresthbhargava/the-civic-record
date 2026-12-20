@@ -27,3 +27,8 @@ test('an empty choice leaves a clean address, and unrelated parameters are kept'
 test('English is the default, so it is not written in the link', () => {
   assert.equal(linkQuery({ state: 'Goa', lang: 'en' }), '?state=Goa');
 });
+
+test('only the two languages the help desk has can come from a link', () => {
+  assert.equal(readLink('?lang=hi').lang, 'hi');
+  assert.equal(readLink('?lang=ta').lang, '');
+});

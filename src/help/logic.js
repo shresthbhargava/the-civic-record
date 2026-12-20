@@ -68,26 +68,42 @@ export function channelsFor(data, state, problemId) {
 // Words citizens use for each problem, including Hindi and Hinglish. A sentence that matches
 // one problem clearly selects it; several or none means the citizen is asked to choose.
 const WORDS = {
-  roads: ['road', 'pothole', 'potholes', 'gaddha', 'gadda', 'sadak', 'sadkon', 'सड़क', 'गड्ढा', 'गड्ढे', 'footpath', 'bridge', 'flyover'],
+  roads: ['road', 'roads', 'pothole', 'potholes', 'gaddha', 'gadda', 'sadak', 'sadkon', 'सड़क', 'गड्ढा', 'गड्ढे', 'footpath', 'bridge', 'flyover'],
   garbage: ['garbage', 'trash', 'waste', 'kachra', 'kooda', 'kuda', 'dustbin', 'sweeping', 'कचरा', 'कूड़ा', 'safai', 'सफाई'],
   water: ['water', 'paani', 'pani', 'tanker', 'tap', 'pipeline', 'जल', 'पानी'],
-  drains: ['drain', 'sewer', 'naali', 'nali', 'nala', 'waterlogging', 'manhole', 'overflow', 'नाली', 'नाला', 'सीवर'],
-  streetlights: ['streetlight', 'streetlights', 'street light', 'lamp', 'lamppost', 'batti', 'बत्ती', 'light'],
-  // In everyday Hindi "light nahi hai" means the power is off
-  electricity: ['electricity', 'bijli', 'bijlee', 'बिजली', 'power', 'power cut', 'transformer', 'voltage', 'no light',
-    'light nahi', 'light nahin', 'light gayi', 'light chali', 'लाइट नहीं', 'लाइट चली'],
+  drains: ['drain', 'drains', 'sewer', 'naali', 'nali', 'nala', 'waterlogging', 'manhole', 'overflow', 'नाली', 'नाला', 'सीवर'],
+  electricity: ['electricity', 'bijli', 'bijlee', 'बिजली', 'power', 'transformer', 'voltage'],
 };
+
+// "Light" is a streetlight or the power supply, depending on the rest of the sentence
+const LIGHT = ['light', 'lights', 'lamp', 'lamps', 'batti', 'लाइट', 'बत्ती', 'streetlight', 'streetlights', 'lamppost'];
+// A road named only to say where the light is does not make it a road problem
+const ROAD_PLACES = ['road', 'roads', 'sadak', 'sadkon', 'सड़क'];
+const ON_A_STREET = [...ROAD_PLACES, 'street', 'streets', 'gali', 'khamba', 'khambe', 'pole', 'post', 'streetlight', 'streetlights', 'lamppost',
+  'स्ट्रीट', 'गली', 'खंभा', 'खंभे'];
+// In everyday Hindi "light nahi hai" means the power is off
+const POWER_OFF = ['no light', 'no lights', 'light nahi', 'light nahin', 'light gayi', 'light chali', 'light gul', 'batti nahi', 'batti gul', 'batti chali',
+  'लाइट नहीं', 'लाइट चली', 'लाइट गई', 'बत्ती नहीं', 'बत्ती गुल', 'बत्ती चली'];
+
+// The same Hindi letter can be typed as one character or two
+const clean = (text) => ` ${text.normalize('NFC').toLowerCase().replace(/[^a-z\p{Script=Devanagari}\s]/gu, ' ').replace(/\s+/g, ' ')} `;
 
 /** The one problem a typed sentence is about, or null when it is unclear or matches several. */
 export function matchProblem(text) {
-  const words = ` ${String(text ?? '').toLowerCase().replace(/[^a-z\p{Script=Devanagari}\s]/gu, ' ').replace(/\s+/g, ' ')} `;
-  const hits = Object.entries(WORDS)
-    // A phrase counts for each of its words, so "light nahi" outweighs "light"
-    .map(([id, list]) => [id, list.filter((w) => words.includes(` ${w} `))
-      .reduce((sum, w) => sum + w.split(' ').length, 0)])
-    .filter(([, n]) => n > 0)
-    .sort((a, b) => b[1] - a[1]);
-  if (hits.length === 0) return null;
-  if (hits.length > 1 && hits[0][1] === hits[1][1]) return null;
+  // "जल रही" is "is lit" or "is burning", not water
+  const sentence = clean(String(text ?? '')).replace(/ जल (?=(रही|रहा|रहे|ती|ता|ते) )/g, ' ');
+  const found = (list) => list.filter((word) => sentence.includes(clean(word)));
+  const scores = Object.fromEntries(Object.entries(WORDS).map(([id, list]) => [id, found(list).length]));
+
+  if (found(LIGHT).length > 0) {
+    scores.roads -= found(ROAD_PLACES).length;
+    const onStreet = found(ON_A_STREET).length > 0;
+    const about = !onStreet && (scores.electricity > 0 || found(POWER_OFF).length > 0) ? 'electricity' : 'streetlights';
+    const another = Object.entries(scores).some(([id, n]) => n > 0 && id !== about);
+    return another ? null : about;
+  }
+
+  const hits = Object.entries(scores).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]);
+  if (hits.length === 0 || (hits.length > 1 && hits[0][1] === hits[1][1])) return null;
   return hits[0][0];
 }
