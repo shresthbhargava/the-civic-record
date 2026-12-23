@@ -94,6 +94,17 @@ A hosted deployment needs both of these, or the site cannot reach the backend:
 - `VITE_API_BASE`: in `.env.production`; change it if the backend moves
 - `CIVICOS_CORS_ALLOWED_ORIGINS` on the backend, set to this site's address (exact scheme and host, no trailing slash)
 
+### Keeping the backend awake
+
+The free Render backend sleeps after 15 minutes without visits and takes up to four minutes to wake. The Supabase database visits its health address every 10 minutes with a scheduled job named `keep-backend-awake` (pg_cron and pg_net), which also lets the 6 a.m. edition job run. To see its recent runs, or to remove it, run this in the Supabase SQL editor:
+
+```sql
+select status, start_time from cron.job_run_details order by start_time desc limit 5;
+select cron.unschedule('keep-backend-awake');
+```
+
+Render's free plan includes 750 hours a month for the whole workspace, which one service running all month fits within; a second free service would run out before the month ends. If the backend moves, unschedule the job and schedule it again with the new address.
+
 ### Saved copies
 
 The free backend sleeps and can take two minutes to wake, so news, the front-page headline, projects and fiscal figures are shown from a copy first:
