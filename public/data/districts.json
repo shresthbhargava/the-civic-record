@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://igod.gov.in/sg/district/states",
-    "collectedOn": "10 December 2026"
+    "collectedOn": "28 December 2026"
   },
   "rows": {
     "Adilabad, Telangana": {
@@ -687,7 +687,7 @@
       "state": "Karnataka",
       "district": "Bidar",
       "post": "Deputy Commissioner",
-      "name": "Smt. Shilpa Sharma, IAS",
+      "name": "Smt. Poornima B. R., IAS",
       "source": "https://bidar.nic.in/whos-who/"
     },
     "Bijapur, Chhattisgarh": {
@@ -1288,9 +1288,9 @@
     "Dholpur, Rajasthan": {
       "state": "Rajasthan",
       "district": "Dholpur",
-      "post": "DISTRICT COLLECTOR",
+      "post": "District Collector / District Magistrate",
       "name": null,
-      "source": "https://dholpur.rajasthan.gov.in/"
+      "source": null
     },
     "Dhubri, Assam": {
       "state": "Assam",
@@ -2332,7 +2332,7 @@
       "state": "Manipur",
       "district": "Kangpokpi",
       "post": "Deputy Commissioner Kangpokpi",
-      "name": "Shri Mahesh Chaudhari, IAS",
+      "name": "Shri Hemant Kumar, IAS",
       "source": "https://kangpokpi.nic.in/whos-who/"
     },
     "Kangra, Himachal Pradesh": {
@@ -4264,7 +4264,7 @@
       "state": "Punjab",
       "district": "S.A.S Nagar",
       "post": "Deputy Commissioner SAS Nagar",
-      "name": "Smt. Komal Mittal IAS",
+      "name": "Shri.Aaditya Dachalwal IAS",
       "source": "https://sasnagar.nic.in/whos-who/"
     },
     "Sabar Kantha, Gujarat": {
@@ -5181,7 +5181,7 @@
       "state": "Karnataka",
       "district": "Udupi",
       "post": "Deputy Commissioner & District Magistrate",
-      "name": "Smt. Swaroopa T.K, I.A.S.",
+      "name": "Shri Snehal Sudhakar Lokhande, I.A.S.",
       "source": "https://udupi.nic.in/whos-who/"
     },
     "Ujjain, Madhya Pradesh": {
@@ -5321,7 +5321,7 @@
       "state": "Karnataka",
       "district": "Vijayanagara",
       "post": "Deputy Commissioner",
-      "name": "Smt. KAVITHA S MANNIKERI, I.A.S.",
+      "name": "Smt. Preeti Gehlot, IAS",
       "source": "https://vijayanagara.nic.in/whos-who/"
     },
     "Vijayapura, Karnataka": {
